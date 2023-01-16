@@ -1,1 +1,1 @@
-* https://github.com/Fuenfgeld/DMA2023TeamA/wiki
+* [Home](https://github.com/Fuenfgeld/DMA2023TeamA/wiki)
