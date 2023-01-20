@@ -6,7 +6,7 @@ Die Durchführung des Projekts erfolgte im Wintersemester 2022/23 im _[Datenmana
 
 # Überblick Wiki
 
-Dieses Wiki dient der Dokumentation des Projekts und technischen Implementierung. 
+Dieses Wiki dient der Dokumentation des Projekts und umfasst Informationen zur Projektplanung, zu den verwendeten und erstellten Daten, zur technischen Implementierung  und zur Datenverarbeitung sowie -analyse.
 
 **Inhaltsverzeichnis ergänzen**
 
