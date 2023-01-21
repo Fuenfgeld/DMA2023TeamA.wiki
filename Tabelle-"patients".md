@@ -36,25 +36,36 @@ Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Sk
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
 In der Folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+
+Tabelle **"Patients"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
 | ------------- | ------------- | -------------| ------------- |
-| Id            | VARCHAR       | -------------| PRIMARY KEY   |
-| BirthDate     | Content Cell  | -------------| ------------- |
-| DeathDate     | Content Cell  | -------------| ------------- |
-| SSN           | Content Cell  | -------------| ------------- |
-| Drivers | Content Cell  | -------------| ------------- |
-| Passport  | Content Cell  | -------------| ------------- |
-| Prefix  | Content Cell  | -------------| ------------- |
-| First  | Content Cell  | -------------| ------------- |
-| Last  | Content Cell  | -------------| ------------- |
-| Suffix  | Content Cell  | -------------| ------------- |
-| Maiden  | Content Cell  | -------------| ------------- |
-| Martial  | Content Cell  | -------------| ------------- |
-| Race  | Content Cell  | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| ------------- | ------------- | -------------| ------------- |
-| Ethnicity  | Content Cell  |
+| Id            | Varchar       | -------------| PRIMARY KEY   |
+| BirthDate     | Date  | -------------| ------------- |
+| DeathDate     | Date  | -------------| ------------- |
+| SSN           | Varchar  | -------------| ------------- |
+| Drivers | Varchar  | -------------| ------------- |
+| Passport  | Varchar  | -------------| ------------- |
+| Prefix  | Varchar  | -------------| ------------- |
+| First  | Varchar  | -------------| ------------- |
+| Last  | Varchar | -------------| ------------- |
+| Suffix  | Varchar  | -------------| ------------- |
+| Maiden  | Varchar  | -------------| ------------- |
+| Martial  | Char(1)  | -------------| ------------- |
+| Race  | Varchar  | -------------| ------------- |
+| Ethnicity  | Varchar | -------------| ------------- |
+| Gender | Char(1) | -------------| ------------- |
+| BirthPlace | Varchar| -------------| ------------- |
+| Address | Varchar | -------------| ------------- |
+| City | Varchar | -------------| ------------- |
+| State | Varchar | -------------| ------------- |
+| County | Varchar | -------------| ------------- |
+| Zip | Varchar | -------------| ------------- |
+| Lat | Float | -------------| ------------- |
+| Lon | Float | -------------| ------------- |
+| Healthcare_Expenses | Float | -------------| ------------- |
+| Healthcare_Coverage | Float | -------------| ------------- |
+
+## Abweichungen zur Synthea-Dokumentation
+
+In der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) wird eine Spalte "income" angegeben. In dem für dieses Projekt verwendeten, durch Synthea generierten [Breast-Cancer-Dataset](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) existiert die [csv-Datentabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/payers.csv) dessen Daten in die oben beschriebene Tabelle ["Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22/_edit#spalten--datentypen--index--und-schl%C3%BCsselinformationen) geladen werden sollen. In dieser [csv-Datentabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/payers.csv) existiert keine Spalte "income", weswegen auf diese bei der Tabellenerstellung verzichtet wurde. 
