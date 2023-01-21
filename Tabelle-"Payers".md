@@ -6,7 +6,7 @@ Die Tabelle "Payers" enthält Informationen über die Krankenversicherer. Der Ta
 
 Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
 
-`sql_table["payers"] = """CREATE TABLE IF NOT EXISTS payers (
+`"""CREATE TABLE IF NOT EXISTS payers (
                       Id VARCHAR PRIMARY KEY,
                       NAME VARCHAR,
                       ADDRESS VARCHAR,
