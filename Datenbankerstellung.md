@@ -11,4 +11,12 @@ Die Informationen belaufen sich auf:
 6. Eventuelle Fremdschlüsselbeziehungen
 7. Abweichungen zur Synthea-Dokumentation
 
+### Übersicht über die Tabellen und die synthetischen Daten
+
+Hier finden Sie eine Übersicht über alle erstellten Tabellen und die synthetischen Daten, welche mittels [Skript](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) in die jeweiligen Tabellen geladen wurden. 
+| Tabellenname  | synthetische Daten |
+| ------------- | ------------- |
+| [Patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | [patients.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/patients.csv) |
+| Content Cell  | Content Cell  |
+
 
