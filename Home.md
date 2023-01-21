@@ -1,12 +1,20 @@
 # Einführung und Informationen zum Projekt
 
-Herzlich willkommen auf der Wiki-Seite des DMA2023DataProjectA-Teams. Das vorgestellte Projekt **Projekttitel ergänzen** basiert auf synthetischen Patientendaten, die mithilfe von [Synthea](https://synthetichealth.github.io/synthea/) generiert wurden. 
+Herzlich willkommen auf der Wiki-Seite des DMA2023DataProjectA-Teams. Das vorgestellte Projekt **Projekttitel ergänzen** basiert auf synthetischen Patientendaten, die mithilfe von [Synthea](https://synthetichealth.github.io/synthea/) generiert wurden, und soll beispielhaft die Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts illustrieren. Ziel ist es durch eine möglichst transparente und nachvollziehbare Dokumentation der verwendeten und erstellten Forschungsdaten sowie der einzelnen Schritte der Datenaufbereitung und -verarbeitung die _[FAIR Prinzipien](https://doi.org/10.1038/sdata.2016.18)_ zu erfüllen, um die Daten auffindbar (_**F**indable_), zugänglich (_**A**ccessible_), interoperabel (_**I**nteroperable_) und wiederverwendbar (_**R**eusable_) zu machen.
+
+![FAIR Prinzipien von forschungsdaten.info](https://forschungsdaten.info/fileadmin/kooperationen/bwfdm/fdm/4-veroeffentlichung-archivieren/FAIR.PNG)
+
+_Quelle: [forschungsdaten.info](https://forschungsdaten.info/themen/veroeffentlichen-und-archivieren/faire-daten/)_
 
 Die Durchführung des Projekts erfolgte im Wintersemester 2022/23 im _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ des berufsbegleitenden Masterstudiengangs _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ der [Hochschule Mannheim](https://www.hs-mannheim.de/), in Kooperation mit der [Graduate School Rhein-Neckar](https://gsrn.de/) und dem [MIRACUM Konsortium](https://www.miracum.org/) der [Medizininformatik-Initative](https://www.medizininformatik-initiative.de/). 
 
 # Überblick Wiki
 
-Dieses Wiki dient der Dokumentation des Projekts und umfasst Informationen zur Projektplanung, zu den verwendeten und erstellten Daten, zur technischen Implementierung  und zur Datenverarbeitung sowie -analyse.
+Dieses Wiki dient der Dokumentation des Projekts und umfasst Informationen zur Projektplanung, zu den verwendeten und erstellten Daten, zur technischen Implementierung  und zur Datenverarbeitung sowie -analyse. Die Struktur des Wikis orientiert sich dan den Phasen des Forschungsdatenlebenszyklus.
+
+![Forschungsdatenlebenszyklus von forschungsdaten.info](https://forschungsdaten.info/fileadmin/_processed_/e/d/csm_Datenlebenszyklus_a6b6aeb3f7.png)
+
+_Quelle: [forschungsdaten.info](https://forschungsdaten.info/themen/informieren-und-planen/datenlebenszyklus/)_
 
 **Inhaltsverzeichnis ergänzen**
 
