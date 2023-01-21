@@ -14,6 +14,7 @@
   * [Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22)
   * [Tabelle "Procedures"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22)
   * [Tabelle "Conditions"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
+  * [Tabelle "Payer Transitions"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payer-Transitions%22)
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell)
 
 **[Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung)**
