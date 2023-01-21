@@ -1,0 +1,38 @@
+# Conditions
+
+Die Tabelle "Conditions" enthält Informationen über die Vorerkrankungen, die Patient*innen aus der [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) haben. Allen Vorerkrankungen ist, über einen Fremdschlüssel mit der [Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) die Encounter-ID zugeordnet, unter welcher die Vorerkrankung diagnostiziert / behandelt / notfallmedizinisch versorgt wurde. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
+
+## SQL-CREATE TABLE-Statement
+
+Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
+
+`"""CREATE TABLE IF NOT EXISTS conditions (
+                           START DATE,
+                           STOP DATE,
+                           PATIENT VARCHAR,
+                           ENCOUNTER VARCHAR,
+                           CODE INTEGER,
+                           DESCRIPTION VARCHAR,
+                           FOREIGN KEY (PATIENT)
+                              REFERENCES patients (Id) 
+                           FOREIGN KEY (Encounter)
+                              REFERENCES encounters (Id) 
+                           )`
+
+## Spalten-, Datentypen-, Index- und Schlüsselinformationen
+
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+
+Tabelle **"Conditions"**
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
+| ------------- | ------------- | -------------| ------------- |
+| Start            | Date       | -------------| ------------- |
+| Stop           | Date  | -------------| ------------ |
+| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
+| Encounter     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
+| Code | Integer  | -------------| ------------- |
+| Description | Varchar  | -------------| ------------- |
+
+
+## Abweichungen zur Synthea-Dokumentation
+
