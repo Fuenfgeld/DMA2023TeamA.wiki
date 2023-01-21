@@ -1,4 +1,4 @@
-# Patients
+# Payers
 
 Die Tabelle "Payers" enthält Informationen über die Krankenversicherer. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
 
