@@ -1,3 +1,10 @@
-Informationen und Dokumentation zur Erstellung der Datenbank
+In Datenbank source_breast_cancer.db, welche [hier](https://drive.google.com/file/d/1jZb16iCmmo5OEnyFe3yUNiTiiKmCOKUc/view?usp=share_link) gefunden werden kann, wurden mittels des Python Scripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) Tabellen eingefügt und mit synthetischen Daten aus einem breast-cancer [Datenset](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) gefüllt. 
+Auf den Folgenden Wiki-Pages finden Sie Informationen, wie die Tabellen erstellt wurden (in Form von SQL-CREATE-TABLE-Statements) und detaillierte Informationen über den Tabellenaufbau. 
+Die Informationen belaufen sich auf: 
+1. Der Tabellenname
+2. Die Bezeichnungen der in der Tabelle enthaltenen Spalten
+3. Der Datentyp der Spalte
+4. Informationen über den Inhalt der Spalte
+5. Informationen, ob ein Index auf der Spalte gesetzt wurde
+6. Eventuelle Fremdschlüsselbeziehungen
 
-_work in progress_
