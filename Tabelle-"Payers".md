@@ -34,7 +34,7 @@ Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Sk
 
 In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
 
-Tabelle **"Patients"**
+Tabelle **"Payers"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
 | ------------- | ------------- | -------------| ------------- |
 | Id            | Varchar       | -------------| PRIMARY KEY   |
