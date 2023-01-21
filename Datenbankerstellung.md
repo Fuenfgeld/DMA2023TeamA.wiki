@@ -9,5 +9,6 @@ Die Informationen belaufen sich auf:
 4. Informationen über den Inhalt der Spalte
 5. Informationen, ob ein Index auf der Spalte gesetzt wurde
 6. Eventuelle Fremdschlüsselbeziehungen
+7. Abweichungen zur Synthea-Dokumentation
 
 
