@@ -3,30 +3,30 @@
 ## 1. Administrative Daten
 
 ### 1.1 Projektinformationen
-| Kategorie | Details |
+|  | Details |
 | ----------- | ----------- |
-| Projektname      | DMA2023TeamA |
-| Projekttitel   |        |
-| Projektbeschreibung | |
-| Zielsetzung & Fragestellung | |
-| Schlagwörter | |
-| Projektlaufzeit | 09.01. - 19.02.2023 |
-| Rahmenbedingungen | Projektarbeit im Modul _Datenmanagement und Archivierung im Umfeld der Forschung_ im berufsbegleitenden Masterstudiengang _Biomedizinische Informatik und Data Science_ |
-| Finanzierung | keine |
+| **Projektname**      | DMA2023TeamA |
+| **Projekttitel**   |        |
+| **Projektbeschreibung** | |
+| **Zielsetzung & Fragestellungen** | |
+| **Schlagwörter** | Forschungsdatenmanagement, synthetische Daten, Brustkrebs|
+| **Projektlaufzeit** | 09.01.2023 - 19.02.2023 |
+| **Rahmenbedingungen** | Projektarbeit im Modul _Datenmanagement und Archivierung im Umfeld der Forschung_ <br> im berufsbegleitenden Masterstudiengang _Biomedizinische Informatik und Data Science_ |
+| **Finanzierung** | keine |
 
 ## 1.2 Dokumentinformationen
 
 | Version | Datum | Änderungen |
 | ----------- | ----------- | ----------- |
-| v0.1 | 23-01-2023 | erster Entwurf |
-|  |  |
+| v0.1 | 19-01-2023 | erster Entwurf |
+| v0.2 | 21-01-2023 | Ergänzungen Abschnitt 3 |
 
 
 ## 2. Verantwortlichkeiten
 
 | Name | Rolle | Institution | Kontaktdaten |
 | ----------- | ----------- | ----------- | ----------- |
-| Jessica Vasseur | Forscher | Johann Wolfgang Goethe-Universität Frankfurt, Universitätsklinikum Frankfurt, Institut für Medizininformatik | jessica.vasseur@master-bids.de |
+| Jessica Vasseur | Forscherin | Johann Wolfgang Goethe-Universität Frankfurt <br> Institut für Medizininformatik | jessica.vasseur@master-bids.de <br> [ORCID 0000-0002-7378-9829](https://orcid.org/0000-0002-7378-9829)|
 | Regina Fischer | | | |
 | Tobias Herath | | | |
 
