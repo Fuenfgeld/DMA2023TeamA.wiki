@@ -9,6 +9,7 @@
 
 **[Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenerhebung)**
 * [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung)
+* [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)
   * [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22)
   * [Tabelle "Payers"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22)
   * [Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22)
