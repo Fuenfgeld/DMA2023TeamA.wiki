@@ -17,6 +17,9 @@ Hier finden Sie eine Übersicht über alle erstellten Tabellen und die synthetis
 | Tabellenname  | synthetische Daten |
 | ------------- | ------------- |
 | [Patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | [patients.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/patients.csv) |
-| Content Cell  | Content Cell  |
-
+| [Payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Content Cell  |
+| [Encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | Content Cell  |
+| [Procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | Content Cell  |
+| [Conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | Content Cell  |
+| [Payer Transitions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payer-Transitions%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)  | Content Cell  |
 
