@@ -1,3 +1,3 @@
-Informationen und Dokumentation zur Datenverarbeitung
+Informationen und Dokumentation zur Datenverarbeitung und Datenspeicherung
 
 _work in progress_
