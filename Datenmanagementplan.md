@@ -19,7 +19,7 @@
 | Version | Datum | Änderungen | Verantwortliche:r |
 | ----------- | ----------- | ----------- | ----------- |
 | v0.1 | 19-01-2023 | erster Entwurf | JV |
-| v0.2 | 21-01-2023 | Ergänzungen Abschnitt 3 | JV |
+| v0.2 | 22-01-2023 | Ergänzungen Abschnitt 3 | JV |
 
 
 ## 2. Verantwortlichkeiten
@@ -146,6 +146,18 @@ Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen Wiki 
 * Dokumentation der technischen Infrastruktur (Packages, Versionen)
 
 **_ToDo: weitere Punkte sowie Details ergänzen, Dokumentation auch innerhalb des Repositories statt nur Wiki?_**
+
+
+#### 3.3.x Standardterminologien / Ontologien
+
+| Standard | Verwendung |
+| ----------- | ----------- |
+| [SNOMED-CT](https://www.snomed.org/snomed-ct/Use-SNOMED-CT) | Diagnosen, Prozeduren |
+| [RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) | Medikation |
+| [CVX](https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=vg) | Immunisierungen |
+| [LOINC](https://loinc.org/) | Mess- oder Laborwerte |
+
+**_ToDo: zusätzliche Informationen zu verwendeten Standards ergänzen, ggf. angeben in welchen Tabellen_**
 
 
 ### 3.4 Data Access and Data Sharing
