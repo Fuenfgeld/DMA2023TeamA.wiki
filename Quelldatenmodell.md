@@ -269,3 +269,10 @@ _Kommentar: Quelldatei enthält keine Daten_
 | | Quantity | Numeric | `true` | Quantity of supply used. |
 
 _Kommentar: Quelldatei enthält keine Daten_
+
+## Weiterverarbeitung
+
+Zunächst wurden aus den bereitgestellten CSV-Dateien die für die Beantwortung der definierten Forschungsfrage relevanten Dateien identifiziert. Diese wurden mithilfe eines im Rahmen des Projekts erstellten Python Skripts [Setup_and_fill_Database.ipynb]
+in die entsprechenden Tabellen der Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1jZb16iCmmo5OEnyFe3yUNiTiiKmCOKUc/) geladen. 
+
+Weitere Informationen zur Erstellung der Quelldatenbank und dem Import der Quelldaten sowie Details zu Abweichungen zur Synthea-Dokumentation finden sich im Wiki unter [Datenbankerstellung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung/) und den Seiten zu den einzelnen Datenbanktabellen. 
