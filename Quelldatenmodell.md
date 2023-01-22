@@ -1,32 +1,48 @@
-# 
+# Quelldatenmodell
 
 Die Beschreibungen der einzelnen Tabellen wurden aus dem _[CSV File Date Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)_ im Wiki des [Synthea Github Repositories](https://github.com/synthetichealth/synthea) übernommen und übersetzt. Im verwendeten Datensatz nicht vorhandene Tabellen wurden aus der Auflistung gelöscht. 
 
-Im Datensatz "breast_cancer" sind die folgenden CSV-Dateien enthalten
+## Überblick Datensatz
+
+Im verwendeten Synthea-Datensatz "breast_cancer" sind die folgenden CSV-Dateien enthalten:
+
 | Datei | Beschreibung |
 |------|-------------|
-| [`careplans.csv`](#careplans) | patientenbezogene Daten zum Behandlungsplan, inklusive Ziele |
-| [`conditions.csv`](#conditions) | patientenbezogene Daten zu Erkrankungen oder Diagnosen |
-| [`devices.csv`](#devices) | patientenbezogene Daten zu Medizinprodukten |
-| [`encounters.csv`](#encounters) | fallbezogene Daten |
-| [`imaging_studies.csv`](#imaging-studies) | Metadaten zur bildgebenden Diagnostik |
-| [`immunizations.csv`](#immunizations) | patientenbezogene Daten zu Immunisierungen |
-| [`medications.csv`](#medications) | patientenbezogene Daten zur Medikation |
-| [`observations.csv`](#observations) | patientenbezogene Daten zu Messwerten, inklusive Vitalzeichen und Laborparameter |
-| [`organizations.csv`](#organizations) | organisationsbezogene Daten zu Gesundheitsdienstleistern, inklusive Krankenhäuser |
-| [`patients.csv`](#patients) | patientenbezogene Stammdaten |
-| [`payer_transitions.csv`](#payer-transitions) | patientenbezogene Versicherungsdaten |
-| [`payers.csv`](#payers) | organisationsbezogene Daten zu Krankenversicherungen |
-| [`procedures.csv`](#procedures) | patientenbezogene Daten zu Prozeduren, inklusive Operationen |
-| [`providers.csv`](#providers) | organisationsbezogene Daten zu den behandelnden Ärzten/Ärztinnen |
-| [`supplies.csv`](#supplies) | Verbrauchsmaterialien für die Patientenversorgung. |
+| [`careplans.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/careplans.csv) | patientenbezogene Daten zum Behandlungsplan, inklusive Ziele |
+| [`conditions.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/conditions.csv) | patientenbezogene Daten zu Erkrankungen oder Diagnosen |
+| [`devices.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/devices.csv) | patientenbezogene Daten zu Medizinprodukten |
+| [`encounters.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/encounters.csv) | fallbezogene Daten |
+| [`imaging_studies.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/imaging_studies.csv) | Metadaten zur bildgebenden Diagnostik |
+| [`immunizations.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/immunizations.csv) | patientenbezogene Daten zu Immunisierungen |
+| [`medications.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/medications.csv) | patientenbezogene Daten zur Medikation |
+| [`observations.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/observations.csv) | patientenbezogene Daten zu Messwerten, inklusive Vitalzeichen und Laborparameter |
+| [`organizations.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/organizations.csv) | organisationsbezogene Daten zu Gesundheitsdienstleistern, inklusive Krankenhäuser |
+| [`patients.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/patients.csv) | patientenbezogene Stammdaten |
+| [`payer_transitions.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/payer_transitions.csv) | patientenbezogene Versicherungsdaten |
+| [`payers.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/payers.csv) | organisationsbezogene Daten zu Krankenversicherungen |
+| [`procedures.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/procedures.csv) | patientenbezogene Daten zu Prozeduren, inklusive Operationen |
+| [`providers.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/providers.csv) | organisationsbezogene Daten zu den behandelnden Ärzten/Ärztinnen |
+| [`supplies.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/supplies.csv) | Verbrauchsmaterialien für die Patientenversorgung. |
 
+## Data Dictionary Tabellen
+Im Folgenden sind Informationen zum Data Dictionary für jede CSV-Datei zu finden. Spalten aus der Synthea-Dokumentation, die in den bereitgestellten Dateien nicht enthalten sind, sind durchgestrichen. 
 
-Im Folgenden sind Informationen zum Data Dictionary für jede CSV-Tabelle zu finden:
+### CarePlans
+| | Column Name | Data Type | Required? | Description |
+|-|-------------|-----------|-----------|-------------|
+| :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the care plan. |
+| | Start | Date (`YYYY-MM-DD`) | `true` | The date the care plan was initiated. |
+| | Stop | Date (`YYYY-MM-DD`) | `false` | The date the care plan ended, if applicable. |
+| :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
+| :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter when the care plan was initiated. |
+| | Code | String | `true` | Code from SNOMED-CT |
+| | Description | String | `true` | Description of the care plan. |
+| | ReasonCode | String | `true` | Diagnosis code from SNOMED-CT that this care plan addresses. |
+| | ReasonDescription | String | `true` | Description of the reason code. |
 
-_**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetzen. Leere Tabellen markieren.**_
+_Kommentar: Quelldatei enthält keine Daten_
 
-# Conditions
+### Conditions
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Start | Date (`YYYY-MM-DD`) | `true` | The date the condition was diagnosed. |
@@ -36,7 +52,7 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Code | String | `true` | Diagnosis code from SNOMED-CT |
 | | Description | String | `true` | Description of the condition. |
 
-# Devices
+### Devices
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the device was associated to the patient. |
@@ -47,7 +63,7 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Description | String | `true` | Description of the device. |
 | | UDI | String | `true` | [Unique Device Identifier](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics) for the device. |
 
-# Encounters
+### Encounters
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the encounter. |
@@ -58,7 +74,6 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | :old_key: | Provider | UUID | `true` | Foreign key to the Provider. |
 | :old_key: | Payer | UUID | `true` | Foreign key to the Payer. |
 | | EncounterClass | String | `true` | The class of the encounter, such as `ambulatory`, `emergency`, `inpatient`, `wellness`, or `urgentcare` |
-| | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 | | Description | String | `true` | Description of the type of encounter. |
 | | Base_Encounter_Cost | Numeric | `true` | The base cost of the encounter, **not** including any line item costs related to medications, immunizations, procedures, or other services. |
 | | Total_Claim_Cost | Numeric | `true` | The total cost of the encounter, including all line items. |
@@ -66,24 +81,26 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | ReasonCode | String | `false` | Diagnosis code from SNOMED-CT, **only if** this encounter targeted a specific condition. |
 | | ReasonDescription | String | `false` | Description of the reason code. |
 
-# Imaging Studies
+### Imaging Studies
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Id | UUID | `true` | Non-unique identifier of the imaging study. An imaging study may have multiple rows. |
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the imaging study was conducted. |
 | :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
 | :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the imaging study was conducted. 
-| | Series UID | UUID | `true` | Imaging Study series DICOM UID. |
+| | ~~Series UID~~ | ~~UUID~~ | ~~`true`~~ | ~~Imaging Study series DICOM UID.~~ |
 | | Body Site Code | String | `true` | A SNOMED Body Structures code describing what part of the body the images in the series were taken of. |
 | | Body Site Description | String | `true` | Description of the body site. |
 | | Modality Code | String | `true` | A [DICOM-DCM](https://github.com/synthetichealth/synthea/wiki/Generic-Module-Framework%3A-Basics#dicom-dcm-codes) code describing the method used to take the images. |
 | | Modality Description | String | `true` | Description of the modality. |
-| | Instance UID | UUID | `true` | Imaging Study instance DICOM UID. |
+| | ~~Instance UID~~ | ~~UUID~~ | ~~`true`~~ | ~~Imaging Study instance DICOM UID.~~ |
 | | SOP Code | String | `true` | A [DICOM-SOP](https://github.com/synthetichealth/synthea/wiki/Generic-Module-Framework%3A-Basics#dicom-sop-codes) code describing the Subject-Object Pair (SOP) that constitutes the image. |
 | | SOP Description | String | `true` | Description of the SOP code. |
-| | Procedure Code | String | `true` | Procedure code from SNOMED-CT. |
+| | ~~Procedure Code~~ | ~~String~~ | ~~`true`~~ | ~~Procedure code from SNOMED-CT.~~ |
 
-# Immunizations
+_Kommentar: Quelldatei enthält keine Daten_
+
+### Immunizations
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date the immunization was administered. |
@@ -91,9 +108,9 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the immunization was administered. 
 | | Code | String | `true` | Immunization code from CVX. |
 | | Description | String | `true` | Description of the immunization. |
-| | Cost | Numeric | `true` | The line item cost of the immunization. |
+| | Base_Cost | Numeric | `true` | The line item cost of the immunization. |
 
-# Medications
+### Medications
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the medication was prescribed. |
@@ -110,13 +127,13 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | ReasonCode | String | `false` | Diagnosis code from SNOMED-CT specifying why this medication was prescribed. |
 | | ReasonDescription | String | `false` | Description of the reason code. |
 
-# Observations
+### Observations
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the observation was performed. |
 | :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
 | :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the observation was performed. |
-| | Category | String | `false` | Observation category. |
+| | ~~Category~~ | ~~String~~ | ~~`false`~~ | ~~Observation category.~~ |
 | | Code | String | `true` | Observation or Lab code from LOINC |
 | | Description | String | `true` | Description of the observation or lab. |
 | | Value | String | `true` | The recorded value of the observation. |
@@ -138,7 +155,7 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Revenue | Numeric | `true` | The monetary revenue of the organization during the entire simulation. |
 | | Utilization | Numeric | `true` | The number of Encounters performed by this Organization. |
 
-# Patients
+### Patients
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :key: | Id | UUID | `true` | Primary Key. Unique Identifier of the patient. |
@@ -166,21 +183,21 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Lon | Numeric | `false` | Longitude of Patient's address. |
 | | Healthcare_Expenses | Numeric | `true` | The total lifetime cost of healthcare to the patient (i.e. what the patient paid). |
 | | Healthcare_Coverage | Numeric | `true` | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid). |
-| | Income | Numeric | `true` | Annual income for the Patient |
+| | ~~Income~~ | ~~Numeric~~ | ~~`true`~~ | ~~Annual income for the Patient~~ |
 
-# Payer Transitions
+### Payer Transitions
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
-| | Member ID | UUID | `false` | Member ID for the Insurance Plan. |
+| | ~~Member ID~~ | ~~UUID~~ | ~~`false`~~ | ~~Member ID for the Insurance Plan.~~ |
 | | Start_Year | Date (`YYYY`) | `true` | The year the coverage started (inclusive). |
 | | End_Year | Date (`YYYY`) | `true` | The year the coverage ended (inclusive). |
 | :old_key: | Payer | UUID | `true` | Foreign key to the Payer. |
-| :old_key: | Secondary Payer | UUID | `false` | Foreign key to the Secondary Payer. |
+| | ~~Secondary Payer~~ | ~~UUID~~ | ~~`false`~~ | ~~Foreign key to the Secondary Payer.~~ |
 | | Ownership | String | `false` | The owner of the insurance policy. Legal values: `Guardian`, `Self`, `Spouse`. |
-| | Owner Name | String | `false` | The name of the insurance policy owner. |
+| | ~~Owner Name~~ | ~~String~~ | ~~`false`~~ | ~~The name of the insurance policy owner.~~ |
 
-# Payers
+### Payers
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :key: | Id | UUID | `true` | Primary key of the Payer (e.g. Insurance). |
@@ -205,11 +222,11 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | QOLS_Avg | Numeric | `true` | The average Quality of Life Scores (QOLS) for all patients enrolled with this Payer during the entire simulation. |
 | | Member_Months | Numeric | `true` | The total number of months that patients were enrolled with this Payer during the simulation and paid monthly premiums (if any). |
 
-# Procedures
+### Procedures
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
-| | Start <br/> ("Date", prior to v3.0.0 ) | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the procedure was performed. |
-| | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `false` | The date and time the procedure was completed, if applicable. 
+| | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | The date and time the procedure was performed. |
+| | ~~Stop~~ | ~~iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`)~~ | ~~`false`~~ | ~~The date and time the procedure was completed, if applicable.~~ |
 | :old_key: | Patient | UUID | `true` | Foreign key to the Patient. |
 | :old_key: | Encounter | UUID | `true` | Foreign key to the Encounter where the procedure was performed. 
 | | Code | String | `true` | Procedure code from SNOMED-CT |
@@ -218,7 +235,7 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | ReasonCode | String | `false` | Diagnosis code from SNOMED-CT specifying why this procedure was performed. |
 | | ReasonDescription | String | `false` | Description of the reason code. |
 
-# Providers
+### Providers
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :key: | Id | UUID | `true` | Primary key of the Provider/Clinician. |
@@ -234,7 +251,7 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Lon | Numeric | `false` | Longitude of Provider's address. |
 | | Utilization | Numeric | `true` | The number of Encounter's performed by this provider. |
 
-# Supplies
+### Supplies
 | | Spaltenname | Datentyp | Erforderlich? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Date | Date (`YYYY-MM-DD`) | `true` | The date the supplies were used. |
@@ -243,4 +260,5 @@ _**ToDo: im Datensatz nicht vorhandene Spalten löschen? Beschreibung übersetze
 | | Code | String | `true` | Code for the type of supply used, from SNOMED-CT |
 | | Description | String | `true` | Description of supply used. |
 | | Quantity | Numeric | `true` | Quantity of supply used. |
-_work in progress_
+
+_Kommentar: Quelldatei enthält keine Daten_
