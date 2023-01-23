@@ -28,7 +28,7 @@
 | ----------- | ----------- | ----------- | ----------- |
 | Jessica Vasseur | Forscherin | Johann Wolfgang Goethe-Universität Frankfurt <br> Institut für Medizininformatik | jessica.vasseur@master-bids.de <br> [ORCID 0000-0002-7378-9829](https://orcid.org/0000-0002-7378-9829)|
 | Regina Fischer | | | |
-| Tobias Herath | | | |
+| Tobias Herath | Forscher | LGC Axolabs GmbH <br> Nucleic Acid Therapeutics | tobias.herath@master-bids.de <br> |
 
 **_ToDo: bitte Kontaktdaten ergänzen; auch Max Fünfgeld als quasi Projektleiter angeben?_**
 
