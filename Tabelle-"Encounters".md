@@ -4,52 +4,32 @@ Die Tabelle "Encounters" enthält Informationen über die Gründe, weswegen Pati
 
 ## SQL-CREATE TABLE-Statement
 
-Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-`CREATE TABLE IF NOT EXISTS encounters (
-                           Id Varchar PRIMARY KEY,
-                           START DATETIME,
-                           STOP DATETIME,
-                           PATIENT VARCHAR,
-                           ORGANIZATION VARCHAR,
-                           PROVIDER VARCHAR,
-                           PAYER VARCHAR,
-                           ENCOUNTERCLASS VARCHAR,
-                           CODE INTEGER,
-                           DESCRIPTION VARCHAR,
-                           BASE_ENCOUNTER_COST FLOAT,
-                           TOTAL_CLAIM_COST FLOAT,
-                           PAYER_COVERAGE FLOAT,
-                           REASONCODE INTEGER,
-                           REASONDESCRIPTION VARCHAR,
-                           FOREIGN KEY (PATIENT)
-                             REFERENCES patients (Id)
-                           FOREIGN KEY (PAYER)
-                             REFERENCES payers (Id)
-                           )`
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE encounters](https://github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#L5)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Encounters"**
-| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
-| ------------- | ------------- | -------------| ------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   |
-| Start     | Datetime | -------------| ------------- |
-| Stop     | Datetime  | -------------| ------------- |
-| Patient           | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| Organization | Varchar  | -------------| ------------- |
-| Provider  | Varchar  | -------------| ------------- |
-| Payer  | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| EncounterClass  | Varchar  | -------------| ------------- |
-| Code  | Integer | -------------| ------------- |
-| Description  | Varchar | -------------| ------------- |
-| Base_Encounter_Cost  | Float  | -------------| ------------- |
-| Total_Claim_Cost  | Float  | -------------| ------------- |
-| Payer_Coverage  | Float  | -------------| ------------- |
-| ReasonCode  | Integer | -------------| ------------- |
-| ReasonDescription | Varchar | -------------| ------------- |
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen | Beschreibung |
+| ------------- | ------------- | -------------| ------------- | ------------- |
+| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Behandlung |
+| Start     | Datetime | -------------| ------------- | Beginn der Behandlung |
+| Stop     | Datetime  | -------------| ------------- | Ende der Behandlung |
+| Patient           | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, Referenziert [den Patient / die Patientin](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) 
+| Organization | Varchar  | -------------| ------------- | Einzigartiger Bezeichner der medizinischen Einrichung <br> in welcher die Behandlung stattfand |
+| Provider  | Varchar  | -------------| ------------- | Einzigartiger Bezeichner des behandelnden Arztes <br> / der behandelnden Ärztin
+| Payer  | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Einzigartiger Bezeichner der [Krankenkasse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)<br> des Patienten / der Patientin
+| EncounterClass  | Varchar  | -------------| ------------- | Typ der Behandlung, bspw. ambulant(ambulantory)<br>Notfall(emergency), stationär(inpatient) <br>Vorsorge(wellness) oder Notfallambulant(urgentcare)
+| Code  | Integer | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/)
+| Description  | Varchar | -------------| ------------- | Beschreibung der Behandlung
+| Base_Encounter_Cost  | Float  | -------------| ------------- | Grundkosten der Behandlung (ohne Medikation,<br> Impfungen, Untersuchungen und andere<br> Dienstleitungen
+| Total_Claim_Cost  | Float  | -------------| ------------- | Vollständige Kosten
+| Payer_Coverage  | Float  | -------------| ------------- | Betrag, welcher von der Krankenkasse übernommen wird
+| ReasonCode  | Integer | -------------| ------------- | [SNOMED-CT](https://browser.ihtsdotools.org/) Diagnosecode für spezielle <br> Erkrankungen
+| ReasonDescription | Varchar | -------------| ------------- | Beschreibung des ReasonCode
 
 
 ## Abweichungen zur Synthea-Dokumentation
