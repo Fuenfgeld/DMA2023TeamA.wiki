@@ -10,7 +10,7 @@ Einen Permalink zum Codeblock im Skript finden sie hier:[CREATE TABLE conditions
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Conditions"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung 
