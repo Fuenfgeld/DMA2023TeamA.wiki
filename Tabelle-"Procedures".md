@@ -4,38 +4,25 @@ Die Tabelle "Procedures" enthält Informationen über die Behandlungen, denen si
 
 ## SQL-CREATE TABLE-Statement
 
-Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-`CREATE TABLE IF NOT EXISTS procedures (
-                           DATE DATETIME,
-                           PATIENT VARCHAR,
-                           ENCOUNTER VARCHAR,
-                           CODE INTEGER,
-                           DESCRIPTION VARCHAR,
-                           BASE_COST FLOAT,
-                           REASONCODE VARCHAR,
-                           REASONDESCRIPTION VARCHAR,
-                           FOREIGN KEY (PATIENT)
-                             REFERENCES patients (Id) 
-                           FOREIGN KEY (Encounter)
-                             REFERENCES encounters (Id) 
-                           )`
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE procedures](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#C13:L2)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Procedures"**
-| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
-| ------------- | ------------- | -------------| ------------- |
-| Date            | Datetime       | -------------| ------------- |
-| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| Encounter     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| Code           | Integer  | -------------| ------------ |
-| Description | Varchar  | -------------| ------------- |
-| Base_Cost | Float  | -------------| ------------- |
-| ReasonCode  | Varchar  | -------------| ------------- |
-| ReasonDescription  | Varchar  | -------------| ------------- |
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung
+| ------------- | ------------- | -------------| ------------- |------------- |
+| Date            | Datetime       | -------------| ------------- | Datum, an welchem die Behandlungsmethode angewandt wurde.
+| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert [den Patient / die Patientin](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) 
+| Encounter     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert [die Behandlung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
+| Code           | Integer  | -------------| ------------ | Behandlungs-[SNOMED-CT Code](https://browser.ihtsdotools.org/)
+| Description | Varchar  | -------------| ------------- | Beschreibung der Behandlung
+| Base_Cost | Float  | -------------| ------------- | Grundkosten der Behandlung
+| ReasonCode  | Varchar  | -------------| ------------- | Diagnose-[SNOMED-CT Code](https://browser.ihtsdotools.org/)
+| ReasonDescription  | Varchar  | -------------| ------------- | Beschreibung des ReasonCode
 
 
 
