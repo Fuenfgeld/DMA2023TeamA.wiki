@@ -4,32 +4,22 @@ Die Tabelle "Payer Transitions" enthält Informationen über den Versicherungsst
 
 ## SQL-CREATE TABLE-Statement
 
-Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-`CREATE TABLE IF NOT EXISTS payer_transitions (
-                                  PATIENT VARCHAR,
-                                  START_YEAR DATE,
-                                  END_YEAR DATE,
-                                  PAYER VARCHAR,
-                                  OWNERSHIP VARCHAR,
-                                  FOREIGN KEY (PATIENT)
-                                    REFERENCES patients (Id)
-                                  FOREIGN KEY (PAYER)
-                                    REFERENCES payers (Id)
-                                  )`
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE payer transitions](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#C11:L2)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Payer Transitions"**
-| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
-| ------------- | ------------- | -------------| ------------- |
-| Start_Year            | Date       | -------------| ------------- |
-| End_Year           | Date  | -------------| ------------ |
-| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| Payer     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
-| Ownership | Varchar  | -------------| ------------- |
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung
+| ------------- | ------------- | -------------| ------------- | ------------- |
+| Start_Year            | Date       | -------------| ------------- | Jahr (inklusive), ab welchem der Patient bei der Krankenkasse <br> krankenversichert ist. 
+| End_Year           | Date  | -------------| ------------ | Jahr (inklusive), ab welchem ein Patient nicht mehr bei <br> einer Krankenkasse krankenversichert ist. 
+| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert [den Patient / die Patientin](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) 
+| Payer     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Einzigartiger Bezeichner der [Krankenkasse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)<br> des Patienten / der Patientin
+| Ownership | Varchar  | -------------| ------------- | Inhaber der Versicherungspolice. "Self" - Patient selbst <br> ist Inhaber, "Guardian" - Wird durch Elternteil / Vormund verwaltet<br> ("Familienversichert"), "Spouse" - Partner/in verwaltet
 
 
 
