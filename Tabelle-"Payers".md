@@ -4,60 +4,38 @@ Die Tabelle "Payers" enthält Informationen über die Krankenversicherer. Der Ta
 
 ## SQL-CREATE TABLE-Statement
 
-Für die Erstellung der Tabelle wurde folgendes SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) verwendet:
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-`CREATE TABLE IF NOT EXISTS payers (
-                      Id VARCHAR PRIMARY KEY,
-                      NAME VARCHAR,
-                      ADDRESS VARCHAR,
-                      CITY VARCHAR,
-                      STATE_HEADQUATERED VARCHAR,
-                      ZIP VARCHAR,
-                      PHONE VARCHAR,
-                      AMOUNT_COVERED FLOAT,
-                      ANOUNT_UNCOVERED FLOAT,
-                      REVENUE INTEGER,
-                      COVERED_ENCOUNTERS INTEGER,
-                      UNCOVERED_ENCOUNTERS INTEGER,
-                      COVERED_MEDICATIONS INTEGER,
-                      UNCOVERED_MEDIACTIONS INTEGER,
-                      COVERED_PROCEDURES INTEGER,
-                      UNCOVERED_PROCEDURES INTEGER,
-                      COVERED_IMMUNIZATIONS INTEGER,
-                      UNCOVERED_IMMUNIZATIONS INTEGER,
-                      UNIQUE_CUSTOMERS INTEGER,
-                      QOLS_AVG FLOAT,
-                      MEMBER_MONTHS INTEGER
-                      )`
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE payers](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#C12:L1)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices sowie Primär- und Fremdschlüsselinformationen. 
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Payers"**
-| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| 
-| ------------- | ------------- | -------------| ------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   |
-| Name     | Varchar | -------------| ------------- |
-| Address     | Varchar  | -------------| ------------- |
-| City           | Varchar  | -------------| ------------- |
-| State_Headquatered | Varchar  | -------------| ------------- |
-| Zip  | Varchar  | -------------| ------------- |
-| Phone  | Varchar  | -------------| ------------- |
-| Amount_Covered  | Float  | -------------| ------------- |
-| Amount_Uncovered  | Float | -------------| ------------- |
-| Revenue  | Integer | -------------| ------------- |
-| Covered_Encounters  | Varchar  | -------------| ------------- |
-| Uncovered_Encounters  | Integer  | -------------| ------------- |
-| Covered_Medications  | Integer  | -------------| ------------- |
-| Uncovered_Medications  | Integer | -------------| ------------- |
-| Covered_Procedures | Integer | -------------| ------------- |
-| Uncovered_Procedures | Integer| -------------| ------------- |
-| Covered_Immunizations | Integer | -------------| ------------- |
-| Uncovered_Immunizations | Integer | -------------| ------------- |
-| Unique_Customers | Integer | -------------| ------------- |
-| QOLS_Avg | Float | -------------| ------------- |
-| Member_Months | Integer | -------------| ------------- |
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung|
+| ------------- | ------------- | -------------| ------------- |------------- |
+| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Krankenkasse
+| Name     | Varchar | -------------| ------------- | Name der Krankenkasse
+| Address     | Varchar  | -------------| ------------- | Straße des Sitzes der Krankenkasse, ohne Kommata oder Zeilenumbrüche
+| City           | Varchar  | -------------| ------------- | Stadt, in welcher die Krankenkasse ihren Sitz hat.
+| State_Headquatered | Varchar  | -------------| ------------- | Bundesland (z.B. TX für Texas)
+| Zip  | Varchar  | -------------| ------------- | Postleitzahl
+| Phone  | Varchar  | -------------| ------------- | Telefonnummer
+| Amount_Covered  | Float  | -------------| ------------- | Betrag, welcher für Behandlungen in einer medizinische Einrichtung <br>übernommen wird
+| Amount_Uncovered  | Float | -------------| ------------- | Betrag, welcher für Behandlungen in einer medizinische Einrichtung <br>nicht übernommen wird und vom Patienten selbst zu tragen ist
+| Revenue  | Integer | -------------| ------------- | Gewinn
+| Covered_Encounters  | Varchar  | -------------| ------------- | Anzahl der [Besuche](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) in medizinischen Einrichtungen, für welche <br> die Krankenkasse aufgekommen ist
+| Uncovered_Encounters  | Integer  | -------------| ------------- |Anzahl der [Besuche](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) in medizinischen Einrichtungen, für welche <br> die Krankenkasse nicht aufgekommen ist
+| Covered_Medications  | Integer  | -------------| ------------- | Anzahl der Medikamente, für welche die Krankenkasse aufgekommen ist
+| Uncovered_Medications  | Integer | -------------| ------------- |Anzahl der Medikamente, für welche die Krankenkasse nicht <br> aufgekommen ist
+| Covered_Procedures | Integer | -------------| ------------- | Anzahl der [Behandlungen](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22), für welche die Krankenkasse aufgekommen ist
+| Uncovered_Procedures | Integer| -------------| ------------- |Anzahl der [Behandlungen](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22), für welche die Krankenkasse nicht <br>aufgekommen ist
+| Covered_Immunizations | Integer | -------------| ------------- | Anzahl der Impfungen, für welche die Krankenkasse aufgekommen ist
+| Uncovered_Immunizations | Integer | -------------| ------------- |Anzahl der Impfungen, für welche die Krankenkasse nicht <br> aufgekommen ist
+| Unique_Customers | Integer | -------------| ------------- | Anzahl an individuellen Versicherungsnehmern einer Krankenkasse
+| QOLS_Avg | Float | -------------| ------------- | Durchschnittlicher [Quality-Of-Life-Score](https://hqlo.biomedcentral.com/articles/10.1186/1477-7525-1-60)aller Patienten einer Krankenkasse
+| Member_Months | Integer | -------------| ------------- | Gesamtanzahl der Monate, in welchen Patienten Versicherungsnehmer waren
 
 
 ## Abweichungen zur Synthea-Dokumentation
