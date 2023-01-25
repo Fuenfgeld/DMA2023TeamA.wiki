@@ -7,8 +7,9 @@ Das folgende Datenbankschema illustriert, wie die auf den Wiki-Pages beschrieben
 * [payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payer-Transitions%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
 * [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
 * [procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
+* [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
 
-![ER-Diagramm_Breast_Cancer](https://user-images.githubusercontent.com/122642723/213893872-b1616aae-97df-4de2-af1e-131d98782ebe.png)
+![ER-Diagramm_Datenbankschema_v2](https://github.com/Fuenfgeld/DMA2023TeamA/blob/f11e3062e8dda262ffcdec7c4e8bc53152e9b834/Dokumentation/ER-Diagramm_Datenbankschema_v2.png)
 
 **LEGENDE:**
 * PK = Primary Key, Primärschlüssel
