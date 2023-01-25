@@ -4,7 +4,7 @@ Die Tabelle "medications" enthält Informationen über die Patienten. Der Tabell
 
 ## SQL-CREATE TABLE-Statement
 
-Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt.  Einen Permalink zum Codeblock im Skript in der GoogleDrive Ablage des Projekts finden sie hier: [CREATE TABLE medications](https://colab.research.google.com/drive/1wVuOwvYmoFLNhWFey-3isp9MP6cUChf_#scrollTo=q5Z5ZnpZbmkQ&line=1&uniqifier=1)
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt.  Einen Permalink zum Codeblock im Skript in der GoogleDrive Ablage des Projekts finden Sie hier: [CREATE TABLE medications](https://colab.research.google.com/drive/1wVuOwvYmoFLNhWFey-3isp9MP6cUChf_#scrollTo=q5Z5ZnpZbmkQ&line=1&uniqifier=1)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
@@ -28,4 +28,4 @@ Tabelle **"medications"**
 | REASONDESCRIPTION  | Varchar | - | - | textuelle Beschreibung der zugrundeliegenden Diagnose (SNOMED CT Term) |
 
 ## Abweichungen zur Synthea-Dokumentation
-Es wurde, für die Spalten "Patient", "Payer" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" [geändert]https://github.com/Fuenfgeld/DMA2023TeamA/wiki/_new#spalten--datentypen--index--und-schl%C3%BCsselinformationen. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient" oder "Encounter" einzufügen.
+Es wurde, für die Spalten "Patient", "Payer" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient", "Payer" oder "Encounter" einzufügen.
