@@ -6,7 +6,7 @@ Die Tabelle "Encounters" enthält Informationen über die Gründe, weswegen Pati
 
 Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE encounters](https://github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#L5)
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE encounters](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/f11e3062e8dda262ffcdec7c4e8bc53152e9b834/Code/Setup_and_fill_Database.ipynb#C14:L1)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
