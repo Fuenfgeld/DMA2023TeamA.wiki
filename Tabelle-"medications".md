@@ -13,19 +13,19 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"medications"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung |
 | ------------- | ------------- | -------------| ------------- |------------- |
-| START | Datetime | - | - | Datum und Zeit, an welchem die Medikation verschrieben wurde. |
-| STOP | Datetime | - | - | Datum und Zeit, an welchem die Verschreibung der Medikation endet, falls zutreffend. |
-| PATIENT | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Patient / die Patientin in der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) |
-| PAYER | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert die zahlende Versicherung in der Tabelle [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) |
-| ENCOUNTER | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Behandlungsfall in der Tabelle [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) |
-| CODE | Integer  | -| - | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
-| DESCRIPTION | Varchar | - | - | textuelle Bezeichnung der Medikation (RxNorm Name) |
-| BASE_COST | Float | -| - | Einzelkosten der Medikation (pro Ausgabe) |
-| PAYER_COVERAGE | Float | -| - | von der Versicherung übernommene oder erstattete Kosten |
-| DISPENSES | Integer | - | - | Anzahl der Ausgaben der Verschreibung |
-| TOTALCOST | Float | - | - | Gesamtkosten der Medikation (alle Ausgaben) |
-| REASONCODE  | Varchar | - | - | [SNOMED CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Diagnose (SCTID) |
-| REASONDESCRIPTION  | Varchar | - | - | textuelle Beschreibung der zugrundeliegenden Diagnose (SNOMED CT Term) |
+| Start | Datetime | - | - | Datum und Zeit, an welchem die Medikation verschrieben wurde. |
+| Stop | Datetime | - | - | Datum und Zeit, an welchem die Verschreibung der Medikation endet, falls zutreffend. |
+| Patient | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Patient / die Patientin in der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) |
+| Payer | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert die zahlende Versicherung in der Tabelle [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) |
+| Encounter | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Behandlungsfall in der Tabelle [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) |
+| Code | Integer  | -| - | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
+| Description | Varchar | - | - | textuelle Bezeichnung der Medikation (RxNorm Name) |
+| Base_Cost | Float | -| - | Einzelkosten der Medikation (pro Ausgabe) |
+| Payer_Coverage | Float | -| - | von der Versicherung übernommene oder erstattete Kosten |
+| Dispenses | Integer | - | - | Anzahl der Verabreichungen |
+| TotalCost | Float | - | - | Gesamtkosten der Medikation (alle Verabreichungen) |
+| ReasonCode  | Varchar | - | - | [SNOMED CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Diagnose (SCTID) |
+| ReasonDescription  | Varchar | - | - | textuelle Beschreibung der zugrundeliegenden Diagnose (SNOMED CT Term) |
 
 ## Abweichungen zur Synthea-Dokumentation
 Es wurde, für die Spalten "Patient", "Payer" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient", "Payer" oder "Encounter" einzufügen.
