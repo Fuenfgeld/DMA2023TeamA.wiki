@@ -1,1 +1,0 @@
-## Forschungsfrage und medizinischer Hintergrund
