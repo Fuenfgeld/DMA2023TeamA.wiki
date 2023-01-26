@@ -2,7 +2,7 @@
 
 ***
 **[Planung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Planung)**
-- Forschungsfrage und medizinischer Hintergrund
+- [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/Forschungsfrage)
 - [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan)
 
 
