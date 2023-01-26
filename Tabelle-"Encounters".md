@@ -27,7 +27,7 @@ Tabelle **"Encounters"**
 | Description  | Varchar | -------------| ------------- | Beschreibung des Behandlungstyps (SNOMED CT Term)
 | Base_Encounter_Cost  | Float  | -------------| ------------- | Grundkosten der Behandlung (ohne Einzelkosten für Medikation, Impfungen, Untersuchungen und andere Dienstleistungen)
 | Total_Claim_Cost  | Float  | -------------| ------------- | Gesamtkosten des Behandlungsfalls, einschließlich aller Einzelposten
-| Payer_Coverage  | Float  | -------------| ------------- | Betrag, welcher von der Krankenkasse übernommen wird
+| Payer_Coverage  | Float  | -------------| ------------- | von der Versicherung übernommene oder erstattete Kosten
 | ReasonCode  | Integer | -------------| ------------- | falls der Behandlungsfall aufgrund einer bestimmten Erkrankung erfolgte: <br< [SNOMED-CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Erkrankung (SCTID)
 | ReasonDescription | Varchar | -------------| ------------- | textuelle Beschreibung der zugrundeliegenden Erkrankung (SNOMED CT Term)
 
