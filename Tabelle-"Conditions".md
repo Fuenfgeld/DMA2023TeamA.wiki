@@ -1,6 +1,6 @@
 # Conditions
 
-Die Tabelle "Conditions" enthält Informationen über die Vorerkrankungen, die Patient*innen aus der [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) haben. Allen Vorerkrankungen ist, über einen Fremdschlüssel mit der [Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) die Encounter-ID zugeordnet, unter welcher die Vorerkrankung diagnostiziert / behandelt / notfallmedizinisch versorgt wurde. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
+Die Tabelle "Conditions" enthält Informationen zu Erkrankungen oder Diagnosen, die Patient*innen aus der [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) haben. Allen Vorerkrankungen ist, über einen Fremdschlüssel mit der [Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) der Aufenthalt zugeordnet, an dem die Diagnose gestellt wurde. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
 
 ## SQL-CREATE TABLE-Statement
 
@@ -13,15 +13,15 @@ Einen Permalink zum Codeblock im Skript finden sie hier:[CREATE TABLE conditions
 In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
 Tabelle **"Conditions"**
-| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung 
+| Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen | Beschreibung |
 | ------------- | ------------- | -------------| ------------- | ------------- |
-| Start            | Date       | -------------| ------------- | Datum, an welchem die Erkankung diagnostiziert wurde
-| Stop           | Date  | -------------| ------------ | Falls vorhanden: Datum, ab welchem die Erkrankung <br> als geheilt gilt 
-| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert [den Patient / die Patientin](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
-| Encounter     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert [die Behandlung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
-| Code | Integer  | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/)
-| Description | Varchar  | -------------| ------------- | Beschreibung der Erkrankung
+| Start            | Date       | -------------| ------------- | Datum der Diagnosestellung |
+| Stop           | Date  | -------------| ------------ | Falls zutreffend: Datum, ab dem die Erkrankung nicht mehr vorliegt | 
+| Patient     | Varchar | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Patient / die Patientin in der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
+| Encounter     | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Behandlungsfall in der Tabelle [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) |
+| Code | Integer  | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/) (SCTID) der Diagnose |
+| Description | Varchar  | -------------| ------------- | Beschreibung der Diagnose (SNOMED CT Term) |
 
 
 ## Abweichungen zur Synthea-Dokumentation
-Es wurde, für die Spalten "Patient" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" [geändert]https://github.com/Fuenfgeld/DMA2023TeamA/wiki/_new#spalten--datentypen--index--und-schl%C3%BCsselinformationen. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient" oder "Encounter" einzufügen.
+Es wurde, für die Spalten "Patient" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient" oder "Encounter" einzufügen.
