@@ -1,6 +1,6 @@
 # Payers
 
-Die Tabelle "Payers" enthält Informationen über die Krankenversicherer. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
+Die Tabelle "Payers" enthält organisationsbezogene Informationen über die Krankenversicherungen. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
 
 ## SQL-CREATE TABLE-Statement
 
@@ -15,29 +15,29 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"Payers"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung|
 | ------------- | ------------- | -------------| ------------- |------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Krankenkasse
-| Name     | Varchar | -------------| ------------- | Name der Krankenkasse
-| Address     | Varchar  | -------------| ------------- | Straße des Sitzes der Krankenkasse, ohne Kommata oder Zeilenumbrüche
-| City           | Varchar  | -------------| ------------- | Stadt, in welcher die Krankenkasse ihren Sitz hat.
-| State_Headquatered | Varchar  | -------------| ------------- | Bundesland (z.B. TX für Texas)
-| Zip  | Varchar  | -------------| ------------- | Postleitzahl
+| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Versicherung
+| Name     | Varchar | -------------| ------------- | Name der Versicherung
+| Address     | Varchar  | -------------| ------------- | Adresse des Sitzes der Versicherung (ohne Kommata oder Zeilenumbrüche)
+| City           | Varchar  | -------------| ------------- | Stadt, in welcher die Versicherung ihren Sitz hat.
+| State_Headquartered | Varchar  | -------------| ------------- | Bundesstaat (z.B. TX für Texas)
+| Zip  | Varchar  | -------------| ------------- | ZIP Code
 | Phone  | Varchar  | -------------| ------------- | Telefonnummer
-| Amount_Covered  | Float  | -------------| ------------- | Betrag, welcher für Behandlungen in einer medizinische Einrichtung <br>übernommen wird
-| Amount_Uncovered  | Float | -------------| ------------- | Betrag, welcher für Behandlungen in einer medizinische Einrichtung <br>nicht übernommen wird und vom Patienten selbst zu tragen ist
-| Revenue  | Integer | -------------| ------------- | Gewinn
-| Covered_Encounters  | Varchar  | -------------| ------------- | Anzahl der [Besuche](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) in medizinischen Einrichtungen, für welche <br> die Krankenkasse aufgekommen ist
-| Uncovered_Encounters  | Integer  | -------------| ------------- |Anzahl der [Besuche](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) in medizinischen Einrichtungen, für welche <br> die Krankenkasse nicht aufgekommen ist
-| Covered_Medications  | Integer  | -------------| ------------- | Anzahl der Medikamente, für welche die Krankenkasse aufgekommen ist
-| Uncovered_Medications  | Integer | -------------| ------------- |Anzahl der Medikamente, für welche die Krankenkasse nicht <br> aufgekommen ist
-| Covered_Procedures | Integer | -------------| ------------- | Anzahl der [Behandlungen](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22), für welche die Krankenkasse aufgekommen ist
-| Uncovered_Procedures | Integer| -------------| ------------- |Anzahl der [Behandlungen](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22), für welche die Krankenkasse nicht <br>aufgekommen ist
-| Covered_Immunizations | Integer | -------------| ------------- | Anzahl der Impfungen, für welche die Krankenkasse aufgekommen ist
-| Uncovered_Immunizations | Integer | -------------| ------------- |Anzahl der Impfungen, für welche die Krankenkasse nicht <br> aufgekommen ist
-| Unique_Customers | Integer | -------------| ------------- | Anzahl an individuellen Versicherungsnehmern einer Krankenkasse
-| QOLS_Avg | Float | -------------| ------------- | Durchschnittlicher [Quality-Of-Life-Score](https://hqlo.biomedcentral.com/articles/10.1186/1477-7525-1-60)aller Patienten einer Krankenkasse
+| Amount_Covered  | Float  | -------------| ------------- | Betrag, welcher an medizinische Einrichtungen gezahlt wurde
+| Amount_Uncovered  | Float | -------------| ------------- | Betrag, welcher nicht an medizinische Einrichtungen gezahlt wurde, sondern von Patienten selber getragen wurde
+| Revenue  | Integer | -------------| ------------- | Einnahmen der Versicherung
+| Covered_Encounters  | Varchar  | -------------| ------------- | Anzahl der Behandlungsfälle, für welche  die Versicherung aufgekommen ist
+| Uncovered_Encounters  | Integer  | -------------| ------------- |Anzahl der Behandlungsfälle, für welche die Versicherung nicht aufgekommen ist
+| Covered_Medications  | Integer  | -------------| ------------- | Anzahl der Medikationen, für welche die Versicherung aufgekommen ist
+| Uncovered_Medications  | Integer | -------------| ------------- |Anzahl der Medikationen, für welche die Versicherung nicht aufgekommen ist
+| Covered_Procedures | Integer | -------------| ------------- | Anzahl der Prozeduren, für welche die Versicherung aufgekommen ist
+| Uncovered_Procedures | Integer| -------------| ------------- |Anzahl der Prozeduren, für welche die Versicherung nicht aufgekommen ist
+| Covered_Immunizations | Integer | -------------| ------------- | Anzahl der Impfungen, für welche die Versicherung aufgekommen ist
+| Uncovered_Immunizations | Integer | -------------| ------------- |Anzahl der Impfungen, für welche die Versicherung nicht aufgekommen ist
+| Unique_Customers | Integer | -------------| ------------- | Anzahl an individuellen Versicherungsnehmern einer Versicherung
+| QOLS_Avg | Float | -------------| ------------- | Durchschnittlicher [Quality-Of-Life-Score](https://hqlo.biomedcentral.com/articles/10.1186/1477-7525-1-60) aller Patienten einer Versicherung
 | Member_Months | Integer | -------------| ------------- | Gesamtanzahl der Monate, in welchen Patienten Versicherungsnehmer waren
 
 
 ## Abweichungen zur Synthea-Dokumentation
 
-Es wurde, für die Spalte "Id", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" [geändert]https://github.com/Fuenfgeld/DMA2023TeamA/wiki/_new#spalten--datentypen--index--und-schl%C3%BCsselinformationen. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Krankenversicherungs-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
+Es wurde, für die Spalte "Id", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Krankenversicherungs-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
