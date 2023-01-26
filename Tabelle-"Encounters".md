@@ -1,6 +1,6 @@
 # Encounters
 
-Die Tabelle "Encounters" enthält Informationen über die Gründe, weswegen Patient*innen aus der [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) in medizinischen Einrichtungen in Behandlung gegangen sind. Des Weiteren sind die [Krankenversicherer](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) der Patienten mit in der Tabelle über einen Fremdschlüssel verlinkt. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
+Die Tabelle "Encounters" enthält fallbezogene Informationen zum Aufenthalt von Patienten aus der [Tabelle "Patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) in medizinischen Einrichtungen. Des Weiteren sind die [Krankenversicherer](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) der Patienten mit in der Tabelle über einen Fremdschlüssel verlinkt. Der Tabellenname, die Spaltennamen, Informationen über die Spalten, Primärschlüssel und Fremdschlüsselbeziehungen stammen aus der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary).
 
 ## SQL-CREATE TABLE-Statement
 
@@ -15,25 +15,25 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"Encounters"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen | Beschreibung |
 | ------------- | ------------- | -------------| ------------- | ------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Behandlung |
-| Start     | Datetime | -------------| ------------- | Beginn der Behandlung |
-| Stop     | Datetime  | -------------| ------------- | Ende der Behandlung |
-| Patient           | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, Referenziert [den Patient / die Patientin](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) 
-| Organization | Varchar  | -------------| ------------- | Einzigartiger Bezeichner der medizinischen Einrichung <br> in welcher die Behandlung stattfand |
-| Provider  | Varchar  | -------------| ------------- | Einzigartiger Bezeichner des behandelnden Arztes <br> / der behandelnden Ärztin
-| Payer  | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Einzigartiger Bezeichner der [Krankenkasse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)<br> des Patienten / der Patientin
+| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner des Behandlungsfalls |
+| Start     | Datetime | -------------| ------------- | Beginn des Behandlungsfalls |
+| Stop     | Datetime  | -------------| ------------- | Ende des Behandlungsfalls |
+| Patient           | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Patient / die Patientin in der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) 
+| Organization | Varchar  | -------------| ------------- | Einzigartiger Bezeichner der behandelnden medizinischen Einrichung  |
+| Provider  | Varchar  | -------------| ------------- | Einzigartiger Bezeichner des behandelnden Arztes / der behandelnden Ärztin
+| Payer  | Varchar  | -------------| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert die zahlende Versicherung in der Tabelle [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)<br> des Patienten / der Patientin
 | EncounterClass  | Varchar  | -------------| ------------- | Typ der Behandlung, bspw. ambulant(ambulantory)<br>Notfall(emergency), stationär(inpatient) <br>Vorsorge(wellness) oder Notfallambulant(urgentcare)
-| Code  | Integer | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/)
-| Description  | Varchar | -------------| ------------- | Beschreibung der Behandlung
-| Base_Encounter_Cost  | Float  | -------------| ------------- | Grundkosten der Behandlung (ohne Medikation,<br> Impfungen, Untersuchungen und andere<br> Dienstleitungen
-| Total_Claim_Cost  | Float  | -------------| ------------- | Vollständige Kosten
+| Code  | Integer | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/) des Behandlungstyps (SCTID)
+| Description  | Varchar | -------------| ------------- | Beschreibung des Behandlungstyps (SNOMED CT Term)
+| Base_Encounter_Cost  | Float  | -------------| ------------- | Grundkosten der Behandlung (ohne Einzelkosten für Medikation, Impfungen, Untersuchungen und andere Dienstleistungen)
+| Total_Claim_Cost  | Float  | -------------| ------------- | Gesamtkosten des Behandlungsfalls, einschließlich aller Einzelposten
 | Payer_Coverage  | Float  | -------------| ------------- | Betrag, welcher von der Krankenkasse übernommen wird
-| ReasonCode  | Integer | -------------| ------------- | [SNOMED-CT](https://browser.ihtsdotools.org/) Diagnosecode für spezielle <br> Erkrankungen
-| ReasonDescription | Varchar | -------------| ------------- | Beschreibung des ReasonCode
+| ReasonCode  | Integer | -------------| ------------- | falls der Behandlungsfall aufgrund einer bestimmten Erkrankung erfolgte: <br< [SNOMED-CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Erkrankung (SCTID)
+| ReasonDescription | Varchar | -------------| ------------- | textuelle Beschreibung der zugrundeliegenden Erkrankung (SNOMED CT Term)
 
 
 ## Abweichungen zur Synthea-Dokumentation
 
-Es wurde, für die Spalten "Id", Patient und Payer bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" [geändert]https://github.com/Fuenfgeld/DMA2023TeamA/wiki/_new#spalten--datentypen--index--und-schl%C3%BCsselinformationen. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Encounter-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
+Es wurde, für die Spalten "Id", Patient und Payer bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Encounter-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
 
-Die Spalten "Provider" und "Organization" sind in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) als Fremdschlüssel angegeben und referenzieren die Tabellen "Organization" und "Provider". Da diese Tabellen für unsere Forschungsfrage irrelevant sind, wurden sie nicht ins Relationschema der Datenbank integriert und deswegen auch kein Fremdschlüssel auf sie gesetzt. Stattdessen wurden die Werte für diese Spalten, so wie sie im [csv-Datendokument für die Tabelle "Encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/encounters.csv) stehen, übernommen. 
+Die Spalten "Provider" und "Organization" sind in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) als Fremdschlüssel angegeben und referenzieren die Tabellen "Organization" und "Provider". Da diese Tabellen für unsere Forschungsfrage irrelevant sind, wurden sie nicht in das Relationenschema der Datenbank integriert und deswegen auch kein Fremdschlüssel auf sie gesetzt.
