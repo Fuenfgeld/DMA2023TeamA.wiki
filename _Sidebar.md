@@ -20,6 +20,7 @@
   * [Tabelle "payers"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22)
   * [Tabelle "procedures"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22)
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)
+  * [Sternschema Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Schema-Data-Warehouse)
 
 **[Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenanalyse)**
 
