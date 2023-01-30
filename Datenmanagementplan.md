@@ -20,8 +20,7 @@
 | ----------- | ----------- | ----------- | ----------- |
 | v0.1 | 19-01-2023 | erster Entwurf | JV |
 | v0.2 | 22-01-2023 | Ergänzungen Abschnitt 3 | JV |
-| v0.3 | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für Dateien / Ordner / weitere Strukturen <br>
-im GitHub Repository| TH |
+| v0.3 | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für<br> Dateien / Ordner / weitere Strukturen <br> im GitHub Repository| TH |
 
 
 ## 2. Verantwortlichkeiten
