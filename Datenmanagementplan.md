@@ -20,6 +20,8 @@
 | ----------- | ----------- | ----------- | ----------- |
 | v0.1 | 19-01-2023 | erster Entwurf | JV |
 | v0.2 | 22-01-2023 | Ergänzungen Abschnitt 3 | JV |
+| v0.3 | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für Dateien / Ordner / weitere Strukturen <br>
+im GitHub Repository| TH |
 
 
 ## 2. Verantwortlichkeiten
@@ -105,7 +107,23 @@ Die Organisation der Dateien innerhalb des öffentlichen Git Repositories und de
 
 Bei der Benennung der erzeugten Dateien werden die folgenden Konventionen eingehalten: 
 
-**_ToDo: Konventionen zur Benennung der verwendeten Dateien und Ordner, z.B. Datum YYYY-MM-DD für chronologische Sortierung, keine Leerzeichen - CamelCase oder _ - Bestandteile, ggf. Version (für Dokumente)_**
+**Namenskonventionen für Dateien**
+| Datei | Namenskonvention | Zusätzliche Bemerkungen |
+| ----------- | ----------- | ----------- |
+| [csv-Quelldateien](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) | - Dateiname in Kleinbuchstaben | - von Synthea bereitgestellte Tabellen mit Rohdaten,<br> Benamung war vorgegeben |
+| [Google Colab Jupyter-Notebooks](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) | - Dateiname in Englisch<br> - Dateinamen aus mehreren Wörtern,<br> getrennt durch Unterstriche, erlaubt | - Die jeweilige Version des Skriptes wird im Skript selbst<br> festgehalten und aktualisiert ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2))<br> - Datum des Skriptes, an welchem es kompiliert wurde,<br> wird im Skript im Format DD/MM/YYYY festgehalten ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2)) |
+| [Schemata (Bilddateien)](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation) | - Dateiname aus mehreren Wörtern, <br> getrennt durch Unterstriche, erlaubt <br> - Versionsnummer der Bilddateien steht als "_v(X)" am<br> Dateinamenende, mit (X) = laufender Versionsnummer | --------- |
+
+
+**Namenskonventionen für Ordnerstrukturen in GitHub**
+* Der Name der [Ordner](https://github.com/Fuenfgeld/DMA2023TeamA) im GitHub-Repository ist in deutscher Sprache. Er darf aus mehreren, durch Unterstrichen voneinander getrennten Wörtern, bestehen.
+
+
+**Weitere Namenskonventionen**
+| Struktur | Namenskonvention | Zusätzliche Bemerkungen |
+| ----------- | ----------- | ----------- |
+| [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) | - Branches werden, analog zu den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code), in englischer Sprache benannt <br> - Der Name darf aus mehreren Wörtern, getrennt <br> durch Unterstriche, bestehen  |  |
+
 
 Die Versionskontrolle erfolgt durch die Verwendung von Git als Versionskontrollsystem. Änderungen an existierenden Daten oder Code erfolgen üblicherweise in Branches um Konflikte zu vermeiden. Änderungen innerhalb der Arbeitskopien in der projektinternen Google Drive Ablage werden ebenfalls durch Google nachverfolgt und können bei Bedarf zurückgesetzt werden. Anpassungen an den Arbeitskopien werden regelmäßig in das öffentliche Git Repository gepusht.  Zusätzlich können erzeugte Dokumente durch versionsspezifische Suffixe (_v1 etc.) eindeutig identifiziert werden, falls es notwendig sein sollte, frühere Versionen parallel zu speichern. 
 
