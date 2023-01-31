@@ -18,7 +18,7 @@ Tabelle **"medications"**
 | Patient | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Patient / die Patientin in der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) |
 | Payer | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22payers%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert die zahlende Versicherung in der Tabelle [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) |
 | Encounter | Varchar | -| [FOREIGN KEY](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | Fremdschlüssel, referenziert den Behandlungsfall in der Tabelle [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) |
-| Code | Integer  | -| - | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
+| Code | Varchar  | -| - | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
 | Description | Varchar | - | - | textuelle Bezeichnung der Medikation (RxNorm Name) |
 | Base_Cost | Float | -| - | Einzelkosten der Medikation (pro Ausgabe) |
 | Payer_Coverage | Float | -| - | von der Versicherung übernommene oder erstattete Kosten |
