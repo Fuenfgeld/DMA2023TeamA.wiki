@@ -21,10 +21,10 @@ Tabelle **"Procedures"**
 | Code           | Integer  | -------------| ------------ | [SNOMED-CT Code](https://browser.ihtsdotools.org/) für die erfolgte Prozedur (SCT ID)
 | Description | Varchar  | -------------| ------------- | Beschreibung der erfolgten Prozedur (SNOMED CT Term)
 | Base_Cost | Float  | -------------| ------------- | Einzelkosten der erfolgten Prozedur
-| ReasonCode  | Varchar  | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Diagnose (SCTID)
+| ReasonCode  | Integer  | -------------| ------------- | [SNOMED-CT Code](https://browser.ihtsdotools.org/) der zugrundeliegenden Diagnose (SCTID)
 | ReasonDescription  | Varchar  | -------------| ------------- | Beschreibung der zugrundeliegenden Diagnose (SNOMED CT Term)
 
 
 
 ## Abweichungen zur Synthea-Dokumentation
-In der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#procedures) werden zwei Spalten "Start" und "Stop" erwähnt, mit dem Vermerk  "Date prior to v3.0.0". In der mittels Synthea generierten [Rohdatentabelle](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/procedures.csv) für die Tabelle "Procedures" ist lediglich die Spalte "Date" enthalten. Dies bedeutet, dass unser Rohdatenset vor Version v3.0.0 von Synthea erstellt wurde. 
+In der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#procedures) werden zwei Spalten "Start" und "Stop" erwähnt, mit dem Vermerk  "Date prior to v3.0.0". In der mittels Synthea generierten [Rohdatentabelle](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/procedures.csv) für die Tabelle "Procedures" ist lediglich die Spalte "Date" enthalten. Dies bedeutet, dass unser Rohdatenset vor Version v3.0.0 von Synthea erstellt wurde.  Abweichend von der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) werden die Spalten "Code" und "ReasonCode" (SNOMED CT Codes) als Integer statt als String gespeichert.
