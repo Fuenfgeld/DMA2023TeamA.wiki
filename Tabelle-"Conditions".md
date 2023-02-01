@@ -25,3 +25,5 @@ Tabelle **"Conditions"**
 
 ## Abweichungen zur Synthea-Dokumentation
 Es wurde, für die Spalten "Patient" und "Encounter", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist neue Daten in "Patient" oder "Encounter" einzufügen.
+
+Abweichend von der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) wird die Spalte "Code" (SNOMED CT Code) als Integer statt als String gespeichert.
