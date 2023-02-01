@@ -1,6 +1,6 @@
 # D_patients
 
-Die Dimensionstabelle "D_patients" enthält Stammdaten zu den Patienten. Diese Tabelle enthält ausgewählte Informationen aus der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema). 
+Die Dimensionstabelle "D_patients" enthält Stammdaten zu den Patienten. Diese Tabelle enthält ausgewählte Informationen aus der Tabelle [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema). 
 
 ## SQL-CREATE TABLE-Statement
 
