@@ -36,4 +36,6 @@ Tabelle **"Encounters"**
 
 Es wurde, für die Spalten "Id", Patient und Payer bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Encounter-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
 
+Abweichend von der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) werden die Spalten "Code" und "ReasonCode" (SNOMED CT Codes) als Integer statt als String gespeichert.
+
 Die Spalten "Provider" und "Organization" sind in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) als Fremdschlüssel angegeben und referenzieren die Tabellen "Organization" und "Provider". Da diese Tabellen für unsere Forschungsfrage irrelevant sind, wurden sie nicht in das Relationenschema der Datenbank integriert und deswegen auch kein Fremdschlüssel auf sie gesetzt.
