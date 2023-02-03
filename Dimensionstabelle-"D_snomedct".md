@@ -1,8 +1,10 @@
 # D_snomedct
 
-Die Dimensionstabelle "D_snomedct" dient als Referenz zwischen SNOMED CT Codes und den zugehörigen SNOMED CT Terms. Für den Zweck des Projekts wurde die entsprechende Liste aus den in den Tabellen der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) verwendeten Codes und zugehörigen Descriptions erstellt. 
-
-_work in progress: Auflistung der verwendeten Quelltabellen und -spalten_ 
+Die Dimensionstabelle "D_snomedct" dient als Referenz zwischen [SNOMED CT Codes](https://browser.ihtsdotools.org/) und den zugehörigen SNOMED CT Terms. Für den Zweck des Projekts wurde die entsprechende Liste aus den in den folgenden Tabellen der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) verwendeten Codes und zugehörigen Descriptions erstellt:
+* [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) - ReasonCode
+* [procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22) - Code, ReasonCode
+* [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) - ReasonCode
+* [conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22) - Code
 
 ## SQL-CREATE TABLE-Statement
 
@@ -15,5 +17,5 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_snomedct"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Code | - | - | - | INTEGER | - | PRIMARY KEY | SNOMED CT Code (SCTID) |
+| Code | - | - | - | INTEGER | - | PRIMARY KEY | [SNOMED CT Code](https://browser.ihtsdotools.org/) (SCTID) |
 | Term | - | - | - | VARCHAR | - |  | SNOMED CT Term |
