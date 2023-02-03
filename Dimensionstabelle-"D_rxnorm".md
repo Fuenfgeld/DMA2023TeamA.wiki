@@ -1,6 +1,6 @@
 # D_rxnorm
 
-Die Dimensionstabelle "D_rxnorm" dient als Referenz zwischen RXNorm Codes und den zugehörigen Namen. Für den Zweck des Projekts wurde die entsprechende Liste aus den Spalten `Code` und `Description` der [Tabelle medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22)  der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) erstellt. 
+Die Dimensionstabelle "D_rxnorm" dient als Referenz zwischen RXNorm Codes und den zugehörigen Namen. Für den Zweck des Projekts wurde die entsprechende Liste aus den Spalten `Code` und `Description` der Tabelle [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) erstellt. 
 
 ## SQL-CREATE TABLE-Statement
 
@@ -13,5 +13,5 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_rxnorm"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Code | - | - | - | INTEGER | - | PRIMARY KEY | RxNorm Code der Medikation (RxNorm CUI) |
+| Code | - | - | - | INTEGER | - | PRIMARY KEY | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
 | Term | - | - | - | VARCHAR | - |  |RxNorm Name der Medikation |
