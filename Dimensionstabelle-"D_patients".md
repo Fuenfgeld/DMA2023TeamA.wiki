@@ -10,8 +10,16 @@ _work in progress_
 
 In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Datentyp).  
 
-_work in progress_
-
 Tabelle **"D_patients"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- |------------- | -------------| ------------- |------------- |
+|Id|breast_cancer_source.db|patients|Id|VARCHAR||PRIMARY KEY|Eindeutiger Bezeichner des Patienten / der Patientin|
+|BIRTHDATE|breast_cancer_source.db|patients|BirthDate|DATE|||Geburtsdatum (YYYY-MM-DD) des Patienten / der Patientin|
+|DEATHDATE|breast_cancer_source.db|patients|DeathDate|DATE|||Todesdatum (YYYY-MM-DD) des Patienten / der Patientin|
+|FIRST|breast_cancer_source.db|patients|First|VARCHAR|||Vorname des Patienten / der Patientin|
+|LAST|breast_cancer_source.db|patients|Last|VARCHAR|||Nachname des Patienten / der Patientin|
+|RACE|breast_cancer_source.db|patients|Race|VARCHAR|||Rasse des Patienten / der Patientin - white, asian, black, native, other|
+|ETHNICITY|breast_cancer_source.db|patients|Ethnicity|VARCHAR|||Ethnischer Hintergrund des Patienten / der Patientin - nonhispanic, hispanic|
+|GENDER|breast_cancer_source.db|patients|Gender|CHAR(1)|||Geschlecht des Patienten / der Patientin - M = Männlichm F = Weiblich|
+|HEALTHCARE_EXPENSES|breast_cancer_source.db|patients|Healthcare_Expenses|FLOAT|||Gesamtkosten der medizinischen Versorgung (über die gesamte Lebensdauer des Patienten / der Patientin hinweg)|
+|HEALTHCARE_COVERAGE|breast_cancer_source.db|patients|Healthcare_Coverage|FLOAT|||Gesamtkosten der medizinischen Versorgung (über die gesamte Lebensdauer des Patienten / der Patientin hinweg)| die von einer Versicherung übernommen wurden|
