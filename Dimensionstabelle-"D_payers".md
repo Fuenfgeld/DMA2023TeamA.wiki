@@ -10,8 +10,8 @@ _work in progress_
 
 In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Datentyp).  
 
-_work in progress_
-
 Tabelle **"D_payers"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- |------------- | -------------| ------------- |------------- |
+| Id | breast_cancer_source.db | payers | Id | VARCHAR | | PRIMARY KEY | Einzigartiger Bezeichner der Versicherung | 
+| Name | breast_cancer_source.db | payers | name | VARCHAR | | | Name der Versicherung | 
