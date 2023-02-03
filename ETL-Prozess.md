@@ -1,3 +1,54 @@
-Informationen und Dokumentation zum ETL-Prozess
+# Einleitung
 
-_work in progress_
+ETL steht für **E**xtract, **T**ransform, **L**oad, ein dreischrittiger Prozess, welcher:
+1. Daten aus verschiedenen Quellsystemen (Dateien, Datenbanken, etc.) extrahiert (**E**xtract-Schritt) und diese in einer gemeinsamen Datenbank (als **Staging Database** bezeichnet) zusammenfasst
+2. Ebenjene Daten so transformiert (**T**ransform-Schritt), damit sie in einer Art und Weise vorbereitet sind, um mit ihnen gezielt Analysen durchführen zu können
+3. Die Transformierten Daten lädt (**L**oad-Schritt), um mit ihnen dann beispielsweise grafische oder mathematische Auswertungsverfahren durchzuführen
+
+Eine so erstellte Datenbank wird als "Data Warehouse"-Datenbank bezeichnet. ETL-Prozesse werden oft notwendig, wenn Daten von (potentiell mehreren) OLTP (**O**n**l**ine **T**ransactional **P**rocessing) für Auswertungen benötigt werden. Die resultierende Data Warehouse-Datenbank ist dann für Analysen und Auswertungen optimiert und wird als OLAP-Datenbank genutzt (**O**n**l**ine **A**nalytical **P**rocessing). 
+
+Grafische Darstellung des ETL-Prozesses:
+
+![ETL-Prozess Grafik](https://user-images.githubusercontent.com/122642723/216593393-b0a5a9cf-b9b5-41b9-a008-e8a6485540f8.png)
+
+HINWEIS: In der Abbildung sind drei Quellen dargestellt. Dies ist rein schematisch und dient lediglich der Illustration, dass mehrere Quellen möglich sind. In unserem Beispiel gibt es nur eine Quelldatenbank. 
+
+# Schritte des ETL-Prozesses im Projekt
+Im Projekt wurde der ETL-Prozess mit folgenden Schritten druchgeführt:
+
+1. Identifikation der relevanten Spalten aus den Tabellen aus der Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-/view?usp=share_link), welche für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) notwendig waren. Das Datenbankschema der Quelldatenbank und Informationen über Quelldaten, welche in die Quelldatenbank geladen wurden, sind ebenfalls im Wiki dokumentiert (siehe [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell), [Datenbankschema Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)). 
+2. Identifikation der fehlenden Daten. In unserem Fall fehlten Tabellen für die [SNOMDE CT-Codes](https://browser.ihtsdotools.org/?) und die [RxNorm Codes](https://lhncbc.nlm.nih.gov/RxNav/applications/RxNavDoc.html?_gl=1*dcei31*_ga*NzQxMjY2MDUyLjE2NzQ1NjQwMzA.*_ga_7147EPK006*MTY3NTQyNjc4My4xLjEuMTY3NTQyNjc5OC4wLjAuMA..*_ga_P1FPTH9PL4*MTY3NTQyNjc4My4xLjEuMTY3NTQyNjc5OC4wLjAuMA..).
+3. Untersuchen der Informationen auf kritische Daten. Dies beinhaltete die Analyse, welche Daten anonymisiert oder gelöscht werden müssen. Der Schritt war notwendig um die Sicherheit der verwendeten Daten zu gewährleisten und Datenmissbrauch zu verhindern. Sie finden zusätzliche Informationen in der Datenschutzfolgeabschätzung (TODO: Link einfügen). 
+4. Abhängigkeiten zwischen den für die Extraktion identifizierten Daten feststellen, Schema der Mappingtabellen festlegen und die Informationen in einem Datenbankschema für die Data Warehouse-Datenbank festhalten
+5. Durchführung des ETL-Prozesses mittels des Skriptes [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/blob/4cb60fa76bda2b18756bfd363151ce4d80362e8d/Code/ETL_Process.ipynb) um die [Data Warehouse-Datenbank](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D/view?usp=share_link) zu erstellen
+
+# Dokumentation der Schritte
+
+1. Für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) wurde bestimmt, dass die Quelltabellen
+ * [patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22)
+ * [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22)
+ * [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22)
+ 
+    extrahiert und transformiert werden müssen. 
+
+    Die Tabellen sind im [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) der Quelldatenbank miteinander verbunden. 
+    [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) und [patients] 
+    (https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22) sind über die Patient_Id miteinander verbunden, während [payers] 
+    (https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) und [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle- 
+    %22Encounters%22) über die Payer_Id miteinander verbunden sind. 
+
+2. Es wurde identifiziert, dass die Daten über die [SNOMDE CT-Codes](https://browser.ihtsdotools.org/?) und die [RxNorm Codes](https://lhncbc.nlm.nih.gov/RxNav/applications/RxNavDoc.html?_gl=1*dcei31*_ga*NzQxMjY2MDUyLjE2NzQ1NjQwMzA.*_ga_7147EPK006*MTY3NTQyNjc4My4xLjEuMTY3NTQyNjc5OC4wLjAuMA..*_ga_P1FPTH9PL4*MTY3NTQyNjc4My4xLjEuMTY3NTQyNjc5OC4wLjAuMA..) fehlen. 
+
+3. TODO: Anonymisierung der Daten
+
+4. Die Mappingtabellen und die Abhängigkeiten zwischen den Mappingtabellen im Data Warehouse wurden festgelegt und ein [Datenbankschema](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) für die [Data Warehouse-Datenbank](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D/view?usp=share_link) wurde erstellt. Die Tabelle [encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22) soll als zentrale Tabelle im Transformationsprozess in die Faktentabelle [encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22) transformiert werden. Alle Faktentabellen wurden des weiteren mit dem Präfix "F_" versehen, die Dimensionstabellen mit dem Präfix "D_". 
+Folgende Mappingtabellen wurden festgelegt: 
+ * [F_encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22)
+ * [D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22)
+ * [D_payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_payers%22)
+ * [D_snomedct](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_snomedct%22)
+ * [D_rxnorm](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_rxnorm%22)
+    
+    TODO: Verknüpfungen zwischen den Tabellen noch beschreiben. Diese können sich durch die Anonymisierung und durch die Änderungen am Skript noch 
+    ändern, weswegen eine Beschreibung noch keinen Sinn ergibt. 
+5. Der gesamte ETL-Prozess wurde im Skript [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/blob/4cb60fa76bda2b18756bfd363151ce4d80362e8d/Code/ETL_Process.ipynb) programmiert und mit diesem durchgeführt. 
