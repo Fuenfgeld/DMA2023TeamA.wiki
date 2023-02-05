@@ -58,7 +58,8 @@ Die verwendeten Quelldaten enhalten umfangreiche personenbezogene Daten zu den e
 
 Desweiteren werden im gesamten Projekt personenbezogene Gesundheitsdaten, beispielsweise zu Diagnosen, erfolgten Prozeduren und Therapien oder Untersuchungen, erfasst, gespeichert und verarbeitet Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter Art. 9 DSGVO.
 
-### Datenminimierung
+
+### Datenminimierung
 
 **_ToDo: ergänzen falls zutreffend_**
 
