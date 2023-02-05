@@ -29,7 +29,7 @@ Obwohl das Projekt auf synthetisch generierten Patientendaten ohne Verbindung zu
 * skriptbasierte Analyse der bereitgestellten Daten (deskriptive Statistik, Machine Learning)
 * Veröffentlichung und Bereitstellung von Datensätzen und ausgewerteten (aggregierten) Daten
 
-### Zweck der Verarbeitung
+### Zweck der Verarbeitung
 
 Die Datenverarbeitung dient zur Beantwortung der oben beschriebenen Forschungsfrage (Vergleich der Behandlungskosten von Brustkrebs und Nicht-Brustkrebspatienten).
 
