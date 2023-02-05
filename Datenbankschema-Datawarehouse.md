@@ -9,7 +9,7 @@ Als zentrale Faktentabelle für das Datawarehouse wurde eine Tabelle "[F_encount
 * [D_snomedct](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_snomedct%22) als Referenz zwischen SNOMED CT Codes und den zugehörigen SNOMED CT Terms
 * [D_rxnorm](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_rxnorm%22) als Referenz zwischen RXNorm Codes und den zugehörigen Namen
 
-![Sternschema_Detail](https://github.com/Fuenfgeld/DMA2023TeamA/blob/update_etl_datenmodell/Dokumentation/Sternschema_DWH_v2.png)
+![Sternschema](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Sternschema_DWH_v2.png)
 
 _LEGENDE:_
 * PK = Primary Key, Primärschlüssel
@@ -23,6 +23,3 @@ Details zum Aufbau der einzelnen Tabellen der Datawarehouse-Datenbank sowie der 
 * [D_payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_payers%22)
 * [D_snomedct](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_snomedct%22)
 * [D_rxnorm](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_rxnorm%22)
-
-
-_work in progress - Schema und Skript werden noch angepasst_
