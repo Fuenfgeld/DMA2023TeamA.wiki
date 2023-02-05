@@ -30,6 +30,7 @@ Obwohl das Projekt auf synthetisch generierten Patientendaten ohne Verbindung zu
 * Veröffentlichung und Bereitstellung von Datensätzen und ausgewerteten (aggregierten) Daten
 
 ### Zweck der Verarbeitung
+
 Die Datenverarbeitung dient zur Beantwortung der oben beschriebenen Forschungsfrage (Vergleich der Behandlungskosten von Brustkrebs und Nicht-Brustkrebspatienten).
 
 ### Prüfung auf Notwendigkeit einer DSFA
@@ -84,9 +85,7 @@ Der Zugriff auf die Datenbank selbst ist auf die am Projekt beteiligten Personen
 
 ## Abhilfemaßnahmen
 
-Die Durchführung des Projekts erfolgte im Rahmen des Moduls _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ des berufsbegleitenden Masterstudiengangs _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ um beispielhaft die Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts zu illustrieren. 
-
-Zu diesem Zweck wurden synthetisch generierte Patientendaten ohne Bezug zu reellen Personen verwendet. Daher sind keine bzw. wenige Schutz- und Abhilfemaßnahmen erforderlich:
+Die Durchführung des Projekts erfolgte im Rahmen des Moduls _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ des berufsbegleitenden Masterstudiengangs _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ um beispielhaft die Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts zu illustrieren. Zu diesem Zweck wurden synthetisch generierte Patientendaten ohne Bezug zu reellen Personen verwendet. Daher sind keine bzw. wenige Schutz- und Abhilfemaßnahmen erforderlich:
 * Zugriff auf Datenbanken nur durch berechtigte Personen
 * Anonymisierung der verarbeiteten Daten vor Publikation
 * Minimierung der Daten auf die für die Beantwortung der Forschungsfrage erforderlichen Daten
