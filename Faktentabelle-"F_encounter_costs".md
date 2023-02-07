@@ -17,7 +17,8 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"F_encounter_costs"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- |------------- | -------------| ------------- |------------- |
-|Id|breast_cancer_source.db|encounters|Id|VARCHAR|||Einzigartiger Bezeichner des Behandlungsfalls|
+|Id|-|-|-|INTEGER||PRIMARY KEY|Laufende Nummer als eindeutiger Index|
+|ENC_ID|breast_cancer_source.db|encounters|Id|VARCHAR|||Einzigartiger Bezeichner des Behandlungsfalls|
 |ENC_START|breast_cancer_source.db|encounters|Start|DATETIME|||Beginn des Behandlungsfalls|
 |ENC_STOP|breast_cancer_source.db|encounters|Stop|DATETIME|||Ende des Behandlungsfalls|
 |PATIENT|breast_cancer_source.db|encounters|Patient|VARCHAR||FOREIGN KEY ([D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22))|Fremdschlüssel, referenziert den Patient / die Patientin|
