@@ -30,6 +30,7 @@
 
 **[Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenanalyse)**
 
+* [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)
 * [Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenqualit%C3%A4t)
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsergebnisse)
 
