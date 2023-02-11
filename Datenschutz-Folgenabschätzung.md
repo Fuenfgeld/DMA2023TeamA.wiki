@@ -79,66 +79,53 @@ Tabelle [Patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22pat
 * Lon (Längengrad des Wohnorts)
 
 Zusätzlich enthält jeder Patienten-Datensatz eine Id, welche den Patienten innerhalb des gesamten Datensatzes - z.B. einem Patienten-Informationssystem des Krankenhauses - eindeutig kennzeichnet. 
-
-Tabelle [Encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
-
-* PATIENT (Id des Patienten)
-
-Tabelle [Conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
-
-* PATIENT (Id des Patienten)
-
-Tabelle [Medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
-
-* PATIENT (Id des Patienten)
-
-Tabelle [Procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22procedures%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
-
-* PATIENT (Id des Patienten)
+* Tabelle [Encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen): PATIENT (Id des Patienten)
+* Tabelle [Conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen): PATIENT (Id des Patienten)
+* Tabelle [Medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen): PATIENT (Id des Patienten)
+* Tabelle [Procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22procedures%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen): PATIENT (Id des Patienten)
 
 Des Weiteren werden im gesamten Projekt personenbezogene Gesundheitsdaten, beispielsweise zu Diagnosen, erfolgten Prozeduren und Therapien oder Untersuchungen, erfasst, gespeichert und verarbeitet. Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter [Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/).
 
 ### Anonymisierung / Pseudonymisierung
 
-In diesem Projekt liegen die Quelldaten zunächst als [CSV-Dateien](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) vor und werden dann in einer eigenen Datenbank ([source_breast_cancer](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-) gespeichert. Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldaten trotz der enthaltenen personenbezogenen Daten nicht anonymisiert oder pseudonymisiert. In der Realität wären diese Daten im Krankenhaus in einem Patienten-Informationssystem gespeichert werden, dessen Zugriff reguliert ist und welches mit diversen Sicherheitsmechanismen vor fremdem Zugriff geschützt ist. 
+In diesem Projekt liegen die Quelldaten als [CSV-Dateien](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) vor und werden dann in einer eigenen Datenbank ([source_breast_cancer](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-)) gespeichert. Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldaten trotz der enthaltenen personenbezogenen Daten nicht anonymisiert oder pseudonymisiert. In der Realität wären diese Daten z.B. im Krankenhaus in einem Patienten-Informationssystem gespeichert, dessen Zugriff reguliert ist und welches mit diversen Sicherheitsmechanismen vor fremdem Zugriff geschützt ist. 
 
-Für dieses Projekt kann eine solche Informationssicherheit und Zugriffsregulierung nicht ermöglicht werden. Dennoch soll, wenn die Quelldaten weiterverarbeitet werden (mittels des [ETL-Prozesses](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)) realitätsnah mit ihnen gearbeitet werden. Das bedeutet, dass bei, bzw. vor der Weiterverarbeitung und der Speicherung in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) die Patientendatensätze durch die Entfernung von nicht-relevanten personenbezogenen Daten (siehe oben) de-identifiziert und die verbleibenden personenbezogenen Daten durch ein Pseudonym ersetzt werden. Dadurch soll das Risiko der Re-Identifikation einer (in unserem Fall fiktiven) Person über die in den Daten enthaltenen personenbezogenen Merkmale bestmöglich reduziert werden. 
+Für dieses Projekt kann eine solche Informationssicherheit und Zugriffsregulierung nicht ermöglicht werden. Dennoch soll, wenn die Quelldaten weiterverarbeitet werden (mittels des [ETL-Prozesses](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)) realitätsnah mit ihnen gearbeitet werden. Das bedeutet, dass bei bzw. vor der Weiterverarbeitung und der Speicherung in einem [Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) die Patientendatensätze durch die Entfernung von nicht-relevanten personenbezogenen Daten (siehe oben) de-identifiziert und die verbleibenden personenbezogenen Daten durch ein Pseudonym ersetzt werden. Dadurch soll das Risiko der Re-Identifikation einer (in unserem Fall fiktiven) Person über die in den Daten enthaltenen personenbezogenen Merkmale (Geschlecht, ethnischer Hintergrund, Pseudonym) bestmöglich reduziert werden. 
 
-Die Anonymisierung erfolgt darüber, dass alle für die Beantwortung der Forschungsfrage nicht relevanten Informationen nicht aus den Quelldaten extrahiert werden, um so wenig Informationen über die Patienten mit in die Data Warehouse-Datenbank zu nehmen, wie möglich (Datenminimierung). Des Weiteren wird die Id der Patienten in den Data Warehouse-Tabellen [F_encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) und [D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) pseudonymisiert, sodass über die Id keine Rückführung auf den Patienten / die Patientin getroffen werden kann. 
+Im Sinne der Datenminimierung werden alle für die Beantwortung der Forschungsfrage nicht relevanten personenbezogenen Informationen nicht aus den Quelldaten extrahiert, um so wenig Informationen über die Patienten mit in die Data Warehouse-Datenbank zu nehmen, wie möglich. Des Weiteren wird die Id der Patienten in den Data Warehouse-Tabellen [F_encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) und [D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) durch ein Pseudonym ersetzt, sodass über die Id kein Rückschluss
 
-Informationen über die technische Umsetzung, sowie die Hintergründe und den Umfang der Anonymisierung und Pseudonymisierung im Bezug auf die im Projekt verwendeten Daten finden Sie hier: **TODO: LINK EINFÜGEN AUF WIKI ANONYMISIERUNG / PSEUDONYMISIERUNG**. Eine Übersicht über die Daten, welche ins Datawarehouse final extrahiert wurden können Sie dem [Datenbankschema des Data-Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) entnehmen. 
+Informationen über die technische Umsetzung, sowie die Hintergründe und den Umfang der Anonymisierung und Pseudonymisierung im Bezug auf die im Projekt verwendeten Daten finden Sie hier: **TODO: LINK EINFÜGEN AUF WIKI ANONYMISIERUNG / PSEUDONYMISIERUNG**. Eine Übersicht über die Daten, welche final im Data Warehouse gespeichert werden sind im [Datenbankschema des Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) dokumentiert. 
 
 ### Zugriff
-Der Zugriff auf die Datenbank selbst ist auf die am Projekt beteiligten Personen (siehe [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan)) beschränkt. Alle in diesem GitHub-Repository enthaltenen Informationen sind öffentlich zugänglich.
+Der Zugriff auf die in der geteilten Google Drive Ablage gespeicherten Datenbanken ist auf die am Projekt beteiligten Personen (siehe [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan)) beschränkt. Alle in diesem GitHub-Repository enthaltenen Informationen, inklusive der Quelldaten, sind öffentlich zugänglich.
 
 ## Risiken
 
-**_ToDo [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html)_**
+Im Rahmen der [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) müssen die Höhe eines potenziellen Schadens (Beeinträchtung von Rechten und Freiheiten natürlicher Personen) durch ein Ereignis sowie die Wahrscheinlichkeit des Eintritts dieses Ereignisses und des daraus folgenden Schadens betrachtet werden. In der DSGVO werden drei Risiko-Level unterschieden: "Geringes Risiko", "Risiko" und "Hohes Risiko". Davon abhängig ist die Notwendigkeit von Schutz- und Abhilfemaßnahmen (technische und organisatorische Maßnahmen) um das entsprechende Risiko einzudämmen. 
 
-* Datenverlust
+Generell ist in diesem Projekt das Risiko für die betroffenen Personen aufgrund der synthetischen Natur der verarbeiteten Daten über fiktive Patienten ohne Bezug zu reellen Personen als sehr gering einzuschätzen. Es besteht außerdem keine Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reelle Personen aus den öffentlich zur Verfügung gestellten Daten und Analysen. Für einen missbräuchlichen Gebrauch der bereitgestellten Daten und Analysen in Bezug zu echten Patientendaten wird keine Haftung übernommen.
 
+### Datenverlust
+Prinzipiell ist ein Verlust der gespeicherten und verarbeiteten personenbezogenen Daten nicht auszuschließen, z.B. durch Fehlverhalten der Benutzer, technische Störungen oder Hackerangriffe. Das Risiko eines Missbrauchs personenbezogener Daten im Fall eines Datenverlusts ist aufgrund der synthetischen Natur der verwendeten Daten als sehr gering einzuschätzen. 
 
-* Datenmissbrauch
+### Datenmissbrauch
+Die Quelldaten und darin enthaltene personenbezogene Daten könnten im Fall einer unrechtmäßigen Weitergabe oder Verbreitung für illegale Aktivitäten, z.B. Identitätsdiebstahl oder Manipulation der betroffenen Personen, genutzt werden. Die missbräuchliche Verwendung der Daten wird aufgrund der synthetischen Natur der verwendeten Daten ohne Bezug zu reellen Personen als sehr gering eingeschätzt.
 
-
-* sonstige Risiken
-
+### sonstige Risiken
+Eine absichtliche oder unabsichtliche Kontaminierung der Daten durch am Projekt beteiligte Personen kann nicht ausgeschlossen werden.
 
 ## Abhilfemaßnahmen
 
-Die Durchführung des Projekts erfolgte im Rahmen des Moduls _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ des berufsbegleitenden Masterstudiengangs _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ um beispielhaft die Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts zu illustrieren. Zu diesem Zweck wurden synthetisch generierte Patientendaten ohne Bezug zu reellen Personen verwendet. Daher sind keine bzw. wenige Schutz- und Abhilfemaßnahmen erforderlich; angewendet wurden die folgenden Maßnahmen:
-* Zugriff auf Datenbanken nur durch berechtigte Personen
-* Minimierung der Daten auf die für die Beantwortung der Forschungsfrage erforderlichen personenbezogenen Daten
-* Pseudonymisierung der verbleibenden personenbezogenen Daten vor Weiterverarbeitung
-* Veröffentlichung von aggregierten Daten ohne Personenbezug
+Die Durchführung des Projekts erfolgte im Rahmen des Moduls _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ des berufsbegleitenden Masterstudiengangs _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ um beispielhaft die Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts zu illustrieren. Zu diesem Zweck wurden synthetisch generierte Patientendaten ohne Bezug zu reellen Personen verwendet. Daher sind keine bzw. wenige Schutz- und Abhilfemaßnahmen erforderlich; angewendet wurden die folgenden Maßnahmen, um das Vorgehen in einem Projekt mit echten retrospektiven Patientendaten zu illustrieren:
+* Zugriff auf Datenbanken nur durch berechtigte Personen --> Reduzierung Risiko für Datenverlust / Datenmissbrauch
+* Reduzierung der Daten auf die für die Beantwortung der Forschungsfrage erforderlichen personenbezogenen Daten --> Reduzierung Risiko für Datenmissbrauch
+* Pseudonymisierung der verbleibenden personenbezogenen Daten vor Weiterverarbeitung --> Reduzierung Risiko für Datenmissbrauch
+* Verwendung von IT-Infrastrukturen (Google Drive, GitHub) mit Versionsverwaltung und zugrundeliegenden IT Sicherheits- und Backup-Konzepten --> Reduzierung Risiko für Datenverlust
 
 _**ToDo: Links zum entsprechenden Code ergänzen**_
 
 Im Fall von echten retrospektiven Patientendaten müssten (unter anderem) die folgenden Schutz- und Abhilfemaßnahmen implementiert werden, um den Schutz und die Sicherheit der verarbeiteten Daten zu gewährleisten:
 * Speicherung und Verarbeitung der Quelldaten in einem gesicherten System
-* Anonymisierung (inklusive Prüfung) oder Pseudonymisierung vor Herausgabe der Daten zu (definierten) Forschungszwecken und Publikationszwecke
-* getrennte Speicherung von identifizierenden Daten und medizinischen Daten (informationelle Gewaltenteilung)
+* Anonymisierung (inklusive Prüfung) oder Pseudonymisierung vor Herausgabe der Daten zu (definierten) Forschungszwecken und Publikationszwecken
+* getrennte Speicherung von identifizierenden Daten und pseudonymisierten medizinischen Daten (informationelle Gewaltenteilung)
 * individuelle Zugriffskontrolle auf Datenbanken
-* ...
-
-**_ToDo: noch weitere Maßnahmen ergänzen_**
