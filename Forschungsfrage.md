@@ -1,7 +1,7 @@
 ## Forschungsfrage
 
 ### Fragestellung:
-Finanzielle Einbußen für Patienten, Versicherungen und die Allgemeinheit durch eine Brustkrebserkrankung.
+Finanzielle Einbußen für Patientinnen und Patienten und ihre Versicherungen durch eine Brustkrebserkrankung.
 
 ### Medizinischer Hintergrund:
 In Deutschland ist Brustkrebs die häufigste Krebsart bei Frauen. Etwa 10% aller Frauen erkranken irgendwann in ihrem Leben daran. Nach Angaben des Robert Koch Instituts liegt die altersstandardisierte Mortalitätsrate bei 16,4 pro 100.000 Erkrankter.
