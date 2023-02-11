@@ -52,11 +52,47 @@ c) Erfolgt eine systematische Überwachung öffentlich zugänglicher Bereiche?
 ## Personenbezogene Daten
 
 ### Arten
-Die verwendeten Quelldaten enhalten umfangreiche personenbezogene Daten zu den erfassten Patientinnen und Patienten, z.B. Name, Geburtsdatum oder Adresse. Desweiteren enthalten die Quelldaten Informationen zur rassischen und ethnischen Herkunft der erfassten Patientinnen und Patienten als besondere Kategorie personenbezogener Daten (Art. 9 DSGVO).
+Die verwendeten Quelldaten enthalten umfangreiche personenbezogene Daten zu den erfassten Patientinnen und Patienten, z.B. Name, Geburtsdatum oder Adresse. Des Weiteren enthalten die Quelldaten Informationen zur rassischen und ethnischen Herkunft der erfassten Patientinnen und Patienten als besondere Kategorie personenbezogener Daten (Art. 9 DSGVO).
 
-**_ToDo: Auflistung aller personenbezogener Daten in Stammdaten_**
+In den Quelldaten sind folgende personenbezogenen Daten aufgelistet:
 
-Desweiteren werden im gesamten Projekt personenbezogene Gesundheitsdaten, beispielsweise zu Diagnosen, erfolgten Prozeduren und Therapien oder Untersuchungen, erfasst, gespeichert und verarbeitet Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter Art. 9 DSGVO.
+Tabelle [Patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
+
+* Geburtsdatum (Birthdate)
+* Todesdatum (Deathdate)
+* Social Security Identifier (Sozialversicherungsnummer)
+* Drivers (Führerscheinnummer)
+* Passport (Ausweisnummer)
+* Prefix (Mr. / Mrs.)
+* First (Vorname)
+* Last (Nachname)
+* Suffix (i. E. PhD / Dr. / MD)
+* Maiden (Mädchenname)
+* Martial (Familienstand)
+* Race (Rasse)
+* Ethnicity (Ethnischer Ursprung)
+* Gender (Geschlecht)
+* Birthplace (Geburtsort)
+* Address (Adresse)
+* City (Stadt)
+* State (Staat)
+* ZIP (Postleitzahl)
+
+Zusätzlich enthält jeder Patienten-Datensatz eine ID, welche den Patienten im Patienten-Informationssystem des Krankenhauses eindeutig kennzeichnet. 
+
+Tabelle [Encounters](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
+
+* PATIENT (Id des Patienten)
+
+Tabelle [Conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
+
+* PATIENT (Id des Patienten)
+
+Tabelle [Medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen)
+
+* PATIENT (Id des Patienten)
+
+Desweiteren werden im gesamten Projekt personenbezogene Gesundheitsdaten, beispielsweise zu Diagnosen, erfolgten Prozeduren und Therapien oder Untersuchungen, erfasst, gespeichert und verarbeitet. Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter Art. 9 DSGVO.
 
 
 ### Datenminimierung
@@ -65,7 +101,13 @@ Desweiteren werden im gesamten Projekt personenbezogene Gesundheitsdaten, beispi
 
 ### Anonymisierung / Pseudonymisierung
 
-**_ToDo: ergänzen falls zutreffend_**
+In diesem Projekt sind die Quelldaten in einer eigenen Datenbank ([source_breast_cancer](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-/view?usp=share_link) gespeichert. Die Quelldaten selbst müssen nicht anonymisiert oder pseudonymisiert werden, da es sich in unserem Projekt um synthetische Daten handelt. In der Realität würden diese Daten im Krankenhaus in einem Patienten-Informationssystemgespeichert werden, dessen Zugriff reguliert ist und welches mit diversen Sicherheitsmechanismen vor fremdem Zugriff geschützt ist. 
+
+Für dieses Projekt kann eine solche Informationssicherheit und Zugriffsregulierung nicht ermöglicht werden. Dennoch soll, wenn die Quelldaten weiterverarbeitet werden (mittels des [ETL-Prozesses](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)) realitätsnah mit ihnen gearbeitet werden. Das bedeutet, dass Patienten und ihre personenbezogene Informationen (siehe [personenbezogene Daten](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenschutz-Folgenabsch%C3%A4tzung/_edit#personenbezogene-daten) bei, bzw. vor der Weiterverarbeitung anonymisiert und pseudonymisiert werden. 
+
+Die Anonymisierung erfolgt darüber, dass alle für die Beantwortung der Forschungsfrage nicht relevanten Informationen auch nicht aus den Quelldaten extrahiert werden, um so wenig Informationen über die Patienten mit in die Datawarehouse-Datenbank zu nehmen, wie möglich. Des Weiteren wird die ID der Patienten in den Datawarehouse-Tabellen [F_encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) und [D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) pseudonymisiert, sodass über die ID keine Rückführung auf den Patienten / die Patientin getroffen werden kann. 
+
+Informationen über die technische Umsetzung, sowie die Hintergründe und den Umfang der Anonymisierung und Pseudonymisierung im Bezug auf die im Projekt verwendeten Daten finden Sie hier: **TODO: LINK EINFÜGEN AUF WIKI ANONYMISIERUNG / PSEUDONYMISIERUNG**. Eine Übersicht über die Daten, welche ins Datawarehouse final extrahiert wurden können Sie dem [Datenbankschema des Data-Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) entnehmen. 
 
 
 ### Zugriff
