@@ -19,7 +19,7 @@ Im Projekt wurde der ETL-Prozess mit folgenden Schritten druchgeführt:
 
 1. Identifikation der relevanten Spalten aus den Tabellen aus der Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-/view?usp=share_link), welche für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) notwendig waren. Das Datenbankschema der Quelldatenbank und Informationen über Quelldaten, welche in die Quelldatenbank geladen wurden, sind ebenfalls im Wiki dokumentiert (siehe [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell), [Datenbankschema Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)). 
 2. Identifikation der fehlenden Daten. In unserem Fall fehlten Tabellen für die [SNOMED CT-Codes](https://browser.ihtsdotools.org/?) und die [RxNorm Codes](https://www.nlm.nih.gov/research/umls/rxnorm/index.html).
-3. Untersuchen der Informationen auf kritische Daten. Dies beinhaltete die Analyse, welche Daten aus Datenschutzgründen anonymisiert oder gelöscht werden müssen. Der Schritt war notwendig um die Sicherheit der verwendeten Daten zu gewährleisten und Datenmissbrauch zu verhindern. Sie finden zusätzliche Informationen in der Datenschutzfolgenabschätzung (TODO: Link einfügen). 
+3. Untersuchen der Informationen auf kritische Daten. Dies beinhaltete die Analyse, welche Daten aus Datenschutzgründen anonymisiert oder gelöscht werden müssen. Der Schritt war notwendig um die Sicherheit der verwendeten Daten zu gewährleisten und Datenmissbrauch zu verhindern. Sie finden zusätzliche Informationen in der [Datenschutzfolgenabschätzung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenschutz-Folgenabsch%C3%A4tzung). 
 4. Abhängigkeiten zwischen den für die Extraktion identifizierten Daten feststellen, Schema der Mappingtabellen festlegen und die Informationen in einem Datenbankschema für die Data Warehouse-Datenbank festhalten
 5. Durchführung des ETL-Prozesses mittels des Skriptes [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/4cb60fa76bda2b18756bfd363151ce4d80362e8d/Code/ETL_Process.ipynb) um die [Data Warehouse-Datenbank](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D/view?usp=share_link) zu erstellen
 
@@ -51,6 +51,5 @@ Folgende Mappingtabellen wurden festgelegt:
  * [D_snomedct](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_snomedct%22)
  * [D_rxnorm](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_rxnorm%22)
     
-    TODO: Verknüpfungen zwischen den Tabellen noch beschreiben. Diese können sich durch die Anonymisierung und durch die Änderungen am Skript noch 
-    ändern, weswegen eine Beschreibung noch keinen Sinn ergibt. 
+    Wie die Tabellen miteinander verknüpft wurden können Sie der Wiki-Page [Datenbankschema-Datawarehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) entnehmen. 
 5. Der gesamte ETL-Prozess wurde im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/4cb60fa76bda2b18756bfd363151ce4d80362e8d/Code/ETL_Process.ipynb) programmiert und mit diesem durchgeführt. 
