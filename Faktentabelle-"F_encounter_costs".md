@@ -6,13 +6,17 @@ Die Faktentabelle "F_encounter_costs" enthält relevante Daten, inklusive Abrech
 * [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22)
 * [conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
 
-## SQL-CREATE TABLE-Statement
+## SQL-Statements
 
-_work in progress_
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) bewerkstelligt.
+
+Einen Permalink zum Codeblock im Skript zur Erstellung der Tabelle finden Sie hier: [create_F_encounter_costs](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L50-L95)
+
+Einen Permalink zum Codeblock im Skript zur Extraktion der benötigten Daten aus der Quelldatenbank finden Sie hier: [F_encounter_costs_extract](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L80-L114)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Datentyp).
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Spalte).
 
 Tabelle **"F_encounter_costs"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
@@ -21,7 +25,7 @@ Tabelle **"F_encounter_costs"**
 |ENC_ID|breast_cancer_source.db|encounters|Id|VARCHAR|IX_F_ENCOUNTER_COSTS_ENC_Id||Einzigartiger Bezeichner des Behandlungsfalls|
 |ENC_START|breast_cancer_source.db|encounters|Start|DATETIME|||Beginn des Behandlungsfalls|
 |ENC_STOP|breast_cancer_source.db|encounters|Stop|DATETIME|||Ende des Behandlungsfalls|
-|PATIENT|breast_cancer_source.db|encounters|Patient|VARCHAR|IX_F_ENCOUNTER_COSTS_PATIENT|FOREIGN KEY ([D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22))|Fremdschlüssel, referenziert den Patient / die Patientin|
+|PATIENT|breast_cancer_source.db|encounters|Patient|VARCHAR|IX_F_ENCOUNTER_COSTS_PATIENT|FOREIGN KEY ([D_patients](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22))|Fremdschlüssel, referenziert den Patient / die Patientin (Pseudonym)|
 |ENC_PAYER|breast_cancer_source.db|encounters|Payer|VARCHAR|IX_F_ENCOUNTER_COSTS_ENC_PAYER|FOREIGN KEY ([D_payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_payers%22))|Fremdschlüssel, referenziert die zahlende Versicherung des Patienten / der Patientin|
 |ENC_BASE_COST|breast_cancer_source.db|encounters|Base_Encounter_Cost|FLOAT|||Grundkosten der Behandlung (ohne Einzelkosten für Medikation| Impfungen| Untersuchungen und andere Dienstleistungen)|
 |ENC_TOTAL_CLAIM_COST|breast_cancer_source.db|encounters|Total_Claim_Cost|FLOAT|||Gesamtkosten des Behandlungsfalls, einschließlich aller Einzelposten|
