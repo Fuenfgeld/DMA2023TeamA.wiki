@@ -2,9 +2,14 @@
 
 Die Dimensionstabelle "D_rxnorm" dient als Referenz zwischen RXNorm Codes und den zugehörigen Namen. Für den Zweck des Projekts wurde die entsprechende Liste aus den Spalten `Code` und `Description` der Tabelle [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) der [Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) erstellt. 
 
-## SQL-CREATE TABLE-Statement
+## SQL-Statements
 
-_work in progress_
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) bewerkstelligt.
+
+Einen Permalink zum Codeblock im Skript zur Erstellung der Tabelle finden Sie hier: [create_D_rxnorm](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L42-L46)
+
+Einen Permalink zum Codeblock im Skript zur Extraktion der benötigten Daten aus der Quelldatenbank finden Sie hier: 
+[D_rxnorm_extract](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L70-L74)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
