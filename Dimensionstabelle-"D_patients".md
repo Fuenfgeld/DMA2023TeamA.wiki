@@ -13,7 +13,7 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_patients"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- |------------- | -------------| ------------- |------------- |
-|Id|breast_cancer_source.db|patients|Id|VARCHAR||PRIMARY KEY|Eindeutiger Bezeichner des Patienten / der Patientin|
+|Id|breast_cancer_source.db|patients|Id|VARCHAR|IX_D_PATIENTS_Id|PRIMARY KEY|Eindeutiger Bezeichner des Patienten / der Patientin|
 |BIRTHDATE|breast_cancer_source.db|patients|BirthDate|DATE|||Geburtsdatum (YYYY-MM-DD) des Patienten / der Patientin|
 |DEATHDATE|breast_cancer_source.db|patients|DeathDate|DATE|||Todesdatum (YYYY-MM-DD) des Patienten / der Patientin|
 |FIRST|breast_cancer_source.db|patients|First|VARCHAR|||Vorname des Patienten / der Patientin|
