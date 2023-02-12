@@ -13,5 +13,5 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_rxnorm"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Code | - | - | - | INTEGER | - | PRIMARY KEY | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
-| Term | - | - | - | VARCHAR | - |  |RxNorm Name der Medikation |
+| Code | - | - | - | INTEGER | IX_D_RXNORM_CODE | PRIMARY KEY | [RxNorm Code](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) der Medikation (RxNorm CUI) |
+| Name | - | - | - | VARCHAR | - |  |RxNorm Name der Medikation |
