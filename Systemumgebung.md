@@ -70,6 +70,17 @@ Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd9
 |hashlib| ----- | Zum Verschlüsseln der Patienten-Ids mittels SHA256, Standard-Python-onboard-Bibliothek <br> Python-Doku: [hashlib](https://docs.python.org/release/3.8.10/library/hashlib.html)|
 |random| ----- | Erzeugt pseudo-randomisierte Zahlen, welche als Salt für die SHA256-Hash verwendet werden,<br> Standard-Python-oboard-Bibliothek, Python-Doku: [random](https://docs.python.org/release/3.8.10/library/random.html)|
 
+Im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Data_Analysis.ipynb) wurden folgende Pakete verwendet:
+| Paket | Version | Verwendung |
+|----------|----------|----------|
+| sqlite3 | 3.31.1 | Datenbankinteraktion /z.B. Anbindung, Änderung, Operationen)|
+| pandas | 1.3.5 | Datenanalyse, Daten Wrangling, Einlesen von csv-Dateien |
+| google.colab |1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
+| numpy | 1.21.6 | Handhabung von Vektoren, Matrizen oder generell großen, mehrdimensionalen Arrays, Implementierung numerischer Funktionen|
+| matplotlib | 3.2.2 | Graphische Darstellung von Analyseergebnissen |
+| seaborn | 0.11..2 | Graphische Darstellung von Analyseergebnissen |
+| sklearn | 3.2.2 | Implementierung von statistischen Analyseverfahren sowie von Machine Learning Modellen |
+
 ## Weitere Software
 Folgende zusätzliche Software wurde für die Entwicklung und das Testen benutzt:
 | Software | Version | Verwendung |
