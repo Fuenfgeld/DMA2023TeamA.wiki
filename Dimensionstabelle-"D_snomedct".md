@@ -17,5 +17,5 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_snomedct"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Code | - | - | - | INTEGER | - | PRIMARY KEY | [SNOMED CT Code](https://browser.ihtsdotools.org/) (SCTID) |
+| Code | - | - | - | INTEGER | IX_D_SNOMEDCT_CODE | PRIMARY KEY | [SNOMED CT Code](https://browser.ihtsdotools.org/) (SCTID) |
 | Term | - | - | - | VARCHAR | - |  | SNOMED CT Term |
