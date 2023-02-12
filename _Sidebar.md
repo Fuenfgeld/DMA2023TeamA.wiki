@@ -21,6 +21,7 @@
   * [Tabelle "payers"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22)
   * [Tabelle "procedures"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22)
 * [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)
+* [Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung)
 * [Datenbankschema Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse)
   * [Mapping-Tabelle "F_encounter_costs"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Faktentabelle-%22F_encounter_costs%22)
   * [Mapping-Tabelle "D_patients"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_patients%22)
