@@ -48,7 +48,7 @@ Als Programmiersprache wurde ausschließlich [Python](https://www.python.org/) v
 |----------|----------|
 |[Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb)|[Python 3.8.10](https://www.python.org/downloads/release/python-3810/)|
 |[ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/ETL_Process.ipynb)|[Python 3.8.10](https://www.python.org/downloads/release/python-3810/)|
-|[Data_Analysis.ipynb]
+[Data_Analysis.ipynb]((https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Data_Analysis.ipynb))
 (https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Data_Analysis.ipynb)|[Python 3.8.10](https://www.python.org/downloads/release/python-3810/)|
 
 ### 2.3.2 Verwendete Python-Pakete und Versionen
@@ -78,7 +78,7 @@ Im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/b
 | google.colab |1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
 | numpy | 1.21.6 | Handhabung von Vektoren, Matrizen oder generell großen, mehrdimensionalen Arrays, Implementierung numerischer Funktionen|
 | matplotlib | 3.2.2 | Graphische Darstellung von Analyseergebnissen |
-| seaborn | 0.11..2 | Graphische Darstellung von Analyseergebnissen |
+| seaborn | 0.11.2 | Graphische Darstellung von Analyseergebnissen |
 | sklearn | 3.2.2 | Implementierung von statistischen Analyseverfahren sowie von Machine Learning Modellen |
 
 ## Weitere Software
