@@ -6,12 +6,12 @@
 |  | Details |
 | ----------- | ----------- |
 | **Projektname** | DMA2023TeamA |
-| **Projekttitel** | |
-| **Projektbeschreibung** | |
-| **Zielsetzung & Fragestellungen** | |
+| **Projekttitel** | KraS - Krebs als Schuldenfalle |
+| **Projektbeschreibung** | Im Projekt werden die Kosten für medizinische Behandlungen zwischen Brustkrebspatientinnen und -patienten und Patientinnen oder Patienten mit vergleichbaren Diagnosen aber keiner Brustkrebserkrankung verglichen. |
+| **Zielsetzung & Fragestellungen** | Ziel des Projekts ist es den finanziellen Schaden für die Patientinnen und Patienten selber und ihre Versicherungen zu analysieren <br>(s. [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage)) |
 | **Schlagwörter** | Forschungsdatenmanagement, synthetische Daten, Brustkrebs|
 | **Projektlaufzeit** | 09.01.2023 - 19.02.2023 |
-| **Rahmenbedingungen** | Projektarbeit im Modul _Datenmanagement und Archivierung im Umfeld der Forschung_ <br> im berufsbegleitenden Masterstudiengang _Biomedizinische Informatik und Data Science_ |
+| **Rahmenbedingungen** | Projektarbeit im Modul _[Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)_ im berufsbegleitenden Masterstudiengang _[Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/)_ der [Hochschule Mannheim](https://www.hs-mannheim.de/), in Kooperation mit der [Graduate School Rhein-Neckar](https://gsrn.de/) und dem [MIRACUM Konsortium](https://www.miracum.org/) der [Medizininformatik-Initative](https://www.medizininformatik-initiative.de/). |
 | **Finanzierung** | keine |
 
 ## 1.2 Dokumentinformationen
@@ -20,34 +20,29 @@
 | ----------- | ----------- | ----------- | ----------- |
 | v0.1 | 19-01-2023 | erster Entwurf | JV |
 | v0.2 | 22-01-2023 | Ergänzungen Abschnitt 3 | JV |
-| v0.3 | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für<br> Dateien / Ordner / weitere Strukturen <br> im GitHub Repository| TH |
+| v0.3 | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für Dateien / Ordner / weitere Strukturen im GitHub Repository| TH |
+| v0.4 | 12-02-2023 | Ergänzung Projektinformationen, Abschnitt 3.3 + 3.4 | JV |
 
 
 ## 2. Verantwortlichkeiten
 
 | Name | Rolle | Institution | Kontaktdaten |
 | ----------- | ----------- | ----------- | ----------- |
-| Jessica Vasseur | Forscherin | Johann Wolfgang Goethe-Universität Frankfurt <br> Institut für Medizininformatik | jessica.vasseur@master-bids.de <br> [ORCID 0000-0002-7378-9829](https://orcid.org/0000-0002-7378-9829)|
-| Regina Fischer | | | |
-| Tobias Herath | Forscher | LGC Axolabs GmbH <br> Nucleic Acid Therapeutics | tobias.herath@master-bids.de <br> |
-
-**_ToDo: bitte Kontaktdaten ergänzen; auch Max Fünfgeld als quasi Projektleiter angeben?_**
+| Dr. Jessica Vasseur | Forscherin | Johann Wolfgang Goethe-Universität Frankfurt <br> Institut für Medizininformatik | jessica.vasseur@master-bids.de <br> [ORCID 0000-0002-7378-9829](https://orcid.org/0000-0002-7378-9829)|
+| Dr. Regina Fischer | Forscherin | Uniklinikum Regensburg | regina.fischer@master-bids.de |
+| Tobias Herath | Forscher | LGC Axolabs GmbH <br> Nucleic Acid Therapeutics | tobias.herath@master-bids.de |
 
 ## 3. Datenmanagement
 
 ### 3.1 Datenerhebung und Datenverarbeitung
 
-#### 3.1.1 Datengrundlage
+#### 3.1.1 [Datengrundlage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenerhebung)
 
 Datengrundlage des Projekts ist ein existierender Datensatz aus synthetischen Patientendaten. Dieser wurde mit dem Tool [Synthea](https://github.com/synthetichealth/synthea) generiert ([Walonoski et al. 2018](https://doi.org/10.1093/jamia/ocx079)) und enthält unter anderem Informationen zu Diagnosen, Medikation, Prozeduren, medizinischen Begegnungen und sozialen Determinanten fiktiver Patienten. Die Patientenmodelle stammen dabei aus modellierten Ereignissen anhand realer Statistiken, welche von CDC, NIH und anderen Forschungsquellen stammen.
 
-Der verfügbare Datensatz umfasst Daten von 1019 Brustkrebspatient:innen und wird in Form von 16 CSV Dateien (siehe [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten)) bereitgestellt. Eine detaillierte Beschreibung der Dateien und Inhalte findet im Wiki unter [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell). 
+Der verfügbare Datensatz umfasst Daten von 1019 Brustkrebspatient*innen und wird in Form von 16 CSV Dateien (siehe [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten)) bereitgestellt. Eine detaillierte Beschreibung der Dateien und Inhalte findet sich im Wiki unter [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell). 
 
-Eine Sekundärnutzung der mit Synthea generierten Daten, z.B. in Wissenschaft, Forschung, Industrie oder Politik, ist generell kostenlos und ohne Einschränkungen in Bezug auf Datenschutz oder Datensicherheit möglich.
-
-Da es sich um rein synthetische Daten handelt, fällt die Verarbeitung der mit Synthea generierten Daten - im Gegensatz zu echten Gesundheitsdaten als besondere Kategorie personenbezogener Daten - nicht unter Artikel 9 der Datenschutzgrundverordnung (DSGVO).
-
-**_ToDo: weitere Informationen zur Rechtsgrundlage der Datenverarbeitung ergänzen_**
+Eine Sekundärnutzung der mit Synthea generierten Daten, z.B. in Wissenschaft, Forschung, Industrie oder Politik, ist generell kostenlos und ohne Einschränkungen in Bezug auf Datenschutz oder Datensicherheit möglich. Da es sich um rein synthetische Daten zu fiktiven Patienten ohne Bezug zu reellen Personen handelt, fällt die Verarbeitung der mit Synthea generierten Daten - im Gegensatz zu echten personenbezogenen Daten und Gesundheitsdaten als besondere Kategorie personenbezogener Daten - nicht unter die [Datenschutzgrundverordnung (DSGVO)](https://dsgvo-gesetz.de/). Trotzdem sollten die im Projekt verarbeiteten Daten im Rahmen der weiteren Verarbeitung wie echte retrospektive Patientendaten behandelt werden. Daher wurde im Rahmen des Projekts auch eine [Datenschutz-Folgenabschätzung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenschutz-Folgenabsch%C3%A4tzung) (DSFA) durchgeführt, um die mit der Datenverarbeitung verbundenen Risiken und erforderlichen Abhilfemaßnahmen zu erläutern.
 
 #### 3.1.3 Datenbeschreibung
 
@@ -57,28 +52,31 @@ Im Projekt werden die folgenden Arten von Daten verarbeitet, generiert und gespe
 | ----------- | ----------- | ----------- |
 | **Quelldaten** | von Synthea bereitgestellte Tabellen mit Rohdaten | .csv |
 | **Primärdaten, Sekundärdaten** | SQLite Datenbank, extrahierte Tabellen | .db, .csv |
-| **Code** | SQL Statements, Colab Notebooks, Python Skripte | .ipynb, .sql, .py |
-| **Dokumentation** | Metadaten, Diagramme | .md, .pdf, .png |
-| **Ergebnisse** | Tabellen, Abbildungen, Berichte | .csv, .png, .pdf, .md | 
+| **Code** | Colab Notebooks, SQL Statements | .ipynb, .sql |
+| **Dokumentation** | Metadaten, Diagramme | .md, .png |
+| **Ergebnisse** | Tabellen, Abbildungen, Berichte | .csv, .png, .md | 
 
-Da es sich um einen relativ kleinen Datensatz (ca. 1000 Patient:innen) handelt, liegt der Umfang der verarbeiteten Daten voraussichtlich bei <1 GB.
+Da es sich um einen relativ kleinen Datensatz (ca. 1000 Patient*innen) handelt, liegt der Umfang der verarbeiteten Daten voraussichtlich bei <1 GB.
 
-**_ToDo: Überarbeitung der Tabelle im Laufe des Projekts, ggf. Ergänzung weiterer Datenarten und Dateiformate_**
-
-
-#### 3.1.3 Datenverarbeitung & Datenanalyse
+#### 3.1.3 [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung) & [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenanalyse)
 
 Im Wiki findet sich unter [Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung) ein Überblick über die Datenverarbeitung innerhalb des Projekts; die einzelnen Verarbeitungsschritte sind auf den jeweiligen Unterseiten im Detail beschrieben mit Links zu den entsprechenden Inhalten. 
 
 Die Datenverarbeitung umfasst die folgenden Schritte:
-* Import der Quelldaten in eine SQLite-Datenbank [Wiki](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung)
-* ETL-Prozess zur Extraktion und Transformation der Forschungsdaten und Erstellung eines Data Warehouses [Wiki](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)
-* Durchführung der erforderlichen Anonymisierungs- & Pseudonymisierungsschritte
-* Analyse der Forschungsdaten
+* Import der Quelldaten in eine SQLite-Datenbank ([Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung))
+* ETL-Prozess zur Extraktion und Transformation der Forschungsdaten ([ETL Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess))
+* Durchführung der erforderlichen Anonymisierungs- & Pseudonymisierungsschritte ([Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung))
+* Erstellung einer Data Warehouse-Datenbank ([Datenbankschema Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse)]
 
-#### 3.1.4 Datenanalyse
+#### 3.1.4 [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenanalyse)
 
-Im Wiki findet sich unter [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung) ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
+Im Wiki findet sich unter [Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung) ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst Informationen zur Datenausleitung, generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
+
+Die Datenanalyse umfasst die folgenden Schritte:
+* Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage  ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
+* Aufbereitung der ausgeleiteten Daten mithilfe von Python Pandas ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
+* Explorative Datenanalyse (EDA)
+* Machine Learning
 
 **_ToDo: im Laufe des Projekts weitere Informationen zur Datenverarbeitung und Analyse ergänzen_**
 
@@ -98,7 +96,7 @@ Eine detaillierte Beschreibung der verwendeten Methoden und Ergebnisse findet im
 
 #### 3.2.1 Dateiorganisation
 
-Die Organisation der Dateien innerhalb des öffentlichen Git Repositories und der projektinternen Google Drive Ablage erfolgt in einer hierarchisch klar organisierten Verzeichnisstruktur:
+Die Organisation der Dateien innerhalb des öffentlichen GitHub Repositories und der projektinternen Google Drive Ablage erfolgt in einer hierarchisch klar organisierten Verzeichnisstruktur:
 * **Code** für die generierten und verwendeten Skripte
 * **Daten** für die bereitgestellten und erzeugten Datensätze
 * **Dokumentation** für die projektbezogene Dokumentation der Daten und Datenverarbeitung
@@ -115,16 +113,16 @@ Bei der Benennung der erzeugten Dateien werden die folgenden Konventionen eingeh
 
 
 **Namenskonventionen für Ordnerstrukturen in GitHub**
-* Der Name der [Ordner](https://github.com/Fuenfgeld/DMA2023TeamA) im GitHub-Repository ist in deutscher Sprache. Er darf aus mehreren, durch Unterstrichen voneinander getrennten Wörtern, bestehen.
+* Der Name der [Ordner](https://github.com/Fuenfgeld/DMA2023TeamA) im GitHub Repository ist in deutscher Sprache. Er darf aus mehreren, durch Unterstrichen voneinander getrennten Wörtern, bestehen.
 
 
 **Weitere Namenskonventionen**
 | Struktur | Namenskonvention | Zusätzliche Bemerkungen |
 | ----------- | ----------- | ----------- |
-| [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) | - Branches werden, analog zu den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code), in englischer Sprache benannt <br> - Der Name darf aus mehreren Wörtern, getrennt <br> durch Unterstriche, bestehen  |  |
+| [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) | - Branches werden, analog zu den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code), in englischer Sprache benannt <br> - Der Name darf aus mehreren Wörtern, getrennt <br> durch Unterstriche oder Bindestriche, bestehen  |  |
 
 
-Die Versionskontrolle erfolgt durch die Verwendung von Git als Versionskontrollsystem. Änderungen an existierenden Daten oder Code erfolgen üblicherweise in Branches um Konflikte zu vermeiden. Änderungen innerhalb der Arbeitskopien in der projektinternen Google Drive Ablage werden ebenfalls durch Google nachverfolgt und können bei Bedarf zurückgesetzt werden. Anpassungen an den Arbeitskopien werden regelmäßig in das öffentliche Git Repository gepusht.  Zusätzlich können erzeugte Dokumente durch versionsspezifische Suffixe (_v1 etc.) eindeutig identifiziert werden, falls es notwendig sein sollte, frühere Versionen parallel zu speichern. 
+Die Versionskontrolle erfolgt durch die Verwendung von Git als Versionskontrollsystem. Änderungen an existierenden Daten oder Code erfolgen üblicherweise in Branches um Konflikte zu vermeiden. Änderungen innerhalb der Arbeitskopien in der projektinternen Google Drive Ablage werden ebenfalls durch Google nachverfolgt und können bei Bedarf zurückgesetzt werden. Anpassungen an den Arbeitskopien werden regelmäßig in das öffentliche GitHub Repository gepusht.  Zusätzlich können erzeugte Dokumente durch versionsspezifische Suffixe (_v1 etc.) eindeutig identifiziert werden, falls es notwendig sein sollte, frühere Versionen parallel zu speichern. 
 
 #### 3.2.2 Datenspeicherung
 
@@ -134,9 +132,7 @@ Für die Speicherung der Daten werden die folgenden Strukturen verwendet:
 
 Backups der in der Google Drive Ablage gespeicherten Daten werden durch Google durchgeführt. 
 
-Backups der im GitHub Repository gespeicherten Daten werden durch die am Projekt beteiligten in Form von lokalen Kopien ("Klone") des Repositories erstellt. 
-
-**_ToDo: brauchen wir noch mehr Informationen zu Backups?_**
+Backups der im GitHub Repository gespeicherten Daten werden zusätzlich zu GitHub-internen Backups durch die am Projekt beteiligten Personen in Form von lokalen Kopien ("Klone") des Repositories erstellt. 
 
 #### 3.2.3 Datenzugriff
 
@@ -152,20 +148,35 @@ Alle Projektbeteiligte haben Zugriff auf alle im Projekt verarbeiteten Daten.
 * Schreibrechte: alle Projektbeteiligte
 * Adminrechte: Projektleitung
 
-Es erfolgen keine weiteren technischen und organisatorischen Maßnahmen zum Schutz der verarbeiteten Daten. 
+Es erfolgen keine weiteren technischen und organisatorischen Maßnahmen zum Schutz und zur Sicherheit der verarbeiteten Daten. 
 
 ### 3.3 Dokumentation und Metadaten
 
-Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen Wiki des GitHub Repositories sowie in Form von separaten Dateien innerhalb des GitHub Repositories.  
+Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen [Wiki des GitHub Repositories](https://github.com/Fuenfgeld/DMA2023TeamA/wiki) sowie in Form von separaten Dateien innerhalb des GitHub Repositories.  
 
-* Metadaten zum Projekt
-* Metadaten zu den verwendeten und erzeugten Daten(sätzen)
-* Dokumentation der technischen Infrastruktur (Packages, Versionen)
-
-**_ToDo: weitere Punkte sowie Details ergänzen, Dokumentation auch innerhalb des Repositories statt nur Wiki?_**
+#### 3.3.1 Metadaten zum Projekt
 
 
-#### 3.3.x Standardterminologien / Ontologien
+#### 3.3.2 Metadaten zu den verwendeten und erzeugten Daten
+
+Die im Rahmen des Projekts verwendeten und erstellten Datensätze sind im [Wiki des GitHub Repositories](https://github.com/Fuenfgeld/DMA2023TeamA/wiki) dokumentiert. Dies umfasst die folgenden Daten:
+
+* [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell)
+* [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) mit Informationen zu den einzelnen Tabellen
+* [Datenbankschema des Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) mit Informationen zu den einzelnen Tabellen (inklusive Mapping auf die entsprechenden Quelldaten)
+* [Informationen zur Analysetabelle](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)
+
+#### 3.3.3 [Dokumentation der Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung)
+
+Eine Dokumentation der verwendeten technischen Infrastruktur steht unter [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung) zur Verfügung. Diese umfasst die folgenden Informationen:
+* Informationen zur Datenverwaltung
+* Informationen zur Datenspeicherung
+* Informationen zu den verwendeten Programmiersprachen (inklusive Versionen)
+* Informationen zu den verwendeten Python-Libraries (inklusive Angabe der verwendeten Version)
+
+#### 3.3.4 Standardterminologien / Ontologien
+
+Innerhalb der im Projekt verarbeiteten Datensätze finden die folgenden Terminologien und Ontologien Verwendung:
 
 | Standard | Verwendung |
 | ----------- | ----------- |
@@ -174,39 +185,24 @@ Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen Wiki 
 | [CVX](https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=vg) | Immunisierungen |
 | [LOINC](https://loinc.org/) | Mess- oder Laborwerte |
 
-**_ToDo: zusätzliche Informationen zu verwendeten Standards ergänzen, ggf. angeben in welchen Tabellen_**
-
-
 ### 3.4 Data Access and Data Sharing
-#### 3.4.1 Veröffentlichung
 
-Alle in diesem Projekt verarbeiteten und erzeugten Daten werden mit Abschluss des Projekts öffentlich verfügbar gemacht. 
+Die Archivierung und Veröffentlichung der Daten folgt einem [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept) mit dem Ziel die verwendeten Daten, den erstellten Code und die erzeugten Ergebnisse entsprechend der [FAIR-Prinzipien](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept#erf%C3%BCllung-der-fair-prinzipien) bereitzustellen. 
 
-**_ToDo: Macht es Sinn die Quelldaten als "sensitiv" einzustufen, da sie im Prinzip Patientendaten enthalten wenn auch von fiktiven Patienten, und diese nicht öffentlich zur Verfügung zu stellen?**
+#### 3.4.1 [Veröffentlichung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept#ver%C3%B6ffentlichung-der-daten)
 
-Die Veröffentlichung und Bereitstellung der Daten erfolgt über das öffentliche GitHub Repository [Fuenfgeld/DMA2023TeamA](https://github.com/Fuenfgeld/DMA2023TeamA).
-* GitHub Repository (Erstellung eines Releases, DOI)
+Alle in diesem Projekt verarbeiteten und erzeugten Daten werden mit Abschluss des Projekts öffentlich zur Verfügung gestellt. Dies umfasst zwecks Nachvollziehbarkeit und Reproduzierbarkeit der Analysen auch die von Synthea bereitgestellten Quelldaten, trotz der im Prinzip als "sensitiv" einzustufenden personenbezogenen Daten. 
 
-**_ToDo: ggf. zusätzliche Veröffentlichung ausgewählter Daten in einem Forschungsdatenrepository z.B. Zenodo, Dataverse; Generierung einer eindeutigen ID z.B. DOI https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content**
+Die Veröffentlichung und Bereitstellung der Daten erfolgt primär über das öffentliche GitHub Repository [Fuenfgeld/DMA2023TeamA](https://github.com/Fuenfgeld/DMA2023TeamA). Zum Abschluss des Projekts wird ein Release des GitHub Repositories erstellt, um den zu diesem Zeitpunkt aktuellen Stand des GitHub Repositories zu markieren. 
 
-Die Daten werden unter der folgenden Lizenz zur Verfügung gestellt: 
+Zusätzlich wird das GitHub Repository über das Forschungsdatenrepository [Zenodo](https://zenodo.org/) veröffentlicht und archiviert. Nach der Publikation der Daten auf Zenodo wird eine DOI vergeben; der Datensatz also mit einem “persistent identifier” (PID) versehen.
+
+Die Daten werden sowohl auf GitHub und auf Zenodo unter der folgenden Lizenz zur Verfügung gestellt, die festlegt inwiefern die enthaltenen Daten und Ergebnisse weitergenutzt werden können: 
 
 **_ToDo: Lizenz ergänzen und im Repository entsprechend anpassen - MIT License, Creative Commons License?**
 
-Die Daten werden entsprechend der FAIR Prinzipien organisiert und bereitgestellt:
+#### 3.4.2 [Langzeitarchivierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept#erf%C3%BCllung-der-fair-prinzipien)
 
-* Findable: 
-* Accesible:
-* Interoperable:
-* Reusable: 
+Die Regeln zur guten wissenschaftlichen Praxis der DFG ([Kodex "Leitlinien zur Sicherung guter wissenschaftlicher Praxis](https://doi.org/10.5281/zenodo.6472827)) sehen eine Archivierungsdauer von Forschungsdaten von mindestens 10 Jahre nach Projektabschluss vor. Die zu erwartende Gesamtgröße der zu archivierenden Daten beträgt maximal 0,5 GB.
 
-**_ToDo: Informationen, ggf. Deteils zu den FAIR Prinzipien und deren Erfüllung ergänzen**
-
-
-#### 3.4.2 Langzeitarchivierung
-
-GitHub Repository als Möglichkeit für Langzeitarchivierung?
-
-Forschungsdaten: Archivierung für mindestens 10 Jahre nach Projektabschluss (GWP der DFG)
-
-**_ToDo: Abschnitt ausformulieren**
+Die Archivierung der im Projekt verarbeiteten und erstellten Daten, Skripte und Ergebnisse sowie der zugehörigen Dokumentation erfolgt über das bereitgestellte GitHub Repository [DMA2023TeamA](https://github.com/Fuenfgeld/DMA2023TeamA). Außerdem erfolgt zum Abschluss des Projekts einer Veröffentlichung und (Langzeit-)Archivierung des GitHub Repositories im Forschungsdatenrepository [Zenodo](https://zenodo.org/), einem allgemeinen Repository für wissenschaftliche Daten, das im Rahmen des europäischen OpenAIRE-Programms entwickelt und vom CERN betrieben wird. 
