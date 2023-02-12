@@ -65,9 +65,9 @@ Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd9
 | sqlite3 | 3.31.1 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)
 | pandas | 1.3.5 | Datenanalyse, Data Wrangling, Einlesen von csv-Dateien |
 |google.colab |1.0.0| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
+|hashlib| ----- | Zum Verschlüsseln der Patienten-Ids mittels SHA256, Standard-Python-onboard-Bibliothek|
 
 ## Weitere Software
- Version 
 Folgende zusätzliche Software wurde für die Entwicklung und das Testen benutzt:
 | Software | Version | Verwendung |
 |----------|----------|----------|
