@@ -36,4 +36,5 @@
 
 **[Data Sharing & Access](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Data-Sharing-und-Access)**
 
-**[Archivierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierung)**
+* [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept)
+* [Überblick GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/%C3%9Cberblick-GitHub-Repository)
