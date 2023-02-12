@@ -6,7 +6,7 @@ Die Tabelle "Medications" enthält Informationen über die Patienten. Der Tabell
 
 Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt.
 
-Einen Permalink zum Codeblock im Skript in der GoogleDrive Ablage des Projekts finden Sie hier: [CREATE TABLE medications](https://colab.research.google.com/drive/1wVuOwvYmoFLNhWFey-3isp9MP6cUChf_#scrollTo=q5Z5ZnpZbmkQ&line=1&uniqifier=1)
+Einen Permalink zum Codeblock im Skript in der GoogleDrive Ablage des Projekts finden Sie hier: [CREATE TABLE medications](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/07c773f5b91c44ab7043812e9f4337ac20bfe1d4/Code/Setup_and_fill_Database.ipynb#C20:L7)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
