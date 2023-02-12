@@ -6,13 +6,17 @@ Die Dimensionstabelle "D_snomedct" dient als Referenz zwischen [SNOMED CT Codes]
 * [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) - `ReasonCode`, `ReasonDescription`
 * [conditions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22) - `Code`, `Description`
 
-## SQL-CREATE TABLE-Statement
+## SQL-Statements
 
-_work in progress_
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) bewerkstelligt.
+
+Einen Permalink zum Codeblock im Skript zur Erstellung der Tabelle finden Sie hier: [create_D_snomedct](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L37-L40)
+
+Einen Permalink zum Codeblock im Skript zur Extraktion der benötigten Daten aus der Quelldatenbank finden Sie hier: [D_snomedct_extract](https://github.com/Fuenfgeld/DMA2023TeamA/blob/a8da2a59e9b3e4c958e280528785e9aa5c6d16a8/Code/ETL_Process.ipynb#L39-L64)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
-In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Datentyp).  
+In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. Außerdem enthält die Tabelle Informationen zum Ursprung der Daten (Quelldatenbank, Tabelle, Spalte).  
 
 Tabelle **"D_snomedct"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
