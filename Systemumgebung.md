@@ -65,7 +65,8 @@ Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd9
 | sqlite3 | 3.31.1 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)
 | pandas | 1.3.5 | Datenanalyse, Data Wrangling, Einlesen von csv-Dateien |
 |google.colab |1.0.0| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
-|hashlib| ----- | Zum Verschlüsseln der Patienten-Ids mittels SHA256, Standard-Python-onboard-Bibliothek|
+|hashlib| ----- | Zum Verschlüsseln der Patienten-Ids mittels SHA256, Standard-Python-onboard-Bibliothek <br> Python-Doku: [hashlib](https://docs.python.org/release/3.8.10/library/hashlib.html)|
+|random| ----- | Erzeugt pseudo-randomisierte Zahlen, welche als Salt für die SHA256-Hash verwendet werden,<br> Standard-Python-oboard-Bibliothek, Python-Doku: [random](https://docs.python.org/release/3.8.10/library/random.html)|
 
 ## Weitere Software
 Folgende zusätzliche Software wurde für die Entwicklung und das Testen benutzt:
