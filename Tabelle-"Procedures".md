@@ -6,7 +6,7 @@ Die Tabelle "Procedures" enthält Informationen über die Prozeduren (Untersuchu
 
 Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE procedures](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/298f5d5bdd9259be2d34f7fda05550f82b31f15a/Code/Setup_and_fill_Database.ipynb#C13:L2)
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE procedures](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/07c773f5b91c44ab7043812e9f4337ac20bfe1d4/Code/Setup_and_fill_Database.ipynb#C17:L6)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
