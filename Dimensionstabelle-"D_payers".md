@@ -13,5 +13,5 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"D_payers"**
 | Spaltenname | Quelldatenbank | Quelltabelle | Quellspalte | Datentyp | Index |  Schlüsselinformationen| Beschreibung |
 | ------------- | -------------- | ------------- | ------------- |------------- | -------------| ------------- |------------- |
-| Id | breast_cancer_source.db | payers | Id | VARCHAR | | PRIMARY KEY | Einzigartiger Bezeichner der Versicherung | 
+| Id | breast_cancer_source.db | payers | Id | VARCHAR | IX_D_PAYERS_Id | PRIMARY KEY | Einzigartiger Bezeichner der Versicherung | 
 | Name | breast_cancer_source.db | payers | name | VARCHAR | | | Name der Versicherung | 
