@@ -6,7 +6,7 @@ Die Tabelle "Encounters" enthält fallbezogene Informationen zum Aufenthalt von 
 
 Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Setup_and_fill_Database.ipynb) bewerkstelligt. 
 
-Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE encounters](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/f11e3062e8dda262ffcdec7c4e8bc53152e9b834/Code/Setup_and_fill_Database.ipynb#C14:L1)
+Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE encounters](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/07c773f5b91c44ab7043812e9f4337ac20bfe1d4/Code/Setup_and_fill_Database.ipynb#C18:L4)
 
 ## Spalten-, Datentypen-, Index- und Schlüsselinformationen
 
