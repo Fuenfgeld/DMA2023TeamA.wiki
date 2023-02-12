@@ -15,7 +15,7 @@ In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen,
 Tabelle **"Payers"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung|
 | ------------- | ------------- | -------------| ------------- |------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   | Einzigartiger Bezeichner der Versicherung
+| Id            | Varchar       | IX_PAYERS_Id | PRIMARY KEY   | Einzigartiger Bezeichner der Versicherung
 | Name     | Varchar | -------------| ------------- | Name der Versicherung
 | Address     | Varchar  | -------------| ------------- | Adresse des Sitzes der Versicherung (ohne Kommata oder Zeilenumbrüche)
 | City           | Varchar  | -------------| ------------- | Stadt, in welcher die Versicherung ihren Sitz hat.
@@ -40,4 +40,4 @@ Tabelle **"Payers"**
 
 ## Abweichungen zur Synthea-Dokumentation
 
-Es wurde, für die Spalte "Id", bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Krankenversicherungs-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
+Es wurde, für die Spalte `Id`, bewusst der Datentyp von dem in der [Synthea Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#payers) vorgegebenen Datentyp "UUID" in "varchar" geändert. Diese Änderung kann damit begründet werden, dass es für dieses Projekt nicht vorgesehen ist, neue Krankenversicherungs-Daten zu der Tabelle hinzuzufügen. Somit spielt der Datentyp hier keine Rolle. 
