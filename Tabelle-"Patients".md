@@ -13,11 +13,11 @@ Einen Permalink zum Codeblock im Skript finden sie hier: [CREATE TABLE patients]
 
 In der folgenden Tabelle finden Sie Informationen über die Spalten, Datentypen, Indices, Primär- und Fremdschlüsselinformationen sowie eine kurze Beschreibung des Inhalts der Spalte. 
 
-Tabelle **"Patients"**
+Tabelle **"patients"**
 | Spaltenname   | Datentyp      | Index        |  Schlüsselinformationen| Beschreibung
 | ------------- | ------------- | -------------| ------------- |------------- |
-| Id            | Varchar       | -------------| PRIMARY KEY   | Eindeutiger Bezeichner des Patienten / der Patientin
-| BirthDate     | Date  | -------------| ------------- | Geburtsdatum (YYYY-MM-DD) des Patienten / der Patientin
+| Id            | Varchar       | IX_PATIENTS_Id | PRIMARY KEY   | Eindeutiger Bezeichner des Patienten / der Patientin
+| BirthDate     | Date  | IX_PATIENTS_BIRTHDATE | ------------- | Geburtsdatum (YYYY-MM-DD) des Patienten / der Patientin
 | DeathDate     | Date  | -------------| ------------- | Todesdatum (YYYY-MM-DD) des Patienten / der Patientin
 | SSN           | Varchar  | -------------| ------------- | Sozialversicherungsnummer des Patienten / der Patientin
 | Drivers | Varchar  | -------------| ------------- | Führerscheinnummer des Patienten / der Patientin
@@ -27,7 +27,7 @@ Tabelle **"Patients"**
 | Last  | Varchar | -------------| ------------- | Nachname des Patienten / der Patientin
 | Suffix  | Varchar  | -------------| ------------- | Namens-Suffixe, z.B. PhD, MD, JD, etc. des Patienten / der Patientin
 | Maiden  | Varchar  | -------------| ------------- | Geburtsname des Patienten / der Patientin
-| Martial  | Char(1)  | -------------| ------------- | Familienstand des Patienten / der Patientin. M = Verheiratet, S = Single, D = Geschieden, W = Verwitwet
+| Marital  | Char(1)  | -------------| ------------- | Familienstand des Patienten / der Patientin. M = Verheiratet, S = Single, D = Geschieden, W = Verwitwet
 | Race  | Varchar  | -------------| ------------- | Rasse des Patienten / der Patientin - white, asian, black, native, other
 | Ethnicity  | Varchar | -------------| ------------- | Ethnischer Hintergrund des Patienten / der Patientin - nonhispanic, hispanic
 | Gender | Char(1) | -------------| ------------- | Geschlecht des Patienten / der Patientin - M = Männlich, F = Weiblich
