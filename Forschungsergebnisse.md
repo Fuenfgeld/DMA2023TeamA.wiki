@@ -22,8 +22,8 @@ In der weiteren Analyse zeigt sich dass v.a. Werte, die die Kosten für Medikame
 Für die weitere Analyse des Datensatzes, die graphischen Darstellungen und die Machine Learning Modelle wird eine Kopie des Datensatzes angelegt, um die "Grunddaten" des notebooks zu sichern.
 
 Bei der Analyse der Geschlechtsverteilung zeigt sich, dass eine ausgeglichene Verteilung zwischen weiblichen und männlichen Patienten vorliegt.
-Die Analyse der Verteilung der Diagnosen zeigt sich, dass der größte Teil der Patienten keine Diagnose erhalten hat und nur ein sehr kleiner Bruchteil (ca. 20 Patienten) an Brustkrebs leiden. Die übrigen Patienten haben eine Diagnose erhalten, die aber nicht Brustkrebs ist.
-Um zu sehen, ob das Patientenkollektiv einer normalen Bevölkerung der USA entspricht, wird auch eine Analyse der Verteilung der Ethnien durchgeführt. Es zeigt sich, dass due allermeisten Patienten kaukasischen Ursprungs sind und dass alle anderen Ethnien in dieser Studie unterrepräsentiert werden.
+Bei der Analyse der Verteilung der Diagnosen zeigt sich, dass der größte Teil der Patienten keine Diagnose erhalten hat und nur ein sehr kleiner Bruchteil (11 Patienten) an Brustkrebs leiden. Die übrigen Patienten haben eine Diagnose erhalten, die aber nicht Brustkrebs ist.
+Um zu sehen, ob das Patientenkollektiv einer normalen Bevölkerung der USA entspricht, wird auch eine Analyse der Verteilung der Ethnien durchgeführt. Es zeigt sich, dass die allermeisten Patienten kaukasischen Ursprungs sind und dass alle anderen Ethnien in dieser Studie unterrepräsentiert werden.
 
 Es zeigt sich, dass Patienten mit Brustkrebs deutlich öfter einen Arzt aufsuchen, als Patienten mit keiner, oder einer anderen Diagnose. Und dass die Kosten, die der Patient selber tragen muss, also nicht von der Versicherung übernommen werden, bei Krebspatienten ebenfalls deutlich höher sind als bei allen anderen Patienten. Bei den Kosten für Medikamente lässt sich zwischen den Diagnosen kein eindeutiger Unterschied erkennen.
 
@@ -31,11 +31,11 @@ Die vorliegenden Daten werden auch genutzt um Machine Learning Modelle zu konstr
 Anhand der Kosten, die für die Patienten entstehen und die Anzahl der Arztbesuche soll auf die Diagnose der einzelnen Patienten geschlossen werden.
 
 Als erstes Modell wird ein sog. Decision Tree versucht:
-Nachdem alle NaN-Werte aus dem Datensatz entfernt wurden, bleiben 68 Trainings- und 30 Test-Datensätze übrig. Das Modell wird mit den Trainings-Datensätzen trainiert und es ergibt sich eine Accuracy von 87%. Bei genauerer Betrachtung erkennt man, dass von dem Modell keine Patienten mit Brustkrebs erkannt wurden. Das liegt daran, dass in den Trainingsdaten keine Patienten mit Brustkrebs enthalten waren (zufällige Aufteilung in Trainings-und Test-Daten) und der Algorithmus daher die Daten der Brustkrebspatienten nicht "lernen" konnte, und daher beim Test diese nicht erkannt hat.
+Beim Aufteilen des Datensatzes in Trainings- und Test-Sets sind 713 vollständige Trainings- und 306 vollständige Test-Sets vorhanden. Das Modell wird mit den Trainings-Daten trainiert und es ergibt sich eine Accuracy von 94%. Und mit den Test-Daten wird sogar eine Accuracy von 99% erreicht.
 
 Als ein weiteres Modell wird eine Logistische Regressions Analyse versucht:
-Hier beträgt die Accuracy 0,97. In diesem Modell werden alle Brustkerbspatienten erkannt und nur ein Patient mit einer anderen Diagnose falsch eingeordnet. Die Aufteilung der Trainings- und Testdaten war in diesem Modell ausgeglichener und so konnte der Algorithmus die Patienten besser einordnen.
+Hier beträgt die Accuracy mit den Trainings-Daten 94% und mit den Test-Daten 95%. 
 
-Insgesamt muss aber gesagt werden, dass das Patientenkollektiv zu klein ist und noch deutlich mehr Daten hinzugefügt werden müssen.
+Insgesamt muss aber gesagt werden, dass v.a. das Kollektiv der Patienten, die an Brustkrebs erkrankt sind zu klein ist und noch deutlich mehr Daten hinzugefügt werden müssen um die Machine Learning Modelle belastbarer zu machen.
 
 
