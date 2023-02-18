@@ -14,7 +14,7 @@ Die Rohdaten werden im Skript [Setup_and_fill_Database](https://github.com/Fuenf
 
 Inhalte bestimmter Rohdatentabellen (eine Auflistung der übertragenen Tabellen finden Sie [hier](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema#datenbankschema)) wurden mit dem Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb) in eine Datenbank (source_breast_cancer.db) geladen.
 Die Datenbank liegt auf dem zentralen [Google Shared Drive](https://drive.google.com/drive/folders/1k5cfjGXjNHmwQkydzjTdVHoBvCniBU_W?usp=share_link). 
-Als DBMS wurde [sqlite](https://www.sqlite.org/index.html) in der Version [3.40.1](https://sqlite.org/releaselog/3_40_1.html)verwendet.
+Als DBMS wurde [sqlite](https://www.sqlite.org/index.html) in der Version [3.40.1](https://sqlite.org/releaselog/3_40_1.html) verwendet.
 
 ### 1.3 Data Warehouse Datenbank
 
