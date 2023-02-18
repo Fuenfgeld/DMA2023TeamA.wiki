@@ -49,7 +49,7 @@ c) Erfolgt eine systematische Überwachung öffentlich zugänglicher Bereiche?
 ## Personenbezogene Daten
 
 ### Arten
-Die verwendeten Quelldaten enthalten umfangreiche personenbezogene Daten zu den erfassten Patientinnen und Patienten, z.B. Name, Geburtsdatum oder Adresse. Des Weiteren enthalten die Quelldaten Informationen zur rassischen und ethnischen Herkunft der erfassten Patientinnen und Patienten als besondere Kategorie personenbezogener Daten ([Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/).
+Die verwendeten Quelldaten enthalten umfangreiche personenbezogene Daten zu den erfassten Patientinnen und Patienten, z.B. Name, Geburtsdatum oder Adresse. Des Weiteren enthalten die Quelldaten Informationen zur rassischen und ethnischen Herkunft der erfassten Patientinnen und Patienten als besondere Kategorie personenbezogener Daten ([Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/)).
 
 In den Quelldaten sind folgende personenbezogenen Daten aufgelistet:
 
