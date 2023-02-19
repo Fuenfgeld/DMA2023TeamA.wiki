@@ -24,8 +24,15 @@ Sie finden des Weiteren ein SQL-File, welches für die Erweiterung der Primärsc
 
 ## Verzeichnis [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten)
 
-In diesem Verzeichnis finden Sie die Rohdaten, welche für die Projektausführung zur Verfügung gestellt wurden. Sie befinden sich im Ordner [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) in diesem Verzeichnis. 
+In diesem Verzeichnis befinden sich Roh- und Analysendaten.
+
+
+### Ordner [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten)
+In diesem Unterverzeichnis finden Sie die Rohdaten, welche für die Projektausführung zur Verfügung gestellt wurden.
 Welche Rohdaten für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevant waren und tatsächlich genutzt wurden, können sie dem [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) entnehmen. 
+
+### Ordner [Analyse](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Analyse)
+Dieses Unterverzeichnis beinhaltet die Analysendaten, welche nach Abschluss der Datenanalyse mithilfe des Skriptes [Data_Analysis](https://github.com/Fuenfgeld/DMA2023TeamA/blob/5a797a2f65d7489d338fd7ea20d7136505401b7b/Code/Data_Analysis.ipynb) generiert wurden und zur Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevant sind.
 
 ## Verzeichnis [Dokumentation](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation)
 
@@ -38,8 +45,14 @@ Sie finden die Grafiken für:
 * Das [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) (Grafik: [Readme_Figure_2](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Dokumentation/Readme_Figure_2.png))
 
 ## Verzeichnis [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse)
-** ACHTUNG: Aktuell noch WiP, da noch Grafiken dazukommen könnten **
-** TODO: Nachbessern, wenn nötig **
+In diesem Verzeichnis befinden sich in verschiedenen Ordnern Ergebnisse einzelner Projektaufgaben.
 
-Diese Verzeichnis beinhaltet die Ergebnisse aus den Analysen zur Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) in Form von verschiedenen Grafiken. 
+### Ordner [Plots_EDA](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse/Plots_EDA)
+In diesem Verzeichnis befinden sich die Ergebnisse aus der explorativen Datenanalyse (EDA). 
+
+### Ordner [Plots_MachineLearning](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse/Plots_MachineLearning)
+Dieses Verzeichnis beinhaltet die Ergebnisse, in Form von Plots, aus Analysen, welche mithilfe von Machine-Learning Algorithmen im Skript [Data_Analysis](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/Data_Analysis.ipynb) durchgeführt wurden. 
+ 
+
+
 
