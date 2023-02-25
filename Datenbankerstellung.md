@@ -1,6 +1,6 @@
 # Erstellung der Quelldatenbank
 ## Übersicht und generelle Informationen
-In die Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1jZb16iCmmo5OEnyFe3yUNiTiiKmCOKUc/) wurden mittels des bereitgestellten Python Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) die benötigten Datenbanktabellen erstellt und diese mit den im Projekt verwendeten [synthetischen Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem breast cancer Datensatz befüllt. 
+In die Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1jZb16iCmmo5OEnyFe3yUNiTiiKmCOKUc/) wurden mittels des bereitgestellten Python Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) die benötigten Datenbanktabellen erstellt und diese mit den im Projekt verwendeten [synthetischen Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem breast cancer Datensatz befüllt. 
 Auf den folgenden Wiki-Pages finden Sie Informationen, wie die Tabellen erstellt wurden (in Form von SQL-CREATE-TABLE-Statements), und detaillierte Informationen zum Tabellenaufbau und den Tabelleninhalten. 
 
 Die Informationen belaufen sich auf: 
@@ -14,7 +14,7 @@ Die Informationen belaufen sich auf:
 
 ## Übersicht über die Tabellen und die synthetischen Daten
 
-Hier finden Sie eine Übersicht über alle erstellten Tabellen der Quelldatenbank und die entsprechenden synthetischen Daten, welche mittels [Skript](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) in die jeweiligen Tabellen geladen wurden.
+Hier finden Sie eine Übersicht über alle erstellten Tabellen der Quelldatenbank und die entsprechenden synthetischen Daten, welche mittels [Skript](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) in die jeweiligen Tabellen geladen wurden.
  
 | Datenbanktabelle  | Quelldaten |
 | ------------- | ------------- |
