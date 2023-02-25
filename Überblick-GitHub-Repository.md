@@ -1,58 +1,56 @@
-# Einleitung
+# Überblick GitHub Repository
 
-Willkommen auf der Wiki des GitHub-Repository der Gruppe A der Kurses [Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) des Masterstudienganges [Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/) in Kooperation mit der [Graduate School Rhein-Neckar](https://gsrn.de/). 
+## Einleitung
 
-Im Folgenden finden Sie eine Übersicht mit Kurzinformationen über den Inhalt dieses GitHub-Repositories. 
+Im Folgenden finden Sie eine Übersicht mit Kurzinformationen über den Inhalt des [GitHub-Repositories](https://github.com/Fuenfgeld/DMA2023TeamA) der Gruppe A des Moduls [Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) im Wintersemester 2022/2023 des berufsbegleitenden Masterstudiengangs [Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/), in Kooperation mit der [Graduate School Rhein-Neckar](https://gsrn.de/) und dem [MIRACUM Konsortium](https://www.miracum.org/) der [Medizininformatik-Initative](https://www.medizininformatik-initiative.de/).
 
 ## Stammverzeichnis [DMA2023TeamA](https://github.com/Fuenfgeld/DMA2023TeamA)
 
-Im Wurzelverzeichnis des Repository finden Sie folgende Inhalte:
+Im Wurzelverzeichnis des Repositories finden Sie folgende Inhalte:
 
 * Das [License-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE) mit Informationen über die verwendete Lizenz
 * Das [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) mit essenziellen Informationen über das Projekt und Informationen für die Datennachnutzung
-* Die [.gitignore](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/.gitignore)-Datei, in welcher eingetragen werden kann, welche Dateien/Verzeichnisse nicht nachverfolgt werden sollen (Im Projekt nicht im Einsatz, aber Pflichtbestandteil in jedem Repository)
+* Die [.gitignore-Datei](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/.gitignore), in welcher eingetragen werden kann, welche Dateien/Verzeichnisse nicht nachverfolgt werden sollen (Im Projekt nicht im Einsatz, aber Pflichtbestandteil in jedem Repository)
 
 ## Verzeichnis [Code](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code)
 
-In diesem Verzeichnis finden Sie Python-Skripte, welche für die programmiertechnische Umsetzung von Arbeitsschritten im Projekt genutzt wurden.
+In diesem Verzeichnis finden Sie Python-Skripte in Form von Google Colab Notebooks, welche für die programmiertechnische Umsetzung von Arbeitsschritten im Projekt genutzt wurden.
 
-* Das Erstellen und Füllen einer [Quelldatenbank](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-/view?usp=share_link) mit den [Rohdaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem Verzeichnis [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten) (Skript: [Setup_and_fill_Database](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/Setup_and_fill_Database.ipynb))
-* Das Extrahieren, Transformieren, Pseudonymisieren und Laden von für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevanten Daten aus der [Quelldatenbank](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-/view?usp=share_link) in ein [Data Warehouse](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D/view?usp=share_link) (Skript: [ETL_Process](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/ETL_Process.ipynb))
-* Die eigentliche Datenanalyse (Skript [Data_Analysis](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/Data_Analysis.ipynb))
-
-Sie finden des Weiteren ein SQL-File, welches für die Erweiterung der Primärschlüssel in der Datawarehouse-Datenbank genutzt wurde ([etl_sql_entwurf](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/etl_sql_entwurf.sql))
+* [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb): Skript zum Erstellen und Füllen der Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-) mit den [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem Verzeichnis [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten).
+* [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb): Skript zum Extrahieren, Transformieren, Pseudonymisieren und Laden von für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevanten Daten aus der Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1-5MLvQL65EestbJTTv_U8Sv75suGuJF-) in die Data Warehouse-Datenbank [DWH_breast_cancer.db](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D).
+* [etl_sql_entwurf.sql](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/etl_sql_entwurf.sql): SQL-File, welches für die Entwicklung der SQL-Statements für die Erstellung und Befüllung der Data Warehouse-Datenbank genutzt wurde.
+* [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb): Skript zum Ausleiten und Aufbereiten der Daten aus der Data Warehouse-Datenbank [DWH_breast_cancer.db](https://drive.google.com/file/d/1l-HcqCezubHnR737DkbiRzdHanP7_g_D) sowie die eigentliche Datenanalyse.
 
 ## Verzeichnis [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten)
 
-In diesem Verzeichnis befinden sich Roh- und Analysendaten.
-
+In diesem Verzeichnis befinden sich Roh- und Analysedaten.
 
 ### Ordner [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten)
-In diesem Unterverzeichnis finden Sie die Rohdaten, welche für die Projektausführung zur Verfügung gestellt wurden.
-Welche Rohdaten für die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevant waren und tatsächlich genutzt wurden, können sie dem [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) entnehmen. 
+In diesem Unterordner finden Sie die Rohdaten in Form von CSV-Dateien, welche für die Projektdurchführung zur Verfügung gestellt wurden. Da es sich in diesem Projekt um synthetische Daten ohne Bezug zu realen Personen handelt, können auch die Rohdaten öffentlich bereitgestellt werden. Die zugehörigen Metadaten sind im GitHub Wiki unter [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell) dokumentiert.
 
 ### Ordner [Analyse](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Analyse)
-Dieses Unterverzeichnis beinhaltet die Analysendaten, welche nach Abschluss der Datenanalyse mithilfe des Skriptes [Data_Analysis](https://github.com/Fuenfgeld/DMA2023TeamA/blob/5a797a2f65d7489d338fd7ea20d7136505401b7b/Code/Data_Analysis.ipynb) generiert wurden und zur Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) relevant sind.
+Dieser Unterordner beinhaltet die Daten in Form von CSV-Dateien, die mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) aus der Data Warehouse-Datenbank extrahiert und aufbereitet wurden und für die Datenanalyse im Rahmen des Projekts verwendet wurden. Die Dateien wurden 
+
+* [dwh_data_costs.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/dwh_data_costs.csv): extrahierte Daten zu den Behandlungskosten
+* [dwh_data_diagnoses.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/dwh_data_diagnoses.csv): extrahierte Daten zu den Diagnosegruppen der Patient:innen
+* [analysis_raw_data.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/analysis_raw_data.csv): aufbereitete extrahierte Daten, die für die Analyse verwendet wurden (Analysetabelle)
+* [analysis_processed_data.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/analysis_processed_data.csv): weiterverarbeitete Analysetabelle
 
 ## Verzeichnis [Dokumentation](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation)
 
-Dieses Verzeichnis führt Informationsgrafiken, welche für die zusätzliche Dokumentation des Projektes in der [Wiki](https://github.com/Fuenfgeld/DMA2023TeamA/wiki), als grafisches Inlay in den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) und für das [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) genutzt wurden. 
+Dieses Verzeichnis führt Informationsgrafiken, welche für die zusätzliche Dokumentation des Projektes im [GitHub Wiki](https://github.com/Fuenfgeld/DMA2023TeamA/wiki), als grafisches Inlay in den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) und für das [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) genutzt wurden. 
 
 Sie finden die Grafiken für:
-* Das [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) (Grafik: [ER-Diagramm_Datenbankschema_v2](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Dokumentation/ER-Diagramm_Datenbankschema_v2.png))
-* Das [Datenbankschema der Data Warehouse-Datenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) (Grafik: [Sternschema_DWH_v3-1](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Dokumentation/Sternschema_DWH_v3-1.png))
-* Die Beschreibung des [Vorganges der Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung) (Grafik: [Anonymisierung_Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Anonymisierung_Pseudonymisierung.png)
-* Das [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) (Grafik: [Readme_Figure_2](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Dokumentation/Readme_Figure_2.png))
+* [ER-Diagramm_Datenbankschema_v2.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/ER-Diagramm_Datenbankschema_v2.png): Diagramm zum [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)
+* [Sternschema_DWH_v3-1.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Sternschema_DWH_v3-1.png): Digramm zum [Datenbankschema der Data Warehouse-Datenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse) (frühere Versionen: [Sternschema_DWH_v2.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Sternschema_DWH_v2.png), [Sternschema_DWH_v3.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Sternschema_DWH_v3.png))
+* [Anonymisierung_Pseudonymisierung.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Anonymisierung_Pseudonymisierung.png): Beschreibung des [Vorganges der Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung)
+* [Readme_Figure_v3.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Readme_Figure_v3.png): grafisches Projektschema zur Verwendung im [Readme-File](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/README.md) (frühere Versionen: [Readme_Figure.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Readme_Figure.png), [Readme_Figure_2.png](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Dokumentation/Readme_Figure_2.png))
 
 ## Verzeichnis [Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse)
-In diesem Verzeichnis befinden sich in verschiedenen Ordnern Ergebnisse einzelner Projektaufgaben.
+In diesem Verzeichnis befinden sich in verschiedenen Ordnern Ergebnisse einzelner Analyseschritte im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb).
 
 ### Ordner [Plots_EDA](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse/Plots_EDA)
-In diesem Verzeichnis befinden sich die Ergebnisse aus der explorativen Datenanalyse (EDA). 
+In diesem Unterordner befinden sich die Ergebnisse aus der explorativen Datenanalyse (EDA). 
 
 ### Ordner [Plots_MachineLearning](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Ergebnisse/Plots_MachineLearning)
-Dieses Verzeichnis beinhaltet die Ergebnisse, in Form von Plots, aus Analysen, welche mithilfe von Machine-Learning Algorithmen im Skript [Data_Analysis](https://github.com/Fuenfgeld/DMA2023TeamA/blob/15af7d6d05c519cdff43dfee6f06454b8d237421/Code/Data_Analysis.ipynb) durchgeführt wurden. 
- 
-
-
-
+Dieser Unterordner beinhaltet die Ergebnisse, in Form von Plots, aus Analysen, welche mithilfe von Machine-Learning Algorithmen durchgeführt wurden. 
