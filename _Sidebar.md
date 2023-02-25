@@ -1,16 +1,15 @@
 **[Home](https://github.com/Fuenfgeld/DMA2023TeamA/wiki)**
 
-**[Planung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Planung)**
+**Planung**
 * [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan)
 * [Datenschutz-Folgenabschätzung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenschutz-Folgenabsch%C3%A4tzung)
 * [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung)
 
-
-**[Datenerhebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenerhebung)**
+**Datenerhebung**
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell)
 
-**[Datenverarbeitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenverarbeitung)**
+**Datenverarbeitung**
 * [Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung)
 * [Datenbankschema Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)
   * [Tabelle "conditions"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
@@ -29,13 +28,11 @@
   * [Mapping-Tabelle "D_snomedct"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_snomedct%22)
   * [Mapping-Tabelle "D_rxnorm"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Dimensionstabelle-%22D_rxnorm%22)
 
-**[Datenanalyse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenanalyse)**
-
+**Datenanalyse**
 * [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)
 * [Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenqualit%C3%A4t)
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsergebnisse)
 
-**[Data Sharing & Access](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Data-Sharing-und-Access)**
-
+**Data Sharing & Access**
 * [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept)
 * [Überblick GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/%C3%9Cberblick-GitHub-Repository)
