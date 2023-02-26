@@ -74,14 +74,14 @@ Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte, die
 
 Im Wiki findet sich unter dem Punkt "Datenanalyse" ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst Informationen zur Datenausleitung, generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
 
-Die Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://drive.google.com/file/d/1F0DytIrP1wFyX_VWXLF6XbpN0koFkzN4)) umfasst die folgenden Schritte:
+Die Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) umfasst die folgenden Schritte:
 * Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)) 
 * Aufbereitung der ausgeleiteten Daten mithilfe von Python Pandas ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
 * Explorative Datenanalyse (EDA) und Machine Learning zur Beantwortung der Forschungsfrage ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
 
 #### 3.1.5 Datenqualität
 
-Die Prüfung der Datenqualität im Rahmen der Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://drive.google.com/file/d/1F0DytIrP1wFyX_VWXLF6XbpN0koFkzN4)) umfasst beispielsweise die folgenden Schritte:
+Die Prüfung der Datenqualität im Rahmen der Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) umfasst die folgenden Schritte:
 
 * Prüfung auf Duplikate (mehrfach vorliegende Datensätze)
 * Prüfung auf Vollständigkeit der Daten (leere Datensätze, fehlende Werte)
