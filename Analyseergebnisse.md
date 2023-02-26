@@ -1,4 +1,4 @@
-# Datenanalyse
+# Analyseergebnisse
 
 ## Explorative Datenanalyse (EDA)
 
