@@ -54,7 +54,7 @@ Als Programmiersprache wurde ausschließlich [Python](https://www.python.org/) v
 
 ### 2.3.2 Verwendete Python-Pakete und Versionen
 
-Im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) wurden folgende Pakete verwendet:
+Im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) wurden folgende Pakete verwendet:
 | Paket | Version | Verwendung |
 |----------|----------|----------|
 | sqlite3 | 3.31.1 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)
@@ -62,7 +62,7 @@ Im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023Te
 | csv | -----| Inkorporiert in die Standard-Python-onboard-Bibliothek in [PEP 305](https://peps.python.org/pep-0305/) <br> Genutzt für das Handling von csv-Dateien|
 |google.colab |1.0.0| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
 
-Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) wurden folgende Pakete verwendet:
+Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt)) wurden folgende Pakete verwendet:
 | Paket | Version | Verwendung |
 |----------|----------|----------|
 | sqlite3 | 3.31.1 | Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)
@@ -71,7 +71,7 @@ Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/mai
 |hashlib| ----- | Zum Verschlüsseln der Patienten-Ids mittels SHA256, Standard-Python-onboard-Bibliothek <br> Python-Doku: [hashlib](https://docs.python.org/release/3.8.10/library/hashlib.html)|
 |random| ----- | Erzeugt pseudo-randomisierte Zahlen, welche als Salt für die SHA256-Hash verwendet werden,<br> Standard-Python-oboard-Bibliothek, Python-Doku: [random](https://docs.python.org/release/3.8.10/library/random.html)|
 
-Im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) wurden folgende Pakete verwendet:
+Im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) wurden folgende Pakete verwendet:
 | Paket | Version | Verwendung |
 |----------|----------|----------|
 | sqlite3 | 3.31.1 | Datenbankinteraktion /z.B. Anbindung, Änderung, Operationen)|
