@@ -72,12 +72,13 @@ Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte, die
 
 #### 3.1.4 Datenanalyse
 
-Im Wiki findet sich unter dem Punkt "Datenanalyse" ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst Informationen zur Datenausleitung, generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
+Im Wiki findet sich unter dem Punkt "Datenanalyse" ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst Informationen zur Datenausleitung und -aufbereitung in Vorbereitung der Analyse, generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
 
 Die Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) umfasst die folgenden Schritte:
-* Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)) 
+* Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
 * Aufbereitung der ausgeleiteten Daten mithilfe von Python Pandas ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
-* Explorative Datenanalyse (EDA) und Machine Learning zur Beantwortung der Forschungsfrage ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
+* Explorative Datenanalyse (EDA) zur Analyse des Datensatzes ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
+* Auswertung und Machine Learning zur Beantwortung der Forschungsfrage ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
 
 #### 3.1.5 Datenqualität
 
@@ -88,7 +89,7 @@ Die Prüfung der Datenqualität im Rahmen der Datenanalyse mithilfe des Skripts 
 * Prüfung auf Plausibilität
 * Verifizierung der ausgeleiteten Daten mittels Checksummen
 
-Eine detaillierte Beschreibung der verwendeten Methoden und Ergebnisse findet im Wiki unter [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung) bzw. [Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse).
+Eine detaillierte Beschreibung der verwendeten Methoden und Ergebnisse findet sich im Wiki unter [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung) bzw. [Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse).
 
 ### 3.2 Datenspeicherung und Datenzugriff
 
@@ -106,7 +107,7 @@ Bei der Benennung der erzeugten Dateien werden die folgenden Konventionen eingeh
 | Datei | Namenskonvention | Zusätzliche Bemerkungen |
 | ----------- | ----------- | ----------- |
 | [csv-Quelldateien](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) | - Dateiname in Kleinbuchstaben | - von Synthea bereitgestellte Tabellen mit Rohdaten,<br> Benamung war vorgegeben |
-| [Google Colab Jupyter-Notebooks](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) | - Dateiname in Englisch<br> - Dateinamen aus mehreren Wörtern,<br> getrennt durch Unterstriche, erlaubt | - Die jeweilige Version des Skriptes wird im Skript selbst<br> festgehalten und aktualisiert ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2))<br> - Datum des Skriptes, an welchem es kompiliert wurde,<br> wird im Skript im Format DD/MM/YYYY festgehalten ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2)) |
+| [Google Colab Jupyter-Notebooks](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) | - Dateiname in Englisch<br> - Dateinamen aus mehreren Wörtern,<br> getrennt durch Unterstriche, erlaubt | - Die jeweilige Version des Skriptes wird im Skript selbst<br> festgehalten und aktualisiert und mit dem zugehörigen GitHub Commit verlinkt ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2))<br> - Datum des Skriptes, an welchem es kompiliert wurde,<br> wird im Skript im Format DD/MM/YYYY festgehalten ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2)) |
 | [Schemata (Bilddateien)](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation) | - Dateiname aus mehreren Wörtern, <br> getrennt durch Unterstriche, erlaubt <br> - Versionsnummer der Bilddateien steht als "_v(X)" am<br> Dateinamenende, mit (X) = laufender Versionsnummer | --------- |
 
 **Namenskonventionen für Ordnerstrukturen in GitHub**
