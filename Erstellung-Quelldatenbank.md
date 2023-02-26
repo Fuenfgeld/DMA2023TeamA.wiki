@@ -1,6 +1,17 @@
 # Erstellung der Quelldatenbank
-## Übersicht und generelle Informationen
+
+## Übersicht Datenbankerstellung
+
 In die Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/1jZb16iCmmo5OEnyFe3yUNiTiiKmCOKUc/) wurden mittels des bereitgestellten Python Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) die benötigten Datenbanktabellen erstellt und diese mit den im Projekt verwendeten [synthetischen Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem breast cancer Datensatz befüllt. 
+
+## Verifizierung der Quelldaten per Checksummen
+
+Die eingelesenen [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) wurden im Rahmen des Datenimports mittels Checksum-Analyse verifiziert. Ziel hierbei ist es zu überprüfen, dass bei einer erneuten Durchführung des Skripts die gleiche Datengrundlage verwendet wird wie im Rahmen des Projekts. Dies trägt dazu bei die Reproduzierbarkeit der weiteren Datenverarbeitung und der Analyseergebnisse sicherzustellen. 
+
+Für jede Zeile der aus den einzelnen CSV-Dateien erzeugten DataFrames wurde mithilfe der [hash_pandas_object](https://pandas.pydata.org/docs/reference/api/pandas.util.hash_pandas_object.html) Methode ein Hashwert erstellt. Aus den resultierenden Hashwerten wurde die Summe gebildet als sogenannte Checksumme. Diese sollte für ein gegebenes DataFrame ohne Änderungen immer identisch sein. Der zu erwartende Wert für die einzelnen Tabellen der Quelldatenbank wurde im Skript hinterlegt und im Rahmen des Datenimports überprüft.
+
+## Dokumentation der Datenbanktabellen
+
 Auf den folgenden Wiki-Pages finden Sie Informationen, wie die Tabellen erstellt wurden (in Form von SQL-CREATE-TABLE-Statements), und detaillierte Informationen zum Tabellenaufbau und den Tabelleninhalten. 
 
 Die Informationen belaufen sich auf: 
@@ -14,7 +25,7 @@ Die Informationen belaufen sich auf:
 
 ## Übersicht über die Tabellen und die synthetischen Daten
 
-Hier finden Sie eine Übersicht über alle erstellten Tabellen der Quelldatenbank und die entsprechenden synthetischen Daten, welche mittels [Skript](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) in die jeweiligen Tabellen geladen wurden.
+Hier finden Sie eine Übersicht über alle erstellten Tabellen der Quelldatenbank und die entsprechenden synthetischen Daten, welche mithilfe des Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) in die jeweiligen Tabellen geladen wurden.
  
 | Datenbanktabelle  | Quelldaten |
 | ------------- | ------------- |
