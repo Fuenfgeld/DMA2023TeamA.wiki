@@ -8,29 +8,29 @@ Die Arbeiten für dieses Projekt wurden in bestimmten Umgebungen, mit verschiede
 
 ### 1.1 Rohdaten
 
-Rohdaten für das Projekt wurden im Ordner [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten) im GitHub Repository, sowie in einem [Google Shared Drive](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT) gespeichert und sind frei zugänglich. Informationen über die Daten und weswegen eine öffentliche Speicherung unbedenklich ist, können dem Datenmanagementplan [Absatz 3.1.1 "Datengrundlage"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan#311-datengrundlage) entnommen werden. 
-Sowohl für den Google Shared Drive, als auch das GitHub Repository sind keine Versionsnummern bekannt. Die beiden Tools können kostenlos, nach Erstellung eines Accounts auf der respektiven Plattform, genutzt werden. 
-Die Rohdaten werden im Skript [Setup_and_fill_Database](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) prozessiert. Dieses greift auf die Daten des [Google Shared Drive](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT) zu und transferiert diese in eine Datenbank. Informationen über die Python-Version des Skripts, sowie die im Skript verwendeten Python-Pakete können Sie dem Abschnitt [2.3](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#23-programmiersprachen-und-pakete) entnehmen. In Abschnitt [1.2](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#12-rohdaten-datenbank) finden Sie Informationen über die Rohdaten-Datenbank. 
+Rohdaten für das Projekt wurden im Ordner [Daten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten) im einem öffentlichen GitHub Repository, sowie in einer geteilten [Google Drive Ablage](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT) gespeichert und sind über GitHub frei zugänglich. Informationen über die Daten und weswegen eine öffentliche Speicherung unbedenklich ist, können dem Datenmanagementplan [3.1.1 "Datengrundlage"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan#311-datengrundlage) entnommen werden. 
+Sowohl für die projektinterne Google Drive Ablage, als auch das GitHub Repository sind keine Versionsnummern bekannt. Die beiden Tools können kostenlos, nach Erstellung eines Accounts auf der respektiven Plattform, genutzt werden; Zugriff auf das GitHub Repository ist auch ohne einen GitHub-Account möglich. 
+Die Rohdaten werden im Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) weiterverarbeitet. Dieses greift auf die in der [Google Drive Ablage](https://drive.google.com/drive/folders/1IvZ1BXfn_-s6OpOXp0Pn-_h6aTluPNLT) gespeicherten Daten zu und transferiert diese in eine Datenbank. Informationen über die Python-Version des Skripts, sowie die im Skript verwendeten Python-Pakete können Sie dem Abschnitt [2.3](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#23-programmiersprachen-und-pakete) entnehmen. In Abschnitt [1.2](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#12-rohdaten-datenbank) finden Sie Informationen über die Quelldatenbank. 
 
 ### 1.2 Quelldatenbank
 
-Inhalte bestimmter Rohdatentabellen (eine Auflistung der übertragenen Tabellen finden Sie [hier](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema#datenbankschema)) wurden mit dem Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) in eine Quelldatenbank (source_breast_cancer.db) geladen.
-Die Datenbank liegt auf dem zentralen [Google Shared Drive](https://drive.google.com/drive/folders/1k5cfjGXjNHmwQkydzjTdVHoBvCniBU_W). 
+Inhalte bestimmter Rohdatentabellen (eine Auflistung der übertragenen Tabellen finden Sie [hier](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema#datenbankschema)) wurden mit dem Skript [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT)) in die Quelldatenbank (source_breast_cancer.db) geladen.
+Die Datenbank liegt in der zentralen [Google Drive Ablage](https://drive.google.com/drive/folders/1k5cfjGXjNHmwQkydzjTdVHoBvCniBU_W). 
 Als Datenbankmanagementsystem wurde [sqlite](https://www.sqlite.org/index.html) in der Version [3.40.1](https://sqlite.org/releaselog/3_40_1.html) verwendet.
 
 ### 1.3 Data Warehouse-Datenbank
 
-Zur Erstellung einer für Analysen optimierte OLAP-Datenbank, in Form eines Data Warehouse, die für die Auswertung der Daten und die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) verwendet wird, war ein ETL-Prozess, realisiert über das Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) nötig. Der ETL-Prozess extrahiert Spalten aus der Quelldatenbank, transformiert diese und lädt sie in eine Data Warehouse-Datenbank (siehe [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess). Die resultierende Data Warehouse-Datenbank wurde im zentralen [Google Shared Drive](https://drive.google.com/drive/folders/1k5cfjGXjNHmwQkydzjTdVHoBvCniBU_W) abgelegt. Als Datenbankmanagementsystem wurde [sqlite](https://www.sqlite.org/index.html) in der Version [3.40.1](https://sqlite.org/releaselog/3_40_1.html) verwendet.
+Zur Erstellung einer für Analysen optimierte OLAP-Datenbank in Form eines Data Warehouse, die für die Auswertung der Daten und die Beantwortung der [Forschungsfrage](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsfrage) verwendet wird, war ein ETL-Prozess, realisiert über das Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt)) nötig. Der ETL-Prozess extrahiert Daten aus der Quelldatenbank, transformiert diese und lädt sie in eine Data Warehouse-Datenbank (siehe [ETL-Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess). Die resultierende Data Warehouse-Datenbank (DWH_breast_cancer.db) wurde im zentralen [Google Shared Drive](https://drive.google.com/drive/folders/1k5cfjGXjNHmwQkydzjTdVHoBvCniBU_W) abgelegt. Als Datenbankmanagementsystem wurde [sqlite](https://www.sqlite.org/index.html) in der Version [3.40.1](https://sqlite.org/releaselog/3_40_1.html) verwendet.
 
 ### 1.4 ER-Diagramme und Schemas
 
-Im GitHub Repository dieses Projektes finden Sie den Ordner [Dokumentation](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation) in welchem ER-Diagramme und Schemata zu den Datenbanken aus [1.2](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#12-rohdaten-datenbank) und [1.3](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#13-data-warehouse-datenbank) gefunden werden können. 
+Im GitHub Repository dieses Projekts finden Sie im Ordner [Dokumentation](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation)  ER-Diagramme und Schemata zur Quelldatenbank aus [1.2](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#12-rohdaten-datenbank) und der Data Warehouse-Datenbank aus [1.3](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung#13-data-warehouse-datenbank). 
 
 ## 2. Verwaltung von Skripten und Skriptprogrammierung
 
 ### 2.1 Speicherort und Versionsverwaltung
 
-Als zentraler Speicherort für das Arbeiten, Austauschen, Versionisieren und Anpassen von Skripten wurde der Ordner [Code](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) im GitHub Repository dieses Projektes benutzt. Alle Änderungen an den Skripten wurden in verschiedenen [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) realisiert, welche in das zentrale Repository mittels [Pull Requests](https://github.com/Fuenfgeld/DMA2023TeamA/pulls) geladen wurden. 
+Als zentraler Speicherort für das Arbeiten, Austauschen, Versionisieren und Anpassen von Skripten wurde der Ordner [Code](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) im GitHub Repository dieses Projekts benutzt. Alle Änderungen an den Skripten wurden in verschiedenen [Feature Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) realisiert, welche mittels [Pull Requests](https://github.com/Fuenfgeld/DMA2023TeamA/pulls) in den [Main Branch](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main) gemerged wurden. 
 
 ### 2.2 Entwicklungsumgebung
 
@@ -38,7 +38,7 @@ Skripte wurden in der [Jupyter-Notebook](https://jupyter.org/)-like Anwendung [G
 
 ### 2.2.1 Cloud Development und Hardware
 
-Da die [Skripte](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) in [Google Colaboratory](https://colab.research.google.com/) entwickelt wurden, war keine dedizierte Hardware oder kein dediziertes Hosting der Entwicklungsumgebung notwendig. Google stellt für das Ausführen und Entwickeln der Skripte eine Serverstruktur zur Verfügung. 
+Da die [Skripte](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) in [Google Colaboratory](https://colab.research.google.com/) entwickelt wurden, war keine dedizierte Hardware und kein dediziertes Hosting der Entwicklungsumgebung notwendig. Google stellt für das Ausführen und Entwickeln der Skripte eine Serverstruktur zur Verfügung. 
 
 ### 2.3 Programmiersprachen und Pakete
 
@@ -74,8 +74,8 @@ Im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/mai
 Im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) wurden folgende Pakete verwendet:
 | Paket | Version | Verwendung |
 |----------|----------|----------|
-| sqlite3 | 3.31.1 | Datenbankinteraktion /z.B. Anbindung, Änderung, Operationen)|
-| pandas | 1.3.5 | Datenanalyse, Daten Wrangling, Einlesen von csv-Dateien |
+| sqlite3 | 3.31.1 | Datenbankinteraktion z.B. Anbindung, Änderung, Operationen)|
+| pandas | 1.3.5 | Datenanalyse, Datenaufbereitung |
 | google.colab |1.0.0 | Zum Mounten von Google-Drive-Ordnern und Verzeichnissen |
 | numpy | 1.22.4 | Handhabung von Vektoren, Matrizen oder generell großen, mehrdimensionalen Arrays, Implementierung numerischer Funktionen|
 | matplotlib | 3.7.0 | Graphische Darstellung von Analyseergebnissen |
