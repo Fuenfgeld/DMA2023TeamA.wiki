@@ -8,7 +8,7 @@ Die Faktentabelle "F_encounter_costs" enthält relevante Daten, inklusive Abrech
 
 ## SQL-Statements
 
-Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) bewerkstelligt.
+Die Erstellung der Tabelle wurde mittels SQL-CREATE TABLE-Statement im Skript [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt)) bewerkstelligt.
 
 Einen Permalink zum Codeblock im Skript zur Erstellung der Tabelle finden Sie hier: [create_F_encounter_costs](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/07c773f5b91c44ab7043812e9f4337ac20bfe1d4/Code/ETL_Process.ipynb#C11:L50-L95)
 
