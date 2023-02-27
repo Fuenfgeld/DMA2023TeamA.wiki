@@ -1,7 +1,13 @@
-# Informationen und Dokumentation zur Datenqualität
+# Datenqualität
 
+## Duplikate in ausgeleiteten Daten
 Wie bereits in [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung) erklärt wurde, wurden im Skript [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://drive.google.com/file/d/1F0DytIrP1wFyX_VWXLF6XbpN0koFkzN4)) doppelte Werte in Bezug auf die einzelnen Kostenposten entfernt und schließlich eine Analysetabelle ([patient_data](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/analysis_raw_data.csv)) erstellt, die jeweils nur einen Wert pro Attribut enthält.
-Inhaltlich zeigt sich in der explorativen Datenanalyse (EDA) der Analysetabelle ([patient_data](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/analysis_raw_data.csv)) ein bezüglich des Geschlechts ausgewogener Datensatz. 
+
+## explorative Datenanalyse (EDA)
+
+In der durchgeführten EDA der Analysetabelle ([patient_data](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Analyse/analysis_raw_data.csv)) zeigt sich dass v.a. Werte, die die Kosten für Medikamente beschreiben fehlen. Es sind hier lediglich 10% der Werte vorhanden - ob es sich um fehlende Daten handelt oder ob die betroffenen Patienten tatsächlich keine Medikation erhalten haben, lässt sich nicht beurteilen. Auch die Kosten der Untersuchungen / Prozeduren, die ein Patient selber tragen muss, lassen sich aus den angegebenen Attributen und Werten nicht berechnen, da keine Informationen zur Erstattung dieser Kosten durch die Versicherungen vorliegen.
+
+Inhaltlich zeigt sich in ein bezüglich des Geschlechts ausgewogener Datensatz. 
 
 ![Gender_Distribution](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Ergebnisse/Plots_EDA/02_gender_distribution.png)
 
@@ -9,7 +15,6 @@ Die Analyse der Ethnien weist auf ein Überwiegen von Patient:innen mit kaukasis
 
 ![Ethnicity_Distribution](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Ergebnisse/Plots_EDA/04_ethnicity.png)
 
-Auch ist die Gruppe der Patient:innen  mit der Diagnose Brustkrebs sehr klein (11 Patient:innen).
+Auch ist die Gruppe der Patient:innen  mit der Diagnose Brustkrebs sehr klein (11 Patient:innen); der Großteil der Patient:innen hat keine im Datensatz definierte Diagnose.
 
 ![Diagnosis_Groups](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Ergebnisse/Plots_EDA/01_patients_by_diagnosis.png)
-
