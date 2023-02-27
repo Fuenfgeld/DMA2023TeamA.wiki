@@ -1,4 +1,4 @@
-# Erstellung der Quelldatenbank
+# Erstellung Quelldatenbank
 
 ## Übersicht Datenbankerstellung
 
@@ -6,9 +6,9 @@ In die Quelldatenbank [source_breast_cancer.db](https://drive.google.com/file/d/
 
 ## Verifizierung der Quelldaten per Checksummen
 
-Die eingelesenen [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) wurden im Rahmen des Datenimports mittels Checksum-Analyse verifiziert. Ziel hierbei ist es zu überprüfen, dass bei einer erneuten Durchführung des Skripts die gleiche Datengrundlage verwendet wird wie im Rahmen des Projekts. Dies trägt dazu bei die Reproduzierbarkeit der weiteren Datenverarbeitung und der Analyseergebnisse sicherzustellen. 
+Die eingelesenen [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) wurden im Rahmen des Datenimports mittels Checksummen-Analyse verifiziert. Ziel hierbei ist es zu überprüfen, dass bei einer erneuten Durchführung des Skripts die gleiche Datengrundlage verwendet wird wie im Rahmen des Projekts. Dies trägt dazu bei die Reproduzierbarkeit der weiteren Datenverarbeitung und der Analyseergebnisse sicherzustellen. 
 
-Für jede Zeile der aus den einzelnen CSV-Dateien erzeugten DataFrames wurde mithilfe der [hash_pandas_object](https://pandas.pydata.org/docs/reference/api/pandas.util.hash_pandas_object.html) Methode ein Hashwert erstellt. Aus den resultierenden Hashwerten wurde die Summe gebildet als sogenannte Checksumme. Diese sollte für ein gegebenes DataFrame ohne Änderungen immer identisch sein. Der zu erwartende Wert für die einzelnen Tabellen der Quelldatenbank wurde im Skript hinterlegt und im Rahmen des Datenimports überprüft.
+Für jede Zeile der aus den einzelnen CSV-Dateien erzeugten DataFrames wurde mithilfe der [hash_pandas_object](https://pandas.pydata.org/docs/reference/api/pandas.util.hash_pandas_object.html) Methode ein Hashwert erstellt. Aus den resultierenden Hashwerten wurde für jedes DataFrame die Summe gebildet als sogenannte Checksumme. Diese sollte für ein gegebenes DataFrame ohne Änderungen immer identisch sein. Der zu erwartende Wert für die einzelnen Tabellen der Quelldatenbank wurde im Skript hinterlegt und im Rahmen des Datenimports überprüft.
 
 ## Dokumentation der Datenbanktabellen
 
@@ -35,4 +35,4 @@ Hier finden Sie eine Übersicht über alle erstellten Tabellen der Quelldatenban
 | [payer_transitions](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payer-Transitions%22) | [payer_transitions.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/payer_transitions.csv) |
 | [payers](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Payers%22) | [payers.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/payers.csv) |
 | [procedures](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Procedures%22) | [procedures.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/1a212daa1b7215b331a07480299ffe0a2b41a442/Daten/Quelldaten/procedures.csv) |
-| [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22#spalten--datentypen--index--und-schl%C3%BCsselinformationen) | [medications.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/f11e3062e8dda262ffcdec7c4e8bc53152e9b834/Daten/Quelldaten/medications.csv)
+| [medications](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22medications%22) | [medications.csv](https://github.com/Fuenfgeld/DMA2023TeamA/blob/f11e3062e8dda262ffcdec7c4e8bc53152e9b834/Daten/Quelldaten/medications.csv)
