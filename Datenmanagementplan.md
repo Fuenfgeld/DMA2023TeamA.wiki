@@ -22,7 +22,8 @@
 | [v0.2](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/44adeee668263d3e38518b0fbc92a7748d5611f1) | 22-01-2023 | Ergänzungen Abschnitt 3 | JV |
 | [v0.3](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/50529b61fcb1e0cc3026e91938f9e3c974d62cdd) | 30-01-2023 | Ergänzung Abschnitt 3.2.1, Namenskonventionen für Dateien / Ordner / weitere Strukturen im GitHub Repository| TH |
 | [v0.4](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/307889453a77fec28a4f54cdb76c227a1633e33d) | 12-02-2023 | Ergänzung Projektinformationen, Abschnitt 3.3 + 3.4 | JV |
-| [v1.0](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/) | 26-02-2023 | Finalisierung, Anpassung Projektlaufzeit | JV |
+| [v1.0](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/f8711756595e645317f34bc57a449065341d77aa) | 26-02-2023 | Finalisierung, Anpassung Projektlaufzeit | JV |
+| [v1.1](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan/) | 27-02-2023 | Revision Abschnitt 3 für Finalisierung | JV |
 
 
 ## 2. Verantwortlichkeiten
@@ -49,7 +50,7 @@ Eine Sekundärnutzung der mit Synthea generierten Daten, z.B. in Wissenschaft, F
 
 #### 3.1.3 Datenbeschreibung
 
-Im Projekt werden die folgenden Arten von Daten verarbeitet, generiert und gespeichert; dabei werden zwecks Interoperabilität weitestgehend software- und betriebssystemunabhängige Standard-Dateiformate verwendet:
+Im Projekt werden die folgenden Arten von Daten generiert, verarbeitet und gespeichert; dabei werden zwecks Interoperabilität weitestgehend software- und betriebssystemunabhängige Standard-Dateiformate verwendet:
 
 | Datenart | Details | Format(e) |
 | ----------- | ----------- | ----------- |
@@ -61,26 +62,31 @@ Im Projekt werden die folgenden Arten von Daten verarbeitet, generiert und gespe
 
 Da es sich um einen relativ kleinen Datensatz (ca. 1000 Patient*innen) handelt, liegt der Umfang der verarbeiteten Daten voraussichtlich bei <0,5 GB.
 
-#### 3.1.3 Datenverarbeitung
+#### 3.1.4 Datenverarbeitung
 
 Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte, die im Wiki auf den jeweiligen Unterseiten unter dem Punkt "Datenverarbeitung" im Detail beschrieben werden mit Links zu den entsprechenden Inhalten:
 
-* Import der Quelldaten in eine SQLite-Datenbank ([Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Erstellung-Quelldatenbank)) mithilfe des Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT))
-* ETL-Prozess zur Extraktion und Transformation der Forschungsdaten ([ETL Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess)) mithilfe des Skripts [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt))
-* Durchführung der erforderlichen ([Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung)) während der Transformation
-* Erstellung einer Data Warehouse-Datenbank ([Datenbankschema Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse)]
+1. [Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Erstellung-Quelldatenbank): Import der Quelldaten in eine SQLite-Datenbank mithilfe des Skripts [Setup_and_fill_Database.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Setup_and_fill_Database.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/17IdUgHlXu3w-wavF39_HzXBNMvKY2slT))
+2. [ETL Prozess](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/ETL-Prozess): Extraktion und Transformation der Daten und Import in ein Data Warehouse mithilfe des Skripts [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt))
+3. [Anonymisierung und Pseudonymisierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Anonymisierung-und--Pseudonymisierung): Reduzierung auf relevante personenezogene Daten und Pseudonymisierung der enthaltenen identifizierenden Daten während der Transformation mithilfe des Skripts [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt))
+4. [Datenbankschema Data Warehouse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema-Datawarehouse): Erstellung einer Data Warehouse-Datenbank für Analysezwecke mithilfe des Skripts [ETL_Process.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/ETL_Process.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/1P-eQi1vysr8FORgWgU3Qk2y2AploQfDt))
 
-#### 3.1.4 Datenanalyse
+#### 3.1.5 Datenanalyse
 
 Im Wiki findet sich unter dem Punkt "Datenanalyse" ein Überblick über die Datenanalyse innerhalb des Projekts. Dies umfasst Informationen zur Datenausleitung und -aufbereitung in Vorbereitung der Analyse, generelle Analysen des Datensatzes, beispielsweise in Hinblick auf die Datenqualität und deskriptive Statistiken, sowie spezifische Analysen in Bezug auf die Forschungsfrage. 
 
 Die Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) umfasst die folgenden Schritte:
-* Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
-* Aufbereitung der ausgeleiteten Daten mithilfe von Python Pandas ([Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung))
-* Explorative Datenanalyse (EDA) zur Analyse des Datensatzes ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
-* Auswertung und Machine Learning zur Beantwortung der Forschungsfrage ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse))
 
-#### 3.1.5 Datenqualität
+1. [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung) 
+* Ausleitung der Daten aus der Data Warehouse-Datenbank per SQL-Abfrage ([Datenausleitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung#datenausleitung-aus-data-warehouse-datenbank))
+* Aufbereitung der ausgeleiteten Daten mithilfe von Python Pandas ([Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung#initiale-eda-und-datenaufbereitung))
+* Verifizierung der ausgeleiteten und aufbereiteten Daten mittels Checksummen-Analyse ([Verifizierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung#verifizierung-der-daten-per-checksummen))
+
+2. [Datenanalyse und Interpretation der Ergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse)
+* Explorative Datenanalyse (EDA) zur Analyse der [Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenqualit%C3%A4t) und als [Überblick über den Datensatz](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse#explorative-datenanalyse-eda)
+* Auswertung und Machine Learning zur Beantwortung der Forschungsfrage ([Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse#ergebnisse))
+
+#### 3.1.6 Datenqualität
 
 Die Prüfung der Datenqualität im Rahmen der Datenanalyse mithilfe des Skripts [Data_Analysis.ipynb](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Code/Data_Analysis.ipynb) ([Direktlink Google Colab](https://colab.research.google.com/drive/183bHht6WuwqKJTgEl2U4F0ys4JkRzK9v)) umfasst die folgenden Schritte:
 
@@ -89,7 +95,7 @@ Die Prüfung der Datenqualität im Rahmen der Datenanalyse mithilfe des Skripts 
 * Prüfung auf Plausibilität
 * Verifizierung der ausgeleiteten Daten mittels Checksummen
 
-Eine detaillierte Beschreibung der verwendeten Methoden und Ergebnisse findet sich im Wiki unter [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung) bzw. [Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse).
+Eine detaillierte Beschreibung der verwendeten Methoden und Ergebnisse findet sich im Wiki unter [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse#ergebnisse) bzw. [Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenqualit%C3%A4t).
 
 ### 3.2 Datenspeicherung und Datenzugriff
 
@@ -110,20 +116,22 @@ Bei der Benennung der erzeugten Dateien werden die folgenden Konventionen eingeh
 | [Google Colab Jupyter-Notebooks](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code) | - Dateiname in Englisch<br> - Dateinamen aus mehreren Wörtern,<br> getrennt durch Unterstriche, erlaubt | - Die jeweilige Version des Skriptes wird im Skript selbst<br> festgehalten und aktualisiert und mit dem zugehörigen GitHub Commit verlinkt ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2))<br> - Datum des Skriptes, an welchem es kompiliert wurde,<br> wird im Skript im Format DD/MM/YYYY festgehalten ([Beispiel](https://vscode.dev/github.com/Fuenfgeld/DMA2023TeamA/blob/bd97f762f2b732088502f529def3a189b0f6f5b2/Code/Setup_and_fill_Database.ipynb#C2)) |
 | [Schemata (Bilddateien)](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Dokumentation) | - Dateiname aus mehreren Wörtern, <br> getrennt durch Unterstriche, erlaubt <br> - Versionsnummer der Bilddateien steht als "_v(X)" am<br> Dateinamenende, mit (X) = laufender Versionsnummer | --------- |
 
-**Namenskonventionen für Ordnerstrukturen in GitHub**
-* Der Name der [Ordner](https://github.com/Fuenfgeld/DMA2023TeamA) im GitHub Repository ist in deutscher Sprache. Er darf aus mehreren, durch Unterstrichen voneinander getrennten Wörtern, bestehen.
+**Namenskonventionen für Ordnerstrukturen**
+* Der Name der Ordner im [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA) sowie analog dazu in der internen [Google Drive Ablage](https://drive.google.com/drive/folders/0ABXBGpLS5TwbUk9PVA) ist in deutscher Sprache. Er darf aus mehreren, durch Unterstrichen voneinander getrennten Wörtern, bestehen.
 
 **Weitere Namenskonventionen**
-* Branches (https://github.com/Fuenfgeld/DMA2023TeamA/branches) werden, analog zu den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code), in englischer Sprache benannt. Der Name darf aus mehreren Wörtern, getrennt durch Unterstriche oder Bindestriche, bestehen
+* [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches) werden, analog zu den [Skripten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Code), in englischer Sprache benannt. Der Name darf aus mehreren Wörtern, getrennt durch Unterstriche oder Bindestriche, bestehen
 
 **Versionskontrolle**
-Die Versionskontrolle erfolgt durch die Verwendung von Git als Versionskontrollsystem. Änderungen an existierenden Daten oder Code erfolgen üblicherweise in Branches um Konflikte zu vermeiden. Änderungen innerhalb der Arbeitskopien in der projektinternen Google Drive Ablage werden ebenfalls durch Google nachverfolgt und können bei Bedarf zurückgesetzt werden. Anpassungen an den Arbeitskopien werden regelmäßig in das öffentliche GitHub Repository gepusht.  Zusätzlich können erzeugte Dokumente durch versionsspezifische Suffixe (_v1 etc.) eindeutig identifiziert werden, falls es notwendig sein sollte, frühere Versionen parallel zu speichern. 
+Die Versionskontrolle erfolgt durch die Verwendung von Git als Versionskontrollsystem. Änderungen an existierenden Daten oder Code erfolgen üblicherweise in [Branches](https://github.com/Fuenfgeld/DMA2023TeamA/branches), um Konflikte zu vermeiden. Branches werden mithilfe von [Pull Requests](https://github.com/Fuenfgeld/DMA2023TeamA/pulls) nach Prüfung durch eine weitere Person regelmäßig in den [main Branch](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main) gemerged. Änderungen innerhalb der Arbeitskopien in der projektinternen Google Drive Ablage werden ebenfalls durch Google nachverfolgt und können bei Bedarf zurückgesetzt werden. Anpassungen an den Arbeitskopien werden regelmäßig in das öffentliche GitHub Repository gepusht.  
+
+Zusätzlich können erzeugte Dokumente durch versionsspezifische Suffixe (_v1 etc.) eindeutig identifiziert werden, falls es notwendig sein sollte, frühere Versionen parallel zu speichern. Es erfolgt außerdem eine Versionierung der Skripte innerhalb der Google Colab Notebooks mit der Dokumentation wichtiger Änderungen an den erzeugten Skripten und Verlinkung der zugehörigen GitHub Commit. 
 
 #### 3.2.2 Datenspeicherung
 
 Für die Speicherung der Daten werden die folgenden Strukturen verwendet: 
-* projektinterne Google Drive Ablage mit Zugriff für alle am Projekt Beteiligten
-* ein durch die Projektleitung verwaltetes öffentliches GitHub Repository
+* projektinterne [Google Drive Ablage](https://drive.google.com/drive/folders/0ABXBGpLS5TwbUk9PVA) mit Zugriff für alle am Projekt Beteiligten
+* ein durch die Projektleitung verwaltetes öffentliches [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA) mit allen am Projekt Beteiligten als [Contributors](https://github.com/Fuenfgeld/DMA2023TeamA/graphs/contributors)
 
 Backups der in der Google Drive Ablage gespeicherten Daten werden durch Google durchgeführt. 
 
@@ -155,7 +163,7 @@ Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen [Wiki
 
 #### 3.3.2 Metadaten zu den verwendeten und erzeugten Daten
 
-Die im Rahmen des Projekts verwendeten und erstellten Datensätze sind im [Wiki des GitHub Repositories](https://github.com/Fuenfgeld/DMA2023TeamA/wiki) dokumentiert. Dies umfasst die folgenden Daten:
+Die im Rahmen des Projekts verwendeten und erstellten Datensätze sind im [Wiki des GitHub Repositories](https://github.com/Fuenfgeld/DMA2023TeamA/wiki) dokumentiert. Dies umfasst die folgenden Informationen:
 
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell)
 * [Datenbankschema der Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema) mit Informationen zu den einzelnen Tabellen
