@@ -1,6 +1,6 @@
 # Quelldatenmodell
 
-Die im Projekt verwendeten synthetischen [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem bereitgestellten `breast_cancer` Datensatz wurden mit [Synthea](https://github.com/synthetichealth/synthea) generiert. Diese werden in Form von CSV-Dateien bereitgestellt. 
+Die im Projekt verwendeten synthetischen [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten) aus dem bereitgestellten "Breast Cancer" Datensatz wurden mit [Synthea](https://github.com/synthetichealth/synthea) generiert. Diese werden in Form von CSV-Dateien bereitgestellt. 
 
 Für jeden fiktiven Patienten (`patients`) gibt es ein oder mehrere Fälle (`encounters`); innerhalb eines Falls gibt es verschiedene weitere Ressourcen, z.B. Diagnosen, Prozeduren oder Medikationen. Patienten und Fälle haben dabei jeweils eine eindeutige Id, über die andere Ressourcen (z.B. Diagnosen, Prozeduren, Medikationen) zugeordnet werden können. 
 
@@ -9,9 +9,9 @@ Außerdem enthält der Datensatz Daten zu den Organisationen (z.B. Krankenhäuse
 
 ## Überblick Datensatz
 
-Die Beschreibungen der einzelnen Tabellen wurden aus dem _[CSV File Date Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)_ im Wiki des [Synthea Github Repositories](https://github.com/synthetichealth/synthea) übernommen und übersetzt. Im verwendeten Datensatz nicht vorhandene Tabellen wurden aus der Auflistung gelöscht. 
+Die Beschreibungen der einzelnen Tabellen wurden aus dem _[CSV File Data Dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)_ im Wiki des [Synthea Github Repositories](https://github.com/synthetichealth/synthea) übernommen und übersetzt. Im verwendeten Datensatz nicht vorhandene Tabellen wurden aus der Auflistung gelöscht. 
 
-Im verwendeten Synthea-Datensatz "breast_cancer" sind die folgenden CSV-Dateien enthalten:
+Im verwendeten "Breast Cancer" Datensatz von Synthea sind die folgenden CSV-Dateien enthalten:
 
 | Datei | Beschreibung |
 |------|-------------|
@@ -32,7 +32,7 @@ Im verwendeten Synthea-Datensatz "breast_cancer" sind die folgenden CSV-Dateien 
 | [`supplies.csv`](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/Daten/Quelldaten/supplies.csv) | Verbrauchsmaterialien für die Patientenversorgung. |
 
 ## Data Dictionary Tabellen
-Im Folgenden sind Informationen zum [Data Dictionary](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten) für jede CSV-Datei zu finden. Spalten aus der [Synthea-Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary), die in den bereitgestellten Dateien nicht enthalten sind, sind durchgestrichen. 
+Im Folgenden sind Informationen zu den Inhalten jeder CSV-Datei der [Quelldaten](https://github.com/Fuenfgeld/DMA2023TeamA/tree/main/Daten/Quelldaten)zu finden. Spalten aus der [Synthea-Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary), die in den bereitgestellten Dateien nicht enthalten sind, sind durchgestrichen. 
 
 ### CarePlans
 | | Column Name | Data Type | Required? | Description |
