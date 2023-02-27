@@ -32,7 +32,7 @@ Im Datensatz sind die folgenden Informationen zu den einzelnen Patienten enthalt
 
 In der weiteren Analyse auf vorhandene Nullwerte zeigte sich, dass v.a. Werte, die die Kosten für Medikamente beschreiben, fehlen. Es sind hier lediglich 10% der Werte vorhanden. Ob es sich um fehlende Daten handelt oder ob die betroffenen Patienten tatsächlich keine Medikation erhalten haben, lässt sich nicht beurteilen. Auch die Kosten der Untersuchungen / Prozeduren, die ein Patient selber tragen muss, lassen sich aus den angegebenen Attributen und Werten nicht berechnen, da keine Informationen zur Erstattung dieser Kosten durch die Versicherungen vorliegen.
 
-## Ergebnisse
+## Forschungsergebnisse
 
 Für die weitere Analyse des Datensatzes, die graphischen Darstellungen und die Machine Learning Modelle wurde eine Kopie des Datensatzes angelegt, um die "Grunddaten" des Notebooks zu sichern.
 
