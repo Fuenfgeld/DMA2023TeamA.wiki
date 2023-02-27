@@ -12,7 +12,7 @@ Die Durchführung des Projekts erfolgte im Modul _[Datenmanagement und Archivier
 
 ## Überblick Wiki
 
-Dieses Wiki dient der Dokumentation des Projekts und seiner Ergebnisse und umfasst Informationen zur Projektplanung, zu den verwendeten und erstellten Daten, zur technischen Implementierung  und zur Datenverarbeitung sowie -analyse. Der [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan) spielt dabei eine zentrale Rolle, um den Umgang mit Daten im Rahmen des Projekts zu beschreiben und laufend zu dokumentieren, und verweist in den einzelnen Abschnitten auf weitere relevante Dokumente innerhalb des Wikis. Die weitere Struktur des Wikis orientiert sich dabei zum besseren Überblick grob an den Phasen des [Forschungsdatenlebenszyklus](https://forschungsdaten.info/themen/informieren-und-planen/datenlebenszyklus/) und umfasst die Phasen _Planung_, _Datenerhebung_, _Datenverarbeitung_, _Datenanalyse_ und _Datenarchivierung_.
+Dieses Wiki dient der Dokumentation des Projekts und seiner Ergebnisse und umfasst Informationen zur Projektplanung, zu den verwendeten und erstellten Daten, zur technischen Implementierung  und zur Datenverarbeitung sowie -analyse. Der _**[Datenmanagementplan](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenmanagementplan)**_ spielt dabei eine zentrale Rolle, um den Umgang mit Daten im Rahmen des Projekts zu beschreiben und laufend zu dokumentieren, und verweist in den einzelnen Abschnitten auf weitere relevante Seiten innerhalb des Wikis. Die weitere Struktur des Wikis orientiert sich dabei zum besseren Überblick grob an den Phasen des [Forschungsdatenlebenszyklus](https://forschungsdaten.info/themen/informieren-und-planen/datenlebenszyklus/) und umfasst die Abschnitte **_Planung_**, **_Datenerhebung_**, **_Datenverarbeitung_**, **_Datenanalyse_** und **_Datenarchivierung_**.
 
 ## Inhaltsverzeichnis
 **Planung**
@@ -25,7 +25,7 @@ Dieses Wiki dient der Dokumentation des Projekts und seiner Ergebnisse und umfas
 * [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Quelldatenmodell)
 
 **Datenverarbeitung**
-* [Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankerstellung)
+* [Erstellung Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Erstellung-Quelldatenbank)
 * [Datenbankschema Quelldatenbank](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenbankschema)
   * [Tabelle "conditions"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Conditions%22)
   * [Tabelle "encounters"](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Tabelle-%22Encounters%22)
@@ -46,7 +46,7 @@ Dieses Wiki dient der Dokumentation des Projekts und seiner Ergebnisse und umfas
 **Datenanalyse**
 * [Datenausleitung und Datenaufbereitung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenausleitung-und-Datenaufbereitung)
 * [Datenqualität](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Datenqualit%C3%A4t)
-* [Forschungsergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Forschungsergebnisse)
+* [Analyseergebnisse](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Analyseergebnisse)
 
 **Datenarchivierung**
 * [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept)
