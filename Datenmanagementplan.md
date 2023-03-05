@@ -201,7 +201,9 @@ Die Veröffentlichung und Bereitstellung der Daten erfolgt primär über das öf
 
 Zusätzlich wird das GitHub Repository über das Forschungsdatenrepository [Zenodo](https://zenodo.org/) veröffentlicht und archiviert. Nach der Publikation der Daten auf Zenodo wird eine DOI vergeben; der Datensatz also mit einem “persistent identifier” (PID) versehen.
 
-Die Daten werden sowohl auf GitHub und auf Zenodo unter der folgenden Lizenz zur Verfügung gestellt, die festlegt inwiefern die enthaltenen Daten und Ergebnisse weitergenutzt werden können: [MIT License](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)
+Der Code und die Daten werden sowohl auf GitHub als auch auf Zenodo unter den folgenden Lizenzen zur Verfügung gestellt, die festlegen inwiefern der Code, die enthaltenen Daten und Ergebnisse weitergenutzt werden können: 
+* Code: [MIT License](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)
+* Daten: [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
 
 #### 3.4.2 Langzeitarchivierung
 
