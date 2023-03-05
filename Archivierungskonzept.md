@@ -17,7 +17,9 @@ Zum Abschluss des Projekts wird ein GitHub Release erstellt, um dadurch den aktu
 Außerdem wird das GitHub Repository über das Forschungsdatenrepository [Zenodo](https://zenodo.org/) veröffentlicht und archiviert. Nach der Publikation der Daten auf Zenodo wird eine DOI vergeben; der Datensatz also mit einem “persistent identifier” (PID) versehen und damit zitierbar. Hierbei unterstützt Zenodo auch die Versionierung, wodurch spätere Änderungen am Datensatz möglich sind. Dies dient primär der Auffindbarkeit der Daten und Ergebnisse, über die im Rahmen der Veröffentlichung erstellten DOI (Digital Object Identifier) als sogenannter _persistent identifier_ (dauerhafter und eindeutiger Identifikator für digitale Ressource).
 
 ## Lizensierung
-Zum Abschluss des Projekts werden das GitHub Repository sowie die Veröffentlichung des Repositories auf Zenodo (siehe unten) mit einer geeigneten Lizenz ([MIT License](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)) versehen, die festlegt inwiefern die enthaltenen Daten und Ergebnisse weitergenutzt werden können. Dies dient der Nachnutzbarkeit der bereitgestellten Daten und Ergebnisse.
+Zum Abschluss des Projekts werden das GitHub Repository sowie die Veröffentlichung des Repositories auf Zenodo (siehe unten) mit geeigneten Lizenzen versehen, die festlegen inwiefern die enthaltenen Daten und Ergebnisse weitergenutzt werden können. Dies dient der Nachnutzbarkeit der bereitgestellten Daten und Ergebnisse.
+* Code: [MIT License](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)
+* Daten: [Creative Commons CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
 
 ## Erfüllung der FAIR-Prinzipien
 
@@ -42,4 +44,4 @@ Das Projekt erfüllt die FAIR-Prinzipien nach Wilkinson et al. (Wilkinson M et a
 * Es erfolgt eine umfangreiche Dokumentation der im Projekt verarbeiteten Daten (Daten, Code, Ergebnisse) im [GitHub Wiki](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/) mit direkten Links auf den entsprechenden Code oder die Daten.
 * An mehreren Stellen werden innerhalb der Skripte Hashes und Checksummen aus den verarbeiteten Daten erstellt um die verwendeten Daten zu verifizieren und die Reproduzierbarkeit sicherzustellen.
 * Die im Projekt verwendeten Systemvoraussetzunegn für die Ausführung der Skripte sind im Wiki unter [Systemumgebung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Systemumgebung) dokumentiert, um eine Reproduzierbarkeit der Ergebnisse zu ermöglichen. 
-* Die Veröffentlichung der im Projekt verarbeiteten Daten (Daten, Code, Ergebnisse) im [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA/) und auf [Zenodo](https://zenodo.org/) erfolgt mit einer eindeutigen Datennutzungslizenz (siehe [LICENSE](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)).
+* Die Veröffentlichung des im Projekt erstellten Codes und der verarbeiteten Daten im [GitHub Repository](https://github.com/Fuenfgeld/DMA2023TeamA/) und auf [Zenodo](https://zenodo.org/) erfolgt mit eindeutigen Datennutzungslizenzen (siehe [Lizensierung](https://github.com/Fuenfgeld/DMA2023TeamA/wiki/Archivierungskonzept#lizensierung)).
