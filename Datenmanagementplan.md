@@ -199,7 +199,7 @@ Alle in diesem Projekt verarbeiteten und erzeugten Daten werden mit Abschluss de
 
 Die Veröffentlichung und Bereitstellung der Daten erfolgt primär über das öffentliche GitHub Repository [Fuenfgeld/DMA2023TeamA](https://github.com/Fuenfgeld/DMA2023TeamA). Zum Abschluss des Projekts wird ein Release des GitHub Repositories erstellt, um den zu diesem Zeitpunkt aktuellen Stand des GitHub Repositories zu markieren. 
 
-Zusätzlich wird das GitHub Repository über das Forschungsdatenrepository [Zenodo](https://zenodo.org/) veröffentlicht und archiviert. Nach der Publikation der Daten auf Zenodo wird eine DOI vergeben; der Datensatz also mit einem “persistent identifier” (PID) versehen.
+Zusätzlich wird das GitHub Repository über das Forschungsdatenrepository [Zenodo](https://zenodo.org/) veröffentlicht und archiviert. Nach der Publikation der Daten auf Zenodo wird eine DOI vergeben; der Datensatz also mit einem “persistent identifier” (PID) versehen. Ein Archiv des GitHub Repositories und des Wikis ist unter der folgenden DOI zu finden: [10.5281/zenodo.7699695](https://doi.org/10.5281/zenodo.7699695)
 
 Der Code und die Daten werden sowohl auf GitHub als auch auf Zenodo unter den folgenden Lizenzen zur Verfügung gestellt, die festlegen inwiefern der Code, die enthaltenen Daten und Ergebnisse weitergenutzt werden können: 
 * Code: [MIT License](https://github.com/Fuenfgeld/DMA2023TeamA/blob/main/LICENSE)
